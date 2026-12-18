@@ -1,0 +1,17 @@
+{
+  "added": 1794401537470,
+  "auto": true,
+  "b": false,
+  "cls": "Warlock",
+  "conf": "off",
+  "date": "2026-11-10",
+  "impact": 2,
+  "kind": "rework",
+  "name": "Wrack · DoT haste",
+  "row": null,
+  "spec": "Affliction",
+  "src": "Hotfixes Nov 10",
+  "src_es": "Hotfixes del 10 nov",
+  "text": "Wrack is now a 6 sec channel ticking every 1 sec; while channeling, Siphon Life, Corruption and Bane of Agony tick 100% faster.",
+  "text_es": "Wrack ahora es un canal de 6 seg con ticks cada 1 seg; mientras canalizas, Siphon Life, Corruption y Bane of Agony tickean 100% más rápido."
+}

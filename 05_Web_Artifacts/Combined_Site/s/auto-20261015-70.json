@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Paladin",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": -2,
+  "kind": "nerf",
+  "name": "Champion of the Light",
+  "row": null,
+  "spec": "Retribution",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Spell Damage from Intellect 20/40/60% → 10/20/30%.",
+  "text_es": "Spell Damage por Intellect 20/40/60% → 10/20/30%."
+}

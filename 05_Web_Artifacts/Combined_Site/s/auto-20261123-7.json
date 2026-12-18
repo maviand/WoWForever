@@ -1,0 +1,17 @@
+{
+  "added": 1796064000000,
+  "auto": true,
+  "b": false,
+  "cls": "All",
+  "conf": "off",
+  "date": "2026-11-23",
+  "impact": 0,
+  "kind": "fix",
+  "name": "Filcher's Cowl",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfixes Nov 23",
+  "src_es": "Hotfixes del 23 nov",
+  "text": "Filcher's Cowl no longer has a level requirement.",
+  "text_es": "Filcher's Cowl ya no tiene requisito de nivel."
+}

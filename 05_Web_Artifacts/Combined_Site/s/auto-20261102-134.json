@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": true,
+  "cls": "Shaman",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Chain Lightning",
+  "row": null,
+  "spec": "Elemental",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Cast time now 2.5 sec; main-target damage is about 145% and Mana about 225% of the matching Lightning Bolt.",
+  "text_es": "Casteo ahora de 2.5 seg; el daño al objetivo principal es como 145% y el Mana como 225% del Lightning Bolt equivalente."
+}

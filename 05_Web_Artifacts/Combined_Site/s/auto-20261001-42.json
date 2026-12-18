@@ -1,0 +1,17 @@
+{
+  "added": 1791407603251,
+  "auto": true,
+  "b": false,
+  "cls": "Warrior",
+  "conf": "off",
+  "date": "2026-10-01",
+  "impact": 2,
+  "kind": "new",
+  "name": "Furious Precision",
+  "row": 3,
+  "spec": "Fury",
+  "src": "Dev notes Oct 1",
+  "src_es": "Notas de desarrollo 1 oct",
+  "text": "New row 3 talent: off-hand hit chance +4/7/10%.",
+  "text_es": "Talento nuevo en la fila 3: probabilidad de golpe con la mano izquierda +4/7/10%."
+}

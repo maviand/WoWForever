@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": true,
+  "cls": "Mage",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 2,
+  "kind": "rework",
+  "name": "Arcane Blast",
+  "row": null,
+  "spec": "Arcane",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Each cast grants 15% of Intellect as Spell Damage (4 stacks, 15 sec); its damage and coefficients drop 40%.",
+  "text_es": "Cada casteo da 15% del Intellect como Spell Damage (4 stacks, 15 seg); su daño y coeficientes bajan 40%."
+}

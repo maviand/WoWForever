@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Paladin",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Sanctified Judgement",
+  "row": 2,
+  "spec": "Retribution",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Moves from row 3 to row 2.",
+  "text_es": "Pasa de la fila 3 a la 2."
+}

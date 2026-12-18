@@ -1,0 +1,17 @@
+{
+  "added": 1793192640667,
+  "auto": true,
+  "b": false,
+  "cls": "Racial",
+  "conf": "off",
+  "date": "2026-10-27",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Attuned · Charged",
+  "row": null,
+  "spec": "Skyborne",
+  "src": "Dev notes Oct 27",
+  "src_es": "Notas de desarrollo 27 oct",
+  "text": "Attuned and Charged persist through death but are now removed when you enter a raid.",
+  "text_es": "Attuned y Charged se mantienen al morir, pero ahora se quitan al entrar a un raid."
+}

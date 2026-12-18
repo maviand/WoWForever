@@ -1,0 +1,17 @@
+{
+  "added": 1795006222767,
+  "auto": true,
+  "b": false,
+  "cls": "Priest",
+  "conf": "off",
+  "date": "2026-11-16",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Vampiric Embrace",
+  "row": null,
+  "spec": "Shadow",
+  "src": "Hotfixes Nov 16",
+  "src_es": "Hotfixes del 16 nov",
+  "text": "Vampiric Embrace party healing 20% → 10% of Shadow damage; the casting Priest gets 100% more healing, so solo play is unchanged.",
+  "text_es": "La sanación de grupo de Vampiric Embrace baja de 20% → 10% del daño de Sombra; el Priest recibe 100% más, así que en solitario no cambia."
+}

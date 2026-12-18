@@ -1,0 +1,17 @@
+{
+  "added": 1794401537470,
+  "auto": true,
+  "b": false,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-11-09",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Idol of Ferocity",
+  "row": null,
+  "spec": "Feral",
+  "src": "Hotfixes Nov 9",
+  "src_es": "Hotfixes del 9 nov",
+  "text": "Idol of Ferocity no longer lowers the cost of Mangle.",
+  "text_es": "Idol of Ferocity ya no le baja el costo a Mangle."
+}

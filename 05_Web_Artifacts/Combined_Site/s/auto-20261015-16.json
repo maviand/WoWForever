@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Racial",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Will of the Forsaken",
+  "row": null,
+  "spec": "Undead",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Can no longer be used while under Scatter Shot.",
+  "text_es": "Ya no se puede usar estando bajo Scatter Shot."
+}

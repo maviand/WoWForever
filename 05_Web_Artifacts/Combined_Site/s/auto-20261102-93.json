@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": true,
+  "cls": "Priest",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 1,
+  "kind": "fix",
+  "name": "Power Word: Shield",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Can now be replaced by an equal or higher rank.",
+  "text_es": "Ahora se puede reemplazar con un rango igual o mayor."
+}

@@ -1,0 +1,17 @@
+{
+ "added": 1797350400000,
+ "auto": true,
+ "b": false,
+ "cls": "Priest",
+ "conf": "off",
+ "date": "2026-12-15",
+ "impact": 3,
+ "kind": "buff",
+ "name": "Penance · Soul Warding · Power Infusion",
+ "row": null,
+ "spec": "Discipline",
+ "src": "Hotfixes Dec 15",
+ "src_es": "Hotfixes del 15 dic",
+ "text": "Penance base healing +100%. Soul Warding cuts Power Word: Shield cost by 60% (was 15%). Power Infusion always hits you and your target, and now empowers Power Word: Shield.",
+ "text_es": "Penitencia +100% de sanación base. Soul Warding reduce 60% el coste de Palabra de poder: escudo (antes 15%). Infusión de poder siempre te afecta a ti y al objetivo, y ahora potencia Palabra de poder: escudo."
+}

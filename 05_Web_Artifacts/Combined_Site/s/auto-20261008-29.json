@@ -1,0 +1,17 @@
+{
+  "added": 1791982375342,
+  "auto": true,
+  "b": true,
+  "cls": "Paladin",
+  "conf": "off",
+  "date": "2026-10-08",
+  "impact": -1,
+  "kind": "fix",
+  "name": "Seal of Fury",
+  "row": null,
+  "spec": "Protection",
+  "src": "Dev notes Oct 8",
+  "src_es": "Notas de desarrollo 8 oct",
+  "text": "Seal of Fury no longer returns Mana unless you have the Improved Seal of Fury talent.",
+  "text_es": "Seal of Fury ya no devuelve Maná si no tienes el talento Improved Seal of Fury."
+}

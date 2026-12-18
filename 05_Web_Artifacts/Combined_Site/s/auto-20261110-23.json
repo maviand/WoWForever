@@ -1,0 +1,17 @@
+{
+  "added": 1794401537470,
+  "auto": true,
+  "b": false,
+  "cls": "Hunter",
+  "conf": "off",
+  "date": "2026-11-10",
+  "impact": 1,
+  "kind": "fix",
+  "name": "Swiftstrike Shot · Swiftfeather Arrow",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfixes Nov 10",
+  "src_es": "Hotfixes del 10 nov",
+  "text": "Engineering ammo Swiftstrike Shot and Swiftfeather Arrow is no longer Bind on Pickup, so it can be traded.",
+  "text_es": "Las municiones de Engineering Swiftstrike Shot y Swiftfeather Arrow ya no son Bind on Pickup, así que se pueden tradear."
+}

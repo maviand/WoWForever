@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Shaman",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Elemental Alacrity · Elemental Warding",
+  "row": null,
+  "spec": "Elemental",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Elemental Alacrity moves to row 2 and Elemental Warding to row 3.",
+  "text_es": "Elemental Alacrity pasa a la fila 2 y Elemental Warding a la 3."
+}

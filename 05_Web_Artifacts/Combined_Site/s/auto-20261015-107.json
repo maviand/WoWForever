@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Shaman",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": -1,
+  "kind": "fix",
+  "name": "Elemental Focus",
+  "row": null,
+  "spec": "Elemental",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Clearcasting can't be spent on the Fire Nova that granted it, and Lightning Overload no longer consumes it.",
+  "text_es": "Clearcasting no se puede gastar en el Fire Nova que lo dio, y Lightning Overload ya no lo consume."
+}

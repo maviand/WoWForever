@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": true,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Shred",
+  "row": null,
+  "spec": "Feral",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Rank 1 is learned at level 22 → 20.",
+  "text_es": "El rango 1 se aprende a nivel 22 → 20."
+}

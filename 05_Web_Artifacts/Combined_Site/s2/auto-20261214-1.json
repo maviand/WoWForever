@@ -1,0 +1,17 @@
+{
+ "added": 1797264000000,
+ "auto": true,
+ "b": false,
+ "cls": "Mage",
+ "conf": "off",
+ "date": "2026-12-14",
+ "impact": 0,
+ "kind": "rework",
+ "name": "Winter's Chill",
+ "row": null,
+ "spec": "Frost",
+ "src": "Hotfixes Dec 14",
+ "src_es": "Hotfixes del 14 dic",
+ "text": "Winter's Chill chance from Frostbolt now scales with Frostbolt's cast time, so stacking takes the same time whatever rank you cast.",
+ "text_es": "La probabilidad de Frío invernal con Descarga de escarcha ahora escala con su tiempo de lanzamiento, así acumularla tarda lo mismo con cualquier rango."
+}

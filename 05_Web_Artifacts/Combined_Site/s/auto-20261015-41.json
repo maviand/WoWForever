@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Hunter",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Sniper Shot",
+  "row": null,
+  "spec": "Marksmanship",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Sniper Shot now benefits from several Marksmanship talents.",
+  "text_es": "Sniper Shot ahora se beneficia de varios talentos de Marksmanship."
+}

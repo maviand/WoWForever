@@ -1,0 +1,17 @@
+{
+  "added": 1796064000000,
+  "auto": true,
+  "b": false,
+  "cls": "Warrior",
+  "conf": "off",
+  "date": "2026-11-23",
+  "impact": 0,
+  "kind": "fix",
+  "name": "Mortal Strike",
+  "row": null,
+  "spec": "Arms",
+  "src": "Hotfixes Nov 23",
+  "src_es": "Hotfixes del 23 nov",
+  "text": "Stays in the spellbook but now requires the talent point to use.",
+  "text_es": "Sigue en el libro de hechizos pero ahora requiere el punto de talento para usarse."
+}

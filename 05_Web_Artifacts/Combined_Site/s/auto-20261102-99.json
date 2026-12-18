@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": true,
+  "cls": "Rogue",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 1,
+  "kind": "new",
+  "name": "Poised",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "New level 18 passive: at full Energy out of combat, your next Energy ability costs 10 less.",
+  "text_es": "Pasiva nueva de nivel 18: con la Energía llena fuera de combate, tu próxima habilidad de Energía cuesta 10 menos."
+}

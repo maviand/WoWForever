@@ -1,0 +1,17 @@
+{
+  "added": 1794401537470,
+  "auto": true,
+  "b": true,
+  "cls": "Shaman",
+  "conf": "off",
+  "date": "2026-11-10",
+  "impact": 2,
+  "kind": "buff",
+  "name": "Weapon imbues + totems",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfixes Nov 10",
+  "src_es": "Hotfixes del 10 nov",
+  "text": "Weapon imbues and weapon totems can now be active together, like Windfury Weapon with Windfury Totem.",
+  "text_es": "Los imbues de arma y los totems de arma ahora pueden estar activos juntos, como Windfury Weapon con Windfury Totem."
+}

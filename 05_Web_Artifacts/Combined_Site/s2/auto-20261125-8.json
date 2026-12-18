@@ -1,0 +1,17 @@
+{
+ "added": 1795622400000,
+ "auto": true,
+ "b": false,
+ "cls": "Druid",
+ "conf": "off",
+ "date": "2026-11-25",
+ "impact": 1,
+ "kind": "fix",
+ "name": "Genesis",
+ "row": null,
+ "spec": "Balance",
+ "src": "Hotfixes Nov 25",
+ "src_es": "Hotfixes del 25 nov",
+ "text": "Genesis now increases Hurricane damage and Tranquility healing as intended.",
+ "text_es": "Genesis ahora sube el daño de Huracán y la sanación de Tranquilidad como debía."
+}

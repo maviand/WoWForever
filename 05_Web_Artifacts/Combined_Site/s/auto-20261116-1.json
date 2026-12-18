@@ -1,0 +1,17 @@
+{
+  "added": 1795006222767,
+  "auto": true,
+  "b": false,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-11-16",
+  "impact": -1,
+  "kind": "fix",
+  "name": "Wild Growth",
+  "row": null,
+  "spec": "Restoration",
+  "src": "Hotfixes Nov 16",
+  "src_es": "Hotfixes del 16 nov",
+  "text": "Ranks of Wild Growth now go on cooldown correctly.",
+  "text_es": "Los rangos de Wild Growth ahora entran en enfriamiento como debe ser."
+}

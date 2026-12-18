@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Rogue",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Opportunity",
+  "row": null,
+  "spec": "Subtlety",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "2 points for 5/10% → 5 points for 4–20% damage to Backstab, Garrote, Ambush and Mutilate.",
+  "text_es": "2 puntos por 5/10% → 5 puntos por 4–20% de daño a Backstab, Garrote, Ambush y Mutilate."
+}

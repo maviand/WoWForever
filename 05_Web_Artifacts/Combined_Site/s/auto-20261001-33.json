@@ -1,0 +1,17 @@
+{
+  "added": 1791407603251,
+  "auto": true,
+  "b": true,
+  "cls": "Warrior",
+  "conf": "off",
+  "date": "2026-10-01",
+  "impact": 0,
+  "kind": "fix",
+  "name": "Rend · Sunder Armor",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 1",
+  "src_es": "Notas de desarrollo 1 oct",
+  "text": "Both now instantly tag enemies to the Warrior.",
+  "text_es": "Ambos ahora marcan al enemigo para el guerrero al instante."
+}

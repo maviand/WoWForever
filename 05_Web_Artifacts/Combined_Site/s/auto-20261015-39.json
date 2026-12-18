@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Hunter",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 1,
+  "kind": "fix",
+  "name": "Improved Mend Pet",
+  "row": null,
+  "spec": "Beast Mastery",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Now reduces Mend Pet's Mana cost instead of increasing it.",
+  "text_es": "Ahora reduce el costo de Mana de Mend Pet en vez de subirlo."
+}

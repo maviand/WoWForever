@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Racial",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Plainsrunning",
+  "row": null,
+  "spec": "Tauren",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Grants 3% mounted speed that stacks with other mount bonuses, but needs a minimum movement rate to stay active.",
+  "text_es": "Da 3% de velocidad montado que se suma a otros bonos, pero hay que moverse a cierto ritmo para mantenerlo."
+}

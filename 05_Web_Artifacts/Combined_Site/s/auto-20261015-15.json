@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Racial",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Touch of the Grave",
+  "row": null,
+  "spec": "Undead",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Proc chance and cooldown adjusted.",
+  "text_es": "Se ajustaron la chance de activación y el cooldown."
+}

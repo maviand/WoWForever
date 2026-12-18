@@ -1,0 +1,17 @@
+{
+  "added": 1793192640667,
+  "auto": true,
+  "b": false,
+  "cls": "Racial",
+  "conf": "off",
+  "date": "2026-10-26",
+  "impact": -1,
+  "kind": "rework",
+  "name": "Read Leyline",
+  "row": null,
+  "spec": "Skyborne",
+  "src": "Dev notes Oct 26",
+  "src_es": "Notas de desarrollo 26 oct",
+  "text": "Regen 100% → 50% for 15 sec, not usable during Innervate; at a Ley Line it grants Attuned for 1 hr (back to 100%).",
+  "text_es": "Regen de 100% → 50% por 15 seg, no se usa con Innervate; en una Ley Line da Attuned por 1 hora (vuelve a 100%)."
+}

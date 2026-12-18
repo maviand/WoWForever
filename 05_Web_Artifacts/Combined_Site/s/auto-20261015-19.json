@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Racial",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Quickness",
+  "row": null,
+  "spec": "Night Elf",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Movement speed bonus now stacks with other movement speed increases.",
+  "text_es": "El bono de velocidad ahora se suma con otros aumentos de velocidad."
+}

@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Shaman",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 2,
+  "kind": "buff",
+  "name": "Lightning Overload",
+  "row": null,
+  "spec": "Elemental",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Chance to cast a duplicate spell 3/7/10% → 10/20/30%.",
+  "text_es": "Chance de lanzar un hechizo duplicado 3/7/10% → 10/20/30%."
+}

@@ -1,0 +1,17 @@
+{
+  "added": 1791982375342,
+  "auto": true,
+  "b": true,
+  "cls": "Hunter",
+  "conf": "off",
+  "date": "2026-10-08",
+  "impact": -1,
+  "kind": "fix",
+  "name": "Attack Power Armor Kits",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 8",
+  "src_es": "Notas de desarrollo 8 oct",
+  "text": "Attack Power Armor Kits no longer give double Ranged Attack Power.",
+  "text_es": "Los Armor Kits de Poder de Ataque ya no dan doble Poder de Ataque a distancia."
+}

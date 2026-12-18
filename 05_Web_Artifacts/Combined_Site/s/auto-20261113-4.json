@@ -1,0 +1,17 @@
+{
+  "added": 1795006222767,
+  "auto": true,
+  "b": false,
+  "cls": "Paladin",
+  "conf": "off",
+  "date": "2026-11-13",
+  "impact": 1,
+  "kind": "rework",
+  "name": "Judgement of Command",
+  "row": null,
+  "spec": "Retribution",
+  "src": "Hotfixes Nov 13",
+  "src_es": "Hotfixes del 13 nov",
+  "text": "Judgement of Command now counts as a melee attack and activates on-hit effects; other Judgements stay ranged.",
+  "text_es": "Judgement of Command ahora cuenta como ataque cuerpo a cuerpo y activa efectos al golpear; los demás Judgements siguen a distancia."
+}

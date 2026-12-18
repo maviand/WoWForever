@@ -1,0 +1,17 @@
+{
+  "added": 1794401537470,
+  "auto": true,
+  "b": false,
+  "cls": "Shaman",
+  "conf": "off",
+  "date": "2026-11-10",
+  "impact": -3,
+  "kind": "nerf",
+  "name": "Stormstrike",
+  "row": null,
+  "spec": "Enhancement",
+  "src": "Hotfixes Nov 10",
+  "src_es": "Hotfixes del 10 nov",
+  "text": "Weapon damage 150% → 100%; cooldown 6 sec → 8 sec.",
+  "text_es": "Daño de arma 150% → 100%; cooldown 6 seg → 8 seg."
+}

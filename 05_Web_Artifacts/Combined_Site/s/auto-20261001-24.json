@@ -1,0 +1,17 @@
+{
+  "added": 1791407603251,
+  "auto": true,
+  "b": true,
+  "cls": "Rogue",
+  "conf": "off",
+  "date": "2026-10-01",
+  "impact": 0,
+  "kind": "fix",
+  "name": "Expose Armor",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 1",
+  "src_es": "Notas de desarrollo 1 oct",
+  "text": "A miss no longer wipes all your combo points.",
+  "text_es": "Fallar ya no te borra todos los puntos de combo."
+}

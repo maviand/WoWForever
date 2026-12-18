@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Paladin",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 3,
+  "kind": "new",
+  "name": "Unsealed Wrath",
+  "row": 7,
+  "spec": "Retribution",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "New 31-point talent: melee hits store your Seal for 15 sec, up to 3 stacks; switching Seals spends them all.",
+  "text_es": "Talento nuevo de 31 puntos: tus golpes guardan tu Seal por 15 seg, hasta 3 stacks; cambiar de Seal los gasta todos."
+}

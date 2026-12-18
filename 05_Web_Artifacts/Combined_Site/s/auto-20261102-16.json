@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Predatory Strikes · Natural Instinct",
+  "row": null,
+  "spec": "Feral",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Column moves only: Predatory Strikes 3 → 1, Natural Instinct 1 → 4.",
+  "text_es": "Solo cambian de columna: Predatory Strikes 3 → 1, Natural Instinct 1 → 4."
+}

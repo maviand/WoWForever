@@ -1,0 +1,17 @@
+{
+ "added": 1796313600000,
+ "auto": true,
+ "b": false,
+ "cls": "Warlock",
+ "conf": "off",
+ "date": "2026-12-03",
+ "impact": 0,
+ "kind": "fix",
+ "name": "Demonic Aegis",
+ "row": null,
+ "spec": "Demonology",
+ "src": "Hotfixes Dec 3",
+ "src_es": "Hotfixes del 3 dic",
+ "text": "Fixed a bug where Demonic Aegis dropped Demon Skin and Demon Armor when entering or leaving an instance.",
+ "text_es": "Corregido: Demonic Aegis quitaba Piel de demonio y Armadura demoníaca al entrar o salir de una instancia."
+}

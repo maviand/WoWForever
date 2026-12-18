@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Rogue",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 0,
+  "kind": "new",
+  "name": "Quick Getaway",
+  "row": 4,
+  "spec": "Subtlety",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "New 2-point row 4 talent: +1 Sap target and +15/30% speed for 3 sec after Sap.",
+  "text_es": "Talento nuevo de 2 puntos en la fila 4: +1 objetivo de Sap y +15/30% de velocidad por 3 seg después de Sap."
+}

@@ -1,0 +1,17 @@
+{
+  "added": 1793192640667,
+  "auto": true,
+  "b": false,
+  "cls": "Racial",
+  "conf": "off",
+  "date": "2026-10-26",
+  "impact": 1,
+  "kind": "buff",
+  "name": "The Human Spirit",
+  "row": null,
+  "spec": "Human",
+  "src": "Dev notes Oct 26",
+  "src_es": "Notas de desarrollo 26 oct",
+  "text": "Spirit bonus 5% → 10%.",
+  "text_es": "El bono de Spirit sube de 5% → 10%."
+}

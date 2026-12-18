@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Priest",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 2,
+  "kind": "new",
+  "name": "Dark Inspiration",
+  "row": 4,
+  "spec": "Shadow",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "New row 4 talent: Mind Blast and full Mind Flay channels give you and your party +3–15% Spirit for 10 sec.",
+  "text_es": "Talento nuevo de fila 4: Mind Blast y Mind Flay completo te dan a ti y tu grupo +3–15% de Spirit por 10 seg."
+}

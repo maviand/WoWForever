@@ -1,0 +1,17 @@
+{
+ "added": 1795622400000,
+ "auto": true,
+ "b": false,
+ "cls": "Warlock",
+ "conf": "off",
+ "date": "2026-11-25",
+ "impact": 1,
+ "kind": "fix",
+ "name": "Pet critical strikes",
+ "row": null,
+ "spec": "All",
+ "src": "Hotfixes Nov 25",
+ "src_es": "Hotfixes del 25 nov",
+ "text": "Pets now have their normal melee crit chance; Succubus and Incubus lose 5% extra crit they had by mistake.",
+ "text_es": "Las mascotas ya tienen su crítico cuerpo a cuerpo normal; Súcubo e Íncubo pierden el 5% extra que tenían por error."
+}

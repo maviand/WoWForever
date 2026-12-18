@@ -1,0 +1,17 @@
+{
+ "added": 1796918400000,
+ "auto": true,
+ "b": false,
+ "cls": "Hunter",
+ "conf": "off",
+ "date": "2026-12-10",
+ "impact": 1,
+ "kind": "fix",
+ "name": "Explosive Trap · Frost Trap",
+ "row": null,
+ "spec": "Survival",
+ "src": "Hotfixes Dec 10",
+ "src_es": "Hotfixes del 10 dic",
+ "text": "Explosive Trap now hits reliably and triggers Entrapment. Several Hunters can keep Explosive and Frost Trap on one target.",
+ "text_es": "Trampa explosiva ahora acierta siempre y activa Atrapamiento. Varios cazadores pueden mantener Trampa explosiva y de escarcha en un mismo objetivo."
+}

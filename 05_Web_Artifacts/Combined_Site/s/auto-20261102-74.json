@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Paladin",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Improved Righteous Fury",
+  "row": null,
+  "spec": "Protection",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Damage reduction 2/4/6% → 3/6/9%.",
+  "text_es": "Reducción de daño 2/4/6% → 3/6/9%."
+}

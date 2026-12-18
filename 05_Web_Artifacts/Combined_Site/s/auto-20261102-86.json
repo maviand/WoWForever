@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Paladin",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Two-Handed Weapon Specialization",
+  "row": 4,
+  "spec": "Retribution",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Moves to row 4; now +2/4/6% Holy and Physical damage and −7/14/20% threat with a two-hander.",
+  "text_es": "Pasa a la fila 4; ahora +2/4/6% de daño Holy y físico y −7/14/20% de amenaza con arma de dos manos."
+}

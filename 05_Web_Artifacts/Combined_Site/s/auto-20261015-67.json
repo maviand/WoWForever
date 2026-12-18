@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Paladin",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": -1,
+  "kind": "fix",
+  "name": "Infusion of Light",
+  "row": null,
+  "spec": "Holy",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "No longer grants 50% increased Holy Shock damage against enemies.",
+  "text_es": "Ya no da 50% más de daño de Holy Shock contra enemigos."
+}

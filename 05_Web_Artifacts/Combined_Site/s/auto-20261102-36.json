@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Hunter",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 2,
+  "kind": "buff",
+  "name": "Trueshot Aura",
+  "row": null,
+  "spec": "Marksmanship",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Ranged Attack Power 15/22/30/40/50 → 20/35/50/75/100 by rank.",
+  "text_es": "Ranged Attack Power 15/22/30/40/50 → 20/35/50/75/100 por rango."
+}

@@ -1,0 +1,17 @@
+{
+  "added": 1791407603251,
+  "auto": true,
+  "b": false,
+  "cls": "Warrior",
+  "conf": "off",
+  "date": "2026-10-01",
+  "impact": 1,
+  "kind": "rework",
+  "name": "Spearing Strike",
+  "row": null,
+  "spec": "Arms",
+  "src": "Dev notes Oct 1",
+  "src_es": "Notas de desarrollo 1 oct",
+  "text": "No longer requires a two-handed weapon; now requires Battle Stance.",
+  "text_es": "Ya no requiere arma de dos manos; ahora requiere Battle Stance."
+}

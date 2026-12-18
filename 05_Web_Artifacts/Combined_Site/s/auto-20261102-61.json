@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Paladin",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Improved Seals",
+  "row": null,
+  "spec": "Holy",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "3 points → 5 points, same 15% max.",
+  "text_es": "3 puntos → 5 puntos, mismo máximo de 15%."
+}

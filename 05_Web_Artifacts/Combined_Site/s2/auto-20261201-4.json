@@ -1,0 +1,17 @@
+{
+ "added": 1796140800000,
+ "auto": true,
+ "b": false,
+ "cls": "Mage",
+ "conf": "off",
+ "date": "2026-12-01",
+ "impact": -1,
+ "kind": "nerf",
+ "name": "Frostfire Bolt · Arcane Blast",
+ "row": null,
+ "spec": "Arcane",
+ "src": "Hotfixes Dec 1",
+ "src_es": "Hotfixes del 1 dic",
+ "text": "Frostfire Bolt no longer gains double the benefit from Arcane Blast stacks.",
+ "text_es": "Descarga de Fuego helado ya no recibe el doble de beneficio de las acumulaciones de Explosión Arcana."
+}

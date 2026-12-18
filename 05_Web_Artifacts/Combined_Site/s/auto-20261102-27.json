@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": true,
+  "cls": "Hunter",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Traps",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Fire and Frost traps now share one 30 sec cooldown instead of separate ones.",
+  "text_es": "Las trampas de Fire y Frost ahora comparten un solo cooldown de 30 seg en vez de tener uno cada una."
+}

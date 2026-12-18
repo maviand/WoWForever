@@ -1,0 +1,17 @@
+{
+  "added": 1796064000000,
+  "auto": true,
+  "b": false,
+  "cls": "Rogue",
+  "conf": "off",
+  "date": "2026-11-20",
+  "impact": 1,
+  "kind": "fix",
+  "name": "Blade Flurry",
+  "row": null,
+  "spec": "Combat",
+  "src": "Hotfixes Nov 20",
+  "src_es": "Hotfixes del 20 nov",
+  "text": "Blade Flurry now correctly hits an additional target with Shank's damage.",
+  "text_es": "Blade Flurry ahora sí pega a un objetivo adicional con el daño de Shank."
+}

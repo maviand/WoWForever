@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Warrior",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 0,
+  "kind": "fix",
+  "name": "Blood Craze · Gore Drinker",
+  "row": null,
+  "spec": "Fury",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Their self-healing no longer generates threat, and Blood Craze no longer triggers while sitting.",
+  "text_es": "Su autocuración ya no genera amenaza, y Blood Craze ya no se activa sentado."
+}

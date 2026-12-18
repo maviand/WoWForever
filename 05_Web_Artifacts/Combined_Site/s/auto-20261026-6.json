@@ -1,0 +1,17 @@
+{
+  "added": 1793192640667,
+  "auto": true,
+  "b": false,
+  "cls": "Racial",
+  "conf": "off",
+  "date": "2026-10-26",
+  "impact": -2,
+  "kind": "nerf",
+  "name": "Endurance",
+  "row": null,
+  "spec": "Tauren",
+  "src": "Dev notes Oct 26",
+  "src_es": "Notas de desarrollo 26 oct",
+  "text": "Loses the 2% critical damage and healing bonus; now only 5% increased Health.",
+  "text_es": "Pierde el bono de 2% de daño y sanación crítica; ahora solo da 5% más de Health."
+}

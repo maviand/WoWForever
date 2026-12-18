@@ -1,0 +1,17 @@
+{
+  "added": 1796064000000,
+  "auto": true,
+  "b": false,
+  "cls": "Priest",
+  "conf": "off",
+  "date": "2026-11-23",
+  "impact": 0,
+  "kind": "fix",
+  "name": "Dark Inspiration",
+  "row": null,
+  "spec": "Shadow",
+  "src": "Hotfixes Nov 23",
+  "src_es": "Hotfixes del 23 nov",
+  "text": "Fixed the wrong Spirit increase when activated by Mind Flay.",
+  "text_es": "Se arregló el aumento de Espíritu incorrecto cuando lo activa Mind Flay."
+}

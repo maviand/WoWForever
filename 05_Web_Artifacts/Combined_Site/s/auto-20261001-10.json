@@ -1,0 +1,17 @@
+{
+  "added": 1791407603251,
+  "auto": true,
+  "b": false,
+  "cls": "Hunter",
+  "conf": "off",
+  "date": "2026-10-01",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Sniper Shot",
+  "row": null,
+  "spec": "Marksmanship",
+  "src": "Dev notes Oct 1",
+  "src_es": "Notas de desarrollo 1 oct",
+  "text": "Range raised to 45 yards; your next 3 shots within 10 sec gain +10 yards range.",
+  "text_es": "El alcance sube a 45 yardas; tus próximos 3 disparos en 10 s ganan +10 yardas de alcance."
+}

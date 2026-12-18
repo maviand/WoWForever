@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": true,
+  "cls": "All",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Class training costs",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Abilities learned at the same level now mostly cost the same; levels 1–60 total about 206–207 gold per class.",
+  "text_es": "Las habilidades del mismo nivel ahora cuestan casi igual; del 1 al 60 son como 206–207 de oro por clase."
+}

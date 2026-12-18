@@ -1,0 +1,17 @@
+{
+  "added": 1795006222767,
+  "auto": true,
+  "b": false,
+  "cls": "All",
+  "conf": "off",
+  "date": "2026-11-13",
+  "impact": 1,
+  "kind": "fix",
+  "name": "Glimmering Mithril Insignia",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfixes Nov 13",
+  "src_es": "Hotfixes del 13 nov",
+  "text": "The Glimmering Mithril Insignia trinket no longer requires the ability to wear Mail.",
+  "text_es": "El abalorio Glimmering Mithril Insignia ya no requiere poder usar Malla."
+}

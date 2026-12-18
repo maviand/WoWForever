@@ -1,0 +1,17 @@
+{
+ "added": 1796659200000,
+ "auto": true,
+ "b": false,
+ "cls": "Druid",
+ "conf": "off",
+ "date": "2026-12-07",
+ "impact": -1,
+ "kind": "nerf",
+ "name": "Bear threat",
+ "row": null,
+ "spec": "Feral",
+ "src": "Hotfixes Dec 7",
+ "src_es": "Hotfixes del 7 dic",
+ "text": "Threat multipliers lowered: Maul 1.2 (was 1.75), Lacerate 1.5 and 2.3 (was 3.33), Primal Bite 2.1 (was 3).",
+ "text_es": "Bajan los multiplicadores de amenaza: Magullar 1.2 (antes 1.75), Lacerate 1.5 y 2.3 (antes 3.33), Primal Bite 2.1 (antes 3)."
+}

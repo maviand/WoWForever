@@ -1,0 +1,17 @@
+{
+  "added": 1791407603251,
+  "auto": true,
+  "b": true,
+  "cls": "Racial",
+  "conf": "off",
+  "date": "2026-10-01",
+  "impact": 0,
+  "kind": "fix",
+  "name": "Cannibalize",
+  "row": null,
+  "spec": "Undead",
+  "src": "Dev notes Oct 1",
+  "src_es": "Notas de desarrollo 1 oct",
+  "text": "Can't be used while you are immune to Physical damage.",
+  "text_es": "No se puede usar mientras eres inmune al daño físico."
+}

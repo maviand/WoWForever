@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": true,
+  "cls": "Mage",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 2,
+  "kind": "new",
+  "name": "Frost Blast",
+  "row": null,
+  "spec": "Frost",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "New level 24 spell: 1.5 sec cast that deals damage and slows by 40%, using Frostbolt talents.",
+  "text_es": "Hechizo nuevo de nivel 24: casteo de 1.5 seg que hace daño y ralentiza 40%, usando talentos de Frostbolt."
+}

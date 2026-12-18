@@ -1,0 +1,17 @@
+{
+  "added": 1793192640667,
+  "auto": true,
+  "b": false,
+  "cls": "Racial",
+  "conf": "one",
+  "date": "2026-10-27",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Berserking",
+  "row": null,
+  "spec": "Troll",
+  "src": "Blue Tracker Oct 27",
+  "src_es": "Blue Tracker 27 oct",
+  "text": "Duration 10 sec → 15 sec (one mirror of the Oct 27 addendum; not in other copies).",
+  "text_es": "Duración de 10 seg → 15 seg (sale en un solo espejo del addendum del 27 oct; no en otras copias)."
+}

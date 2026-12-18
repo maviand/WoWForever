@@ -1,0 +1,17 @@
+{
+  "added": 1792587090466,
+  "auto": true,
+  "b": true,
+  "cls": "Mage",
+  "conf": "one",
+  "date": "2026-10-20",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Frost Ward",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfix report Oct 20",
+  "src_es": "Reporte de hotfix 20 oct",
+  "text": "Absorb +10% (Rank 1 162 → 178) and now adds 10% of your Frost spell power.",
+  "text_es": "Absorbe 10% más (Rango 1 162 → 178) y ahora suma 10% de tu poder de hechizos de Escarcha."
+}

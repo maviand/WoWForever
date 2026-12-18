@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Racial",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 1,
+  "kind": "rework",
+  "name": "Endurance",
+  "row": null,
+  "spec": "Tauren",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Now grants 2% increased critical damage and healing instead of 1% hit chance.",
+  "text_es": "Ahora da 2% más de daño y sanación crítica en vez de 1% de hit."
+}

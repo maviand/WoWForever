@@ -1,0 +1,17 @@
+{
+  "added": 1795006222767,
+  "auto": true,
+  "b": false,
+  "cls": "All",
+  "conf": "off",
+  "date": "2026-11-13",
+  "impact": -1,
+  "kind": "fix",
+  "name": "Gloves of Holy Might",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfixes Nov 13",
+  "src_es": "Hotfixes del 13 nov",
+  "text": "Gloves of Holy Might now only trigger from harmful, damaging spells and abilities, and their tooltip is corrected.",
+  "text_es": "Gloves of Holy Might ahora solo se activan con hechizos y habilidades dañinas, y su descripción fue corregida."
+}

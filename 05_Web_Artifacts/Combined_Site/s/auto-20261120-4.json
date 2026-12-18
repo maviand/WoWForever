@@ -1,0 +1,17 @@
+{
+  "added": 1796064000000,
+  "auto": true,
+  "b": true,
+  "cls": "Rogue",
+  "conf": "one",
+  "date": "2026-11-20",
+  "impact": 2,
+  "kind": "buff",
+  "name": "Shank",
+  "row": null,
+  "spec": "All",
+  "src": "Datamined Nov 20",
+  "src_es": "Datamineo 20 nov",
+  "text": "Datamined: Shank can now apply Poisons and trigger weapon enchantments.",
+  "text_es": "Datamineado: Shank ahora puede aplicar venenos y activar encantamientos de arma."
+}

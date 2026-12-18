@@ -1,0 +1,17 @@
+{
+  "added": 1793192640667,
+  "auto": true,
+  "b": false,
+  "cls": "Racial",
+  "conf": "off",
+  "date": "2026-10-26",
+  "impact": -2,
+  "kind": "removed",
+  "name": "Earth Fury",
+  "row": null,
+  "spec": "Dwarf",
+  "src": "Dev notes Oct 26",
+  "src_es": "Notas de desarrollo 26 oct",
+  "text": "Earth Fury (2% increased critical damage and healing) is removed.",
+  "text_es": "Quitaron Earth Fury (2% más de daño y sanación crítica)."
+}

@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": true,
+  "cls": "Priest",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Shadow Word: Death",
+  "row": null,
+  "spec": "Shadow",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Backlash if the target survives 10% → 30% of max Health; a miss no longer hurts you.",
+  "text_es": "Daño de rebote si el objetivo sobrevive 10% → 30% de tu vida máx; fallar ya no te hace daño."
+}

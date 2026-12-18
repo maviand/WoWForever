@@ -1,0 +1,17 @@
+{
+  "added": 1792587090466,
+  "auto": true,
+  "b": false,
+  "cls": "Warlock",
+  "conf": "one",
+  "date": "2026-10-16",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Amplify Curse",
+  "row": null,
+  "spec": "Affliction",
+  "src": "Hotfix report Oct 16",
+  "src_es": "Reporte de hotfix 16 oct",
+  "text": "Amplify Curse's bonus to Curse of Exhaustion 50% → 20%.",
+  "text_es": "El bono de Amplify Curse a Curse of Exhaustion baja 50% → 20%."
+}

@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Naturalist",
+  "row": null,
+  "spec": "Restoration",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Damage bonus 1/2/3/4/5% → 2/4/6/8/10%; also cuts Wild Growth cast time by 0.1–0.5 sec.",
+  "text_es": "Bono de daño 1/2/3/4/5% → 2/4/6/8/10%; además baja 0.1–0.5 seg el casteo de Wild Growth."
+}

@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Paladin",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 1,
+  "kind": "rework",
+  "name": "Swift Judgement",
+  "row": null,
+  "spec": "Protection",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Now instantly unleashes your active Seal on its own cooldown, instead of resetting Judgement.",
+  "text_es": "Ahora suelta al instante tu Seal activo con su propio cooldown, en vez de reiniciar Judgement."
+}

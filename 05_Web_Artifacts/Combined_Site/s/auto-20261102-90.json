@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Paladin",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 0,
+  "kind": "new",
+  "name": "Turn Evil",
+  "row": 5,
+  "spec": "Retribution",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "New row 5 talent: Turn Undead cast −0.5/1 sec, cooldown −5/10 sec, and it works on Demons.",
+  "text_es": "Talento nuevo en la fila 5: Turn Undead −0.5/1 seg de casteo, −5/10 seg de cooldown, y funciona con Demonios."
+}

@@ -1,0 +1,17 @@
+{
+ "added": 1796400000000,
+ "auto": true,
+ "b": false,
+ "cls": "Hunter",
+ "conf": "off",
+ "date": "2026-12-04",
+ "impact": -1,
+ "kind": "nerf",
+ "name": "Lone Wolf",
+ "row": null,
+ "spec": "All",
+ "src": "Hotfixes Dec 4",
+ "src_es": "Hotfixes del 4 dic",
+ "text": "Lone Wolf now increases damage by 15% without a pet (was 20%).",
+ "text_es": "Lobo solitario ahora sube el daño un 15% sin mascota (antes 20%)."
+}

@@ -1,0 +1,17 @@
+{
+  "added": 1791407603251,
+  "auto": true,
+  "b": false,
+  "cls": "Paladin",
+  "conf": "off",
+  "date": "2026-10-01",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Redoubt",
+  "row": null,
+  "spec": "Protection",
+  "src": "Dev notes Oct 1",
+  "src_es": "Notas de desarrollo 1 oct",
+  "text": "Block chance 6/12/18/24/30% → 4/8/12/16/20%.",
+  "text_es": "Probabilidad de bloqueo 6/12/18/24/30% → 4/8/12/16/20%."
+}

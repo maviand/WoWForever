@@ -1,0 +1,17 @@
+{
+  "added": 1795006222767,
+  "auto": true,
+  "b": false,
+  "cls": "Shaman",
+  "conf": "off",
+  "date": "2026-11-16",
+  "impact": -1,
+  "kind": "fix",
+  "name": "Maelstrom Weapon",
+  "row": null,
+  "spec": "Enhancement",
+  "src": "Hotfixes Nov 16",
+  "src_es": "Hotfixes del 16 nov",
+  "text": "Maelstrom Weapon can no longer benefit two casts.",
+  "text_es": "Maelstrom Weapon ya no puede beneficiar dos lanzamientos."
+}

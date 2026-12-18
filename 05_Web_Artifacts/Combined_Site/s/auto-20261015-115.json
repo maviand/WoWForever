@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": true,
+  "cls": "Warlock",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": -1,
+  "kind": "fix",
+  "name": "Curse of Recklessness",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Multiple Curse of Recklessness debuffs no longer stack on one target.",
+  "text_es": "Varios Curse of Recklessness ya no se apilan en un mismo objetivo."
+}

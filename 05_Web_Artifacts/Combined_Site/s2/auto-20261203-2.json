@@ -1,0 +1,17 @@
+{
+ "added": 1796313600000,
+ "auto": true,
+ "b": false,
+ "cls": "Rogue",
+ "conf": "off",
+ "date": "2026-12-03",
+ "impact": -1,
+ "kind": "fix",
+ "name": "Relentless Strikes",
+ "row": null,
+ "spec": "Assassination",
+ "src": "Hotfixes Dec 3",
+ "src_es": "Hotfixes del 3 dic",
+ "text": "Fixed a bug where Relentless Strikes always behaved as if it had 5/5 points.",
+ "text_es": "Corregido: Golpes implacables actuaba siempre como si tuviera 5/5 puntos."
+}

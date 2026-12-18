@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Mage",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 2,
+  "kind": "new",
+  "name": "Arcane Wrath",
+  "row": null,
+  "spec": "Arcane",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "New 16-point talent: 3.5 sec cast, Fireball-like damage plus Spell Power equal to 5% max Mana, 6 sec cooldown.",
+  "text_es": "Talento nuevo de 16 puntos: casteo de 3.5 seg, daño tipo Fireball más Spell Power igual al 5% del Mana máximo, cooldown de 6 seg."
+}

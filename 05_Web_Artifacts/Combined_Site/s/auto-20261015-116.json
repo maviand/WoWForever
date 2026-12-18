@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Warlock",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Grim Reach",
+  "row": null,
+  "spec": "Affliction",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Replaces Malediction: +10/20% range on Affliction spells.",
+  "text_es": "Reemplaza Malediction: +10/20% de alcance a hechizos de Affliction."
+}

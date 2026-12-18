@@ -1,0 +1,17 @@
+{
+ "added": 1796659200000,
+ "auto": true,
+ "b": false,
+ "cls": "Shaman",
+ "conf": "off",
+ "date": "2026-12-07",
+ "impact": 2,
+ "kind": "buff",
+ "name": "Call of Thunder · Lightning Mastery",
+ "row": null,
+ "spec": "Elemental",
+ "src": "Hotfixes Dec 7",
+ "src_es": "Hotfixes del 7 dic",
+ "text": "Call of Thunder also cuts Lightning Bolt and Chain Lightning mana cost by 50%. Lightning Mastery cooldown 2 min (was 3 min).",
+ "text_es": "Llamada del trueno también reduce 50% el maná de Descarga de relámpagos y Cadena de relámpagos. Lightning Mastery: 2 min de reutilización (antes 3)."
+}

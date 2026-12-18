@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Warlock",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Improved Drains",
+  "row": null,
+  "spec": "Affliction",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Now increases Mana drained by Drain Mana and no longer boosts Wrack damage.",
+  "text_es": "Ahora sube el Mana que roba Drain Mana y ya no sube el daño de Wrack."
+}

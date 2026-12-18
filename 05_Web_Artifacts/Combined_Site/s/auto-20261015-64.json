@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": true,
+  "cls": "Paladin",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": -2,
+  "kind": "nerf",
+  "name": "Consecration",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Spell Power coefficient per tick 0.095 → 0.042.",
+  "text_es": "Coeficiente de Spell Power por tick 0.095 → 0.042."
+}

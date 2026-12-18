@@ -1,0 +1,17 @@
+{
+  "added": 1793192640667,
+  "auto": true,
+  "b": false,
+  "cls": "Racial",
+  "conf": "off",
+  "date": "2026-10-26",
+  "impact": -2,
+  "kind": "nerf",
+  "name": "Ruthless",
+  "row": null,
+  "spec": "Human",
+  "src": "Dev notes Oct 26",
+  "src_es": "Notas de desarrollo 26 oct",
+  "text": "Critical strike chance bonus 2% → 1%.",
+  "text_es": "El bono de probabilidad de crítico baja de 2% → 1%."
+}

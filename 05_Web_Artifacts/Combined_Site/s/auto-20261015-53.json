@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Mage",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 1,
+  "kind": "rework",
+  "name": "Fire Power",
+  "row": null,
+  "spec": "Fire",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Now 3 points: +1/2/3% Fire damage per Fire effect on the target, up to +12%.",
+  "text_es": "Ahora son 3 puntos: +1/2/3% de daño de Fire por cada efecto de Fire en el objetivo, hasta +12%."
+}

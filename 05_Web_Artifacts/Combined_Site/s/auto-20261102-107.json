@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Rogue",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 1,
+  "kind": "new",
+  "name": "Blood Splatter",
+  "row": 3,
+  "spec": "Assassination",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "New row 3 talent: Rupture lasts 6 sec longer and Garrote 9 sec longer.",
+  "text_es": "Talento nuevo en la fila 3: Rupture dura 6 seg más y Garrote 9 seg más."
+}

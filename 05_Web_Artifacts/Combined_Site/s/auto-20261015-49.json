@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Mage",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": -1,
+  "kind": "fix",
+  "name": "Clearcasting",
+  "row": null,
+  "spec": "Arcane",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "No longer rolls per target hit, or procs from Dampen/Amplify Magic or out-of-combat casts.",
+  "text_es": "Ya no tira por cada objetivo golpeado, ni se activa con Dampen/Amplify Magic o casteos fuera de combate."
+}

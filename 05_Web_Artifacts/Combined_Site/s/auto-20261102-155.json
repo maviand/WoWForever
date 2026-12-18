@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": true,
+  "cls": "Warrior",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Slam",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Cooldown 18 sec → 15 sec.",
+  "text_es": "Cooldown 18 seg → 15 seg."
+}

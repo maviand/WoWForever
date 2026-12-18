@@ -1,0 +1,17 @@
+{
+  "added": 1791407603251,
+  "auto": true,
+  "b": true,
+  "cls": "Warrior",
+  "conf": "off",
+  "date": "2026-10-01",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Berserker Rage",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 1",
+  "src_es": "Notas de desarrollo 1 oct",
+  "text": "Learned at level 30 instead of 32.",
+  "text_es": "Se aprende en el nivel 30 en vez del 32."
+}

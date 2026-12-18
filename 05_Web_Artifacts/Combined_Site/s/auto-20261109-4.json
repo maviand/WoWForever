@@ -1,0 +1,17 @@
+{
+  "added": 1794401537470,
+  "auto": true,
+  "b": false,
+  "cls": "Mage",
+  "conf": "off",
+  "date": "2026-11-09",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Arcane Concentration",
+  "row": null,
+  "spec": "Arcane",
+  "src": "Hotfixes Nov 9",
+  "src_es": "Hotfixes del 9 nov",
+  "text": "Proc chance is now split across the cast and each bolt, instead of 10% on the cast plus 10% per bolt.",
+  "text_es": "La chance de proc ahora se reparte entre el cast y cada bolt, en vez de 10% en el cast más 10% por cada bolt."
+}

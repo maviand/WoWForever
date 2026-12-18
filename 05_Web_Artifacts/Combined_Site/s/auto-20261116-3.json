@@ -1,0 +1,17 @@
+{
+  "added": 1795006222767,
+  "auto": true,
+  "b": false,
+  "cls": "Priest",
+  "conf": "off",
+  "date": "2026-11-16",
+  "impact": -1,
+  "kind": "fix",
+  "name": "Dark Inspiration",
+  "row": null,
+  "spec": "Shadow",
+  "src": "Hotfixes Nov 16",
+  "src_es": "Hotfixes del 16 nov",
+  "text": "Dark Inspiration no longer stacks when several Shadow Priests are in the same party.",
+  "text_es": "Dark Inspiration ya no se acumula cuando hay varios Shadow Priests en el mismo grupo."
+}

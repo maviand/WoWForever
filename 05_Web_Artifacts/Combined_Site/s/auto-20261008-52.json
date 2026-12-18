@@ -1,0 +1,17 @@
+{
+  "added": 1791982375342,
+  "auto": true,
+  "b": true,
+  "cls": "All",
+  "conf": "off",
+  "date": "2026-10-08",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Truthseeker's Bow",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 8",
+  "src_es": "Notas de desarrollo 8 oct",
+  "text": "Truthseeker's Bow now requires level 40; the other two rewards in that chain now match.",
+  "text_es": "Truthseeker's Bow ahora requiere nivel 40; las otras dos recompensas de esa cadena ahora van igual."
+}

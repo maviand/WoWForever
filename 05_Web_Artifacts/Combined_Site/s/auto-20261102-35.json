@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Hunter",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 2,
+  "kind": "buff",
+  "name": "Sniper Shot",
+  "row": null,
+  "spec": "Marksmanship",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Bonus damage on all ranks doubled (+100%).",
+  "text_es": "El daño extra de todos los rangos se duplica (+100%)."
+}

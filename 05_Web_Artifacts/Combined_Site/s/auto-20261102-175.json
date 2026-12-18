@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": true,
+  "cls": "Racial",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 0,
+  "kind": "fix",
+  "name": "Dark Sacrifice",
+  "row": null,
+  "spec": "Undead",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "The Undead Priest racial no longer breaks crowd control.",
+  "text_es": "La racial del Sacerdote No-muerto ya no rompe el control de masas."
+}

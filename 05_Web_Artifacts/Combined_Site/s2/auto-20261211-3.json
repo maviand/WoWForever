@@ -1,0 +1,17 @@
+{
+ "added": 1797004800000,
+ "auto": true,
+ "b": false,
+ "cls": "Warlock",
+ "conf": "off",
+ "date": "2026-12-11",
+ "impact": 1,
+ "kind": "buff",
+ "name": "Drain Life (low ranks)",
+ "row": null,
+ "spec": "All",
+ "src": "Hotfixes Dec 11",
+ "src_es": "Hotfixes del 11 dic",
+ "text": "Drain Life ranks 1–5 deal 9–20% more. Rank 6 is unchanged.",
+ "text_es": "Drenar vida rangos 1–5 hace 9–20% más. El rango 6 no cambia."
+}

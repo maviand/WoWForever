@@ -1,0 +1,17 @@
+{
+  "added": 1793192640667,
+  "auto": true,
+  "b": false,
+  "cls": "Racial",
+  "conf": "off",
+  "date": "2026-10-26",
+  "impact": 1,
+  "kind": "rework",
+  "name": "Plainsrunning",
+  "row": null,
+  "spec": "Tauren",
+  "src": "Dev notes Oct 26",
+  "src_es": "Notas de desarrollo 26 oct",
+  "text": "Speed per stack 1% → 2% and cap 30% → 60%, but it no longer adds mounted speed.",
+  "text_es": "Velocidad por stack de 1% → 2% y tope de 30% → 60%, pero ya no da velocidad montado."
+}

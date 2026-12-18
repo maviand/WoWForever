@@ -1,0 +1,17 @@
+{
+  "added": 1791407603251,
+  "auto": true,
+  "b": false,
+  "cls": "Priest",
+  "conf": "off",
+  "date": "2026-10-01",
+  "impact": -1,
+  "kind": "fix",
+  "name": "Shadow Word: Death · Early Demise",
+  "row": null,
+  "spec": "Shadow",
+  "src": "Dev notes Oct 1",
+  "src_es": "Notas de desarrollo 1 oct",
+  "text": "Shadow Word: Death no longer always gets the Early Demise bonus regardless of target health.",
+  "text_es": "Shadow Word: Death ya no recibe siempre el bono de Early Demise sin importar la salud del objetivo."
+}

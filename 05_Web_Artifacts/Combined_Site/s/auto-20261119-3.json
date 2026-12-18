@@ -1,0 +1,17 @@
+{
+  "added": 1796064000000,
+  "auto": true,
+  "b": false,
+  "cls": "Paladin",
+  "conf": "off",
+  "date": "2026-11-19",
+  "impact": 1,
+  "kind": "fix",
+  "name": "Two-Handed Weapon Specialization",
+  "row": null,
+  "spec": "Retribution",
+  "src": "Hotfixes Nov 19",
+  "src_es": "Hotfixes del 19 nov",
+  "text": "Now correctly increases all Holy damage you deal while a two-handed weapon is equipped.",
+  "text_es": "Ahora sí aumenta todo tu daño Sagrado mientras tienes un arma de dos manos equipada."
+}

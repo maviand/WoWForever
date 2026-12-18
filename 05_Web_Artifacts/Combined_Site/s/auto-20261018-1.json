@@ -1,0 +1,17 @@
+{
+  "added": 1792587090466,
+  "auto": true,
+  "b": true,
+  "cls": "Priest",
+  "conf": "one",
+  "date": "2026-10-18",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Holy Fire",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfix report Oct 18",
+  "src_es": "Reporte de hotfix 18 oct",
+  "text": "Holy Fire Rank 1 damage 57–70 → 53–65.",
+  "text_es": "El daño de Holy Fire Rango 1 baja 57–70 → 53–65."
+}

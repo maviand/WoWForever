@@ -1,0 +1,17 @@
+{
+  "added": 1792587090466,
+  "auto": true,
+  "b": false,
+  "cls": "Paladin",
+  "conf": "one",
+  "date": "2026-10-16",
+  "impact": 2,
+  "kind": "buff",
+  "name": "Champion of the Light",
+  "row": null,
+  "spec": "Retribution",
+  "src": "Hotfix report Oct 16",
+  "src_es": "Reporte de hotfix 16 oct",
+  "text": "Hotfix reverts the Oct 15 nerf: Intellect to spell damage 10/20/30% → 20/40/60%.",
+  "text_es": "Un hotfix revierte el nerf del 15 oct: Intelecto a daño de hechizos 10/20/30% → 20/40/60%."
+}

@@ -1,0 +1,17 @@
+{
+  "added": 1791407603251,
+  "auto": true,
+  "b": false,
+  "cls": "Mage",
+  "conf": "off",
+  "date": "2026-10-01",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Combustion",
+  "row": null,
+  "spec": "Fire",
+  "src": "Dev notes Oct 1",
+  "src_es": "Notas de desarrollo 1 oct",
+  "text": "Charges 4 → 3.",
+  "text_es": "Cargas 4 → 3."
+}

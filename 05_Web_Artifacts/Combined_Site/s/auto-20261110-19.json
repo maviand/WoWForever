@@ -1,0 +1,17 @@
+{
+  "added": 1794401537470,
+  "auto": true,
+  "b": false,
+  "cls": "Warlock",
+  "conf": "off",
+  "date": "2026-11-10",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Bane of Havoc",
+  "row": null,
+  "spec": "Destruction",
+  "src": "Hotfixes Nov 10",
+  "src_es": "Hotfixes del 10 nov",
+  "text": "Bane of Havoc now triggers the global cooldown.",
+  "text_es": "Bane of Havoc ahora activa el global cooldown."
+}

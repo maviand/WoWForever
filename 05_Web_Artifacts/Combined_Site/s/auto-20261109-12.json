@@ -1,0 +1,17 @@
+{
+  "added": 1794401537470,
+  "auto": true,
+  "b": false,
+  "cls": "All",
+  "conf": "off",
+  "date": "2026-11-09",
+  "impact": 0,
+  "kind": "fix",
+  "name": "Berdun's Trusty Rifle",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfixes Nov 9",
+  "src_es": "Hotfixes del 9 nov",
+  "text": "Berdun's Trusty Rifle no longer has random stats and is no longer Bind on Equip.",
+  "text_es": "Berdun's Trusty Rifle ya no tiene stats al azar y ya no es Bind on Equip."
+}

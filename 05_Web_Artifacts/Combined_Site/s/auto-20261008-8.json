@@ -1,0 +1,17 @@
+{
+  "added": 1791982375342,
+  "auto": true,
+  "b": true,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-10-08",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Form-overriding effects",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 8",
+  "src_es": "Notas de desarrollo 8 oct",
+  "text": "Effects that override your form are more limited, closer to Classic; Noggenfogger Elixir still transforms you.",
+  "text_es": "Los efectos que te sacan de la forma son más limitados, como en Classic; Noggenfogger Elixir todavía te transforma."
+}

@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Swiftmend",
+  "row": null,
+  "spec": "Restoration",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Now needs your own Rejuvenation or Regrowth on the target, and doesn't consume it.",
+  "text_es": "Ahora necesita tu propio Rejuvenation o Regrowth en el objetivo, y no lo consume."
+}

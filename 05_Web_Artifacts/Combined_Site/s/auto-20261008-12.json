@@ -1,0 +1,17 @@
+{
+  "added": 1791982375342,
+  "auto": true,
+  "b": false,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-10-08",
+  "impact": 0,
+  "kind": "fix",
+  "name": "Thick Hide",
+  "row": null,
+  "spec": "Feral",
+  "src": "Dev notes Oct 8",
+  "src_es": "Notas de desarrollo 8 oct",
+  "text": "Thick Hide is now implemented in code rather than script.",
+  "text_es": "Thick Hide ahora está implementado en el código y no por script."
+}

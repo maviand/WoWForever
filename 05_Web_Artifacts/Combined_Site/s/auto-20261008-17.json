@@ -1,0 +1,17 @@
+{
+  "added": 1791982375342,
+  "auto": true,
+  "b": false,
+  "cls": "Hunter",
+  "conf": "off",
+  "date": "2026-10-08",
+  "impact": 2,
+  "kind": "fix",
+  "name": "Unleashed Fury",
+  "row": null,
+  "spec": "Beast Mastery",
+  "src": "Dev notes Oct 8",
+  "src_es": "Notas de desarrollo 8 oct",
+  "text": "Unleashed Fury now correctly increases your pet's damage.",
+  "text_es": "Unleashed Fury ahora sí aumenta el daño de tu mascota como debe."
+}

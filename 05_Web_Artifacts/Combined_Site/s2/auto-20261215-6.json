@@ -1,0 +1,17 @@
+{
+ "added": 1797350400000,
+ "auto": true,
+ "b": false,
+ "cls": "Warrior",
+ "conf": "off",
+ "date": "2026-12-15",
+ "impact": 1,
+ "kind": "buff",
+ "name": "Mortal Strike · Spearing Strike",
+ "row": null,
+ "spec": "All",
+ "src": "Hotfixes Dec 15",
+ "src_es": "Hotfixes del 15 dic",
+ "text": "Mortal Strike deals 150% weapon damage (was 100%). Spearing Strike generates 15 Rage instead of costing it, on a 15 sec cooldown (was 20).",
+ "text_es": "Golpe mortal hace 150% de daño de arma (antes 100%). Spearing Strike genera 15 de Ira en vez de costarla, con 15 s de reutilización (antes 20)."
+}

@@ -1,0 +1,17 @@
+{
+  "added": 1791982375342,
+  "auto": true,
+  "b": false,
+  "cls": "Warlock",
+  "conf": "off",
+  "date": "2026-10-08",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Demonic Brand",
+  "row": null,
+  "spec": "Demonology",
+  "src": "Dev notes Oct 8",
+  "src_es": "Notas de desarrollo 8 oct",
+  "text": "Its bonus pet damage now only causes high threat when it deals Shadow damage.",
+  "text_es": "El daño extra de la mascota ahora solo genera amenaza alta cuando hace daño de Sombra."
+}

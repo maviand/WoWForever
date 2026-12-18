@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Shaman",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 3,
+  "kind": "buff",
+  "name": "Stormstrike",
+  "row": null,
+  "spec": "Enhancement",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Normalized weapon damage 100% → 150%; cooldown 8 sec → 6 sec.",
+  "text_es": "Daño de arma normalizado 100% → 150%; cooldown 8 seg → 6 seg."
+}

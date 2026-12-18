@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Warrior",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 2,
+  "kind": "new",
+  "name": "Improved Whirlwind",
+  "row": 6,
+  "spec": "Fury",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "New row 6 talent: Whirlwind cooldown −1/2 sec and +15/30% damage to the closest enemy.",
+  "text_es": "Talento nuevo en la fila 6: Whirlwind −1/2 seg de cooldown y +15/30% de daño al enemigo más cerca."
+}

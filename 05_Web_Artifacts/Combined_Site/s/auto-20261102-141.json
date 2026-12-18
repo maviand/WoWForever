@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Shaman",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 2,
+  "kind": "buff",
+  "name": "Maelstrom Weapon",
+  "row": null,
+  "spec": "Enhancement",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Proc chance doubled.",
+  "text_es": "La chance de activarse se duplica."
+}

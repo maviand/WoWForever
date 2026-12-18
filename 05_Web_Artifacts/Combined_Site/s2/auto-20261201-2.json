@@ -1,0 +1,17 @@
+{
+ "added": 1796140800000,
+ "auto": true,
+ "b": false,
+ "cls": "All",
+ "conf": "off",
+ "date": "2026-12-01",
+ "impact": 1,
+ "kind": "buff",
+ "name": "Food, drink, bandages and potions",
+ "row": null,
+ "spec": "All",
+ "src": "Hotfixes Dec 1",
+ "src_es": "Hotfixes del 1 dic",
+ "text": "Health from bandages, food and healing potions and mana from drinks are 25% higher.",
+ "text_es": "La salud de vendas, comida y pociones de sanación y el maná de las bebidas suben 25%."
+}

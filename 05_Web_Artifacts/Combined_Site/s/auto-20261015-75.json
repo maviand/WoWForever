@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": true,
+  "cls": "Priest",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Shadow Word: Death",
+  "row": null,
+  "spec": "Shadow",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Cooldown 12 sec → 18 sec.",
+  "text_es": "Cooldown 12 seg → 18 seg."
+}

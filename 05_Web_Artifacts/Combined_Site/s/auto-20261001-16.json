@@ -1,0 +1,17 @@
+{
+  "added": 1791407603251,
+  "auto": true,
+  "b": false,
+  "cls": "Mage",
+  "conf": "off",
+  "date": "2026-10-01",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Winter's Chill",
+  "row": null,
+  "spec": "Frost",
+  "src": "Dev notes Oct 1",
+  "src_es": "Notas de desarrollo 1 oct",
+  "text": "The debuff no longer rolls to be resisted, since the triggering spell already hit.",
+  "text_es": "El perjuicio ya no puede ser resistido, porque el hechizo que lo activa ya acertó."
+}

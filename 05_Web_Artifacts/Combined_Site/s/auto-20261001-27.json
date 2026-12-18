@@ -1,0 +1,17 @@
+{
+  "added": 1791407603251,
+  "auto": true,
+  "b": true,
+  "cls": "Shaman",
+  "conf": "off",
+  "date": "2026-10-01",
+  "impact": 1,
+  "kind": "fix",
+  "name": "Totemic Recall",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 1",
+  "src_es": "Notas de desarrollo 1 oct",
+  "text": "Now restores Mana as intended.",
+  "text_es": "Ahora restaura maná como debía."
+}

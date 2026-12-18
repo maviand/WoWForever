@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Rogue",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Seal Fate",
+  "row": null,
+  "spec": "Assassination",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Now 3 points: 33/66/100% chance for combo point crits to add an extra combo point.",
+  "text_es": "Ahora son 3 puntos: 33/66/100% de chance de que los críticos de combo den un punto de combo extra."
+}

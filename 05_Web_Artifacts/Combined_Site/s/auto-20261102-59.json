@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": true,
+  "cls": "Paladin",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Judgement of Fury",
+  "row": null,
+  "spec": "Protection",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Taunt duration 4 sec → 3 sec.",
+  "text_es": "Duración del taunt 4 seg → 3 seg."
+}

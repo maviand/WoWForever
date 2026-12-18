@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Priest",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 0,
+  "kind": "fix",
+  "name": "Devouring Contagion",
+  "row": null,
+  "spec": "Shadow",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "No longer spreads Devouring Plague when it spreads from a critter.",
+  "text_es": "Ya no salta Devouring Plague cuando salta desde un bichito."
+}

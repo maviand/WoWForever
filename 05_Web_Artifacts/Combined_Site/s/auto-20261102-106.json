@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Rogue",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Lethality",
+  "row": null,
+  "spec": "Assassination",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "5 points for 4–20% crit damage → 2 points for 10/20%.",
+  "text_es": "5 puntos por 4–20% de daño crítico → 2 puntos por 10/20%."
+}

@@ -1,0 +1,17 @@
+{
+  "added": 1791982375342,
+  "auto": true,
+  "b": true,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-10-08",
+  "impact": 1,
+  "kind": "fix",
+  "name": "Enchant Weapon - Recovery",
+  "row": null,
+  "spec": "Feral",
+  "src": "Dev notes Oct 8",
+  "src_es": "Notas de desarrollo 8 oct",
+  "text": "Enchant Weapon - Recovery now works while shapeshifted.",
+  "text_es": "Enchant Weapon - Recovery ahora funciona estando en forma animal."
+}

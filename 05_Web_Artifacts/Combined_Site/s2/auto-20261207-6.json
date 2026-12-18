@@ -1,0 +1,17 @@
+{
+ "added": 1796659200000,
+ "auto": true,
+ "b": false,
+ "cls": "Rogue",
+ "conf": "off",
+ "date": "2026-12-07",
+ "impact": 1,
+ "kind": "buff",
+ "name": "Mutilate",
+ "row": null,
+ "spec": "Assassination",
+ "src": "Hotfixes Dec 7",
+ "src_es": "Hotfixes del 7 dic",
+ "text": "Mutilate deals 100% weapon damage (was 90%) and 50% more to poisoned targets (was 20%).",
+ "text_es": "Mutilar hace 100% de daño de arma (antes 90%) y 50% más a objetivos envenenados (antes 20%)."
+}

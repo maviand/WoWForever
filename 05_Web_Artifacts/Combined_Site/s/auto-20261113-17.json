@@ -1,0 +1,17 @@
+{
+  "added": 1795006222767,
+  "auto": true,
+  "b": false,
+  "cls": "All",
+  "conf": "off",
+  "date": "2026-11-13",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Channeler's Ring",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfixes Nov 13",
+  "src_es": "Hotfixes del 13 nov",
+  "text": "Channeler's Ring now has Spell Power (was Spirit).",
+  "text_es": "Channeler's Ring ahora tiene Poder con hechizos (antes Espíritu)."
+}

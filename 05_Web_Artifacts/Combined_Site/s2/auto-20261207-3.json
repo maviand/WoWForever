@@ -1,0 +1,17 @@
+{
+ "added": 1796659200000,
+ "auto": true,
+ "b": false,
+ "cls": "Paladin",
+ "conf": "off",
+ "date": "2026-12-07",
+ "impact": 1,
+ "kind": "rework",
+ "name": "Righteous Fury · Seal of Fury",
+ "row": null,
+ "spec": "Protection",
+ "src": "Hotfixes Dec 7",
+ "src_es": "Hotfixes del 7 dic",
+ "text": "Righteous Fury threat bonus 80% (was 33%). Seal of Fury, Judgement of Fury and Holy Shield damage down about 18%; Seal of Fury now converts 100% of its damage into an absorb (was 50%). Improved Righteous Fury 4/8/12% damage reduction (was 3/6/9%).",
+ "text_es": "Furia justa da 80% de amenaza extra (antes 33%). Seal of Fury, Judgement of Fury y Escudo sagrado hacen 18% menos daño aprox.; Seal of Fury ahora convierte el 100% de su daño en absorción (antes 50%). Furia justa mejorada reduce 4/8/12% el daño (antes 3/6/9%)."
+}

@@ -1,0 +1,17 @@
+{
+ "added": 1796745600000,
+ "auto": true,
+ "b": false,
+ "cls": "Hunter",
+ "conf": "off",
+ "date": "2026-12-08",
+ "impact": 1,
+ "kind": "rework",
+ "name": "Pets",
+ "row": null,
+ "spec": "All",
+ "src": "Hotfixes Dec 8",
+ "src_es": "Hotfixes del 8 dic",
+ "text": "Pet base health and health scaling +25%, Mend Pet +25%, pet auto attack damage −20% (bug fix). Pets now take hit chance from your Ranged Hit.",
+ "text_es": "Salud base y escalado de salud de mascotas +25%, Aliviar mascota +25%, daño de autoataque de mascota −20% (corrección). Las mascotas ahora toman su golpe de tu golpe a distancia."
+}

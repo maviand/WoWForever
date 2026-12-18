@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "All",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Draught of Predatory Senses",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Now a Potion that shares the Combat Potion cooldown, with a shorter duration.",
+  "text_es": "Ahora es una Potion que comparte cooldown con las Combat Potion, y dura menos."
+}

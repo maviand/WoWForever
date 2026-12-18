@@ -1,0 +1,17 @@
+{
+  "added": 1791982375342,
+  "auto": true,
+  "b": false,
+  "cls": "Priest",
+  "conf": "off",
+  "date": "2026-10-08",
+  "impact": -2,
+  "kind": "nerf",
+  "name": "Penance",
+  "row": null,
+  "spec": "Discipline",
+  "src": "Dev notes Oct 8",
+  "src_es": "Notas de desarrollo 8 oct",
+  "text": "Damage and healing cut (it was treated as a 3 sec channel, not 2); Rank 1 mana cost +50%; ranks 2 and 4 heal more.",
+  "text_es": "Daño y sanación reducidos (contaba como canalización de 3 seg y no de 2); costo de maná del Rango 1 +50%; rangos 2 y 4 curan más."
+}

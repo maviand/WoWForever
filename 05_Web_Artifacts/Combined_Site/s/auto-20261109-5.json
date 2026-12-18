@@ -1,0 +1,17 @@
+{
+  "added": 1794401537470,
+  "auto": true,
+  "b": true,
+  "cls": "Mage",
+  "conf": "off",
+  "date": "2026-11-09",
+  "impact": 1,
+  "kind": "fix",
+  "name": "Flamestrike",
+  "row": null,
+  "spec": "Fire",
+  "src": "Hotfixes Nov 9",
+  "src_es": "Hotfixes del 9 nov",
+  "text": "Flamestrike's ground ticks no longer consume Clearcasting.",
+  "text_es": "Los ticks de Flamestrike en el suelo ya no se comen el Clearcasting."
+}

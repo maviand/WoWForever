@@ -1,0 +1,17 @@
+{
+  "added": 1796064000000,
+  "auto": true,
+  "b": false,
+  "cls": "Warlock",
+  "conf": "off",
+  "date": "2026-11-20",
+  "impact": -1,
+  "kind": "fix",
+  "name": "Demonic Aegis",
+  "row": null,
+  "spec": "Demonology",
+  "src": "Hotfixes Nov 20",
+  "src_es": "Hotfixes del 20 nov",
+  "text": "Can no longer be snapshotted into Demon Armor or Demon Skin after untalenting; both are removed when talents are unlearned.",
+  "text_es": "Ya no se puede guardar en Demon Armor o Demon Skin al quitar el talento; ambos se quitan al desaprender talentos."
+}

@@ -1,0 +1,17 @@
+{
+  "added": 1794401537470,
+  "auto": true,
+  "b": false,
+  "cls": "Shaman",
+  "conf": "off",
+  "date": "2026-11-10",
+  "impact": -1,
+  "kind": "rework",
+  "name": "Maelstrom Weapon",
+  "row": null,
+  "spec": "Enhancement",
+  "src": "Hotfixes Nov 10",
+  "src_es": "Hotfixes del 10 nov",
+  "text": "Each stack now cuts cast time and mana 20% at every rank; procs go from a flat 20 per minute → 6/7/8/9/10 per minute.",
+  "text_es": "Cada stack ahora baja 20% el cast y el maná en todos los rangos; los procs pasan de 20 fijos por minuto → 6/7/8/9/10 por minuto."
+}

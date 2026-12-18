@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Rogue",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 3,
+  "kind": "new",
+  "name": "Death Mark",
+  "row": 7,
+  "spec": "Subtlety",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "New row 7 active: 25 Energy, 10 sec CD; stores damage per combo point (double for Garrote/Rupture) and bursts after 6 sec.",
+  "text_es": "Activa nueva en la fila 7: 25 de Energía, CD de 10 seg; guarda daño por punto de combo (doble con Garrote/Rupture) y explota a los 6 seg."
+}

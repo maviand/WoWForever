@@ -1,0 +1,17 @@
+{
+  "added": 1795006222767,
+  "auto": true,
+  "b": true,
+  "cls": "Hunter",
+  "conf": "off",
+  "date": "2026-11-11",
+  "impact": -1,
+  "kind": "fix",
+  "name": "Volley",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfixes Nov 11",
+  "src_es": "Hotfixes del 11 nov",
+  "text": "Volley no longer triggers procs and now stops channeling as soon as the Hunter moves.",
+  "text_es": "Volley ya no activa procs y ahora deja de canalizar en cuanto el Hunter se mueve."
+}

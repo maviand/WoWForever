@@ -1,0 +1,17 @@
+{
+ "added": 1795622400000,
+ "auto": true,
+ "b": false,
+ "cls": "Hunter",
+ "conf": "off",
+ "date": "2026-11-25",
+ "impact": 1,
+ "kind": "fix",
+ "name": "Summon Hawk",
+ "row": null,
+ "spec": "Beast Mastery",
+ "src": "Hotfixes Nov 25",
+ "src_es": "Hotfixes del 25 nov",
+ "text": "Hawks attack the target they were summoned on even with a Passive pet, can be dismissed, and have their intended crit chance.",
+ "text_es": "Los halcones atacan al objetivo con que se invocan aunque la mascota esté en Pasivo, se pueden despedir y tienen el crítico previsto."
+}

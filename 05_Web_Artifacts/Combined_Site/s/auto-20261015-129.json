@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": true,
+  "cls": "All",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Bartering",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "The Legacy Bartering perk no longer discounts training and repairs.",
+  "text_es": "El perk Legacy de Bartering ya no da descuento en entrenamiento ni reparaciones."
+}

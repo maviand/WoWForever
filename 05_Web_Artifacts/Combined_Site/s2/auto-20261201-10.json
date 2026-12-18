@@ -1,0 +1,17 @@
+{
+ "added": 1796140800000,
+ "auto": true,
+ "b": false,
+ "cls": "Priest",
+ "conf": "off",
+ "date": "2026-12-01",
+ "impact": 0,
+ "kind": "fix",
+ "name": "Spirit of Redemption · Soulstone",
+ "row": null,
+ "spec": "All",
+ "src": "Hotfixes Dec 1",
+ "src_es": "Hotfixes del 1 dic",
+ "text": "A Soulstone can now be used after Spirit of Redemption ends.",
+ "text_es": "Ahora se puede usar una Piedra de alma cuando termina Espíritu de redención."
+}

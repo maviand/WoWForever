@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Warlock",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 1,
+  "kind": "fix",
+  "name": "Soul Link",
+  "row": null,
+  "spec": "Demonology",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Soul Link can now be cast on your pet again.",
+  "text_es": "Soul Link ya se puede lanzar otra vez sobre tu mascota."
+}

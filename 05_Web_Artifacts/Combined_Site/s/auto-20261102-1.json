@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 1,
+  "kind": "rework",
+  "name": "Lacerate",
+  "row": 4,
+  "spec": "Feral",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "No longer trained by every Druid; now a 1-point row 4 Feral talent replacing Primal Bite, with two new ranks.",
+  "text_es": "Ya no lo aprenden todos los Druidas; ahora es talento Feral de 1 punto en la fila 4, reemplaza Primal Bite y trae dos rangos nuevos."
+}

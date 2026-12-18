@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Rogue",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": -2,
+  "kind": "removed",
+  "name": "Quietus · Cutthroat · Thousand Cuts",
+  "row": null,
+  "spec": "Subtlety",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Quietus, Cutthroat and Thousand Cuts are removed.",
+  "text_es": "Quitaron Quietus, Cutthroat y Thousand Cuts."
+}

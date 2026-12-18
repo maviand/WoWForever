@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Mage",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 1,
+  "kind": "fix",
+  "name": "Frost Channeling",
+  "row": null,
+  "spec": "Frost",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Frost Channeling now correctly reduces your threat.",
+  "text_es": "Frost Channeling ahora reduce tu amenaza como debe."
+}

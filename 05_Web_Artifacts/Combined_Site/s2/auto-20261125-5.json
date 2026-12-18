@@ -1,0 +1,17 @@
+{
+ "added": 1795622400000,
+ "auto": true,
+ "b": false,
+ "cls": "Druid",
+ "conf": "off",
+ "date": "2026-11-25",
+ "impact": 2,
+ "kind": "buff",
+ "name": "Eclipse",
+ "row": null,
+ "spec": "Balance",
+ "src": "Hotfixes Nov 25",
+ "src_es": "Hotfixes del 25 nov",
+ "text": "Eclipse now also raises Wrath critical strike chance by 7/13/20% at all times.",
+ "text_es": "Eclipse ahora también sube siempre 7/13/20% la probabilidad de crítico de Cólera."
+}

@@ -1,0 +1,17 @@
+{
+  "added": 1795006222767,
+  "auto": true,
+  "b": false,
+  "cls": "All",
+  "conf": "off",
+  "date": "2026-11-17",
+  "impact": 0,
+  "kind": "fix",
+  "name": "Bronze Mace",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfixes Nov 17",
+  "src_es": "Hotfixes del 17 nov",
+  "text": "Bronze Mace is now bind-on-equip.",
+  "text_es": "Bronze Mace ahora se liga al equiparla."
+}

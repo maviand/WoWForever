@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Shaman",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Flurry",
+  "row": null,
+  "spec": "Enhancement",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Attack speed 5/10/15/20/25% → 6/12/18/24/30%.",
+  "text_es": "Velocidad de ataque 5/10/15/20/25% → 6/12/18/24/30%."
+}

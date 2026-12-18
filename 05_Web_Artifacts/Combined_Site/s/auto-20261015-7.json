@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Racial",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 0,
+  "kind": "buff",
+  "name": "Find Treasure",
+  "row": null,
+  "spec": "Dwarf",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Now also has a chance to find extra items in most chests.",
+  "text_es": "Ahora también tiene chance de sacar ítems extra de casi todos los cofres."
+}

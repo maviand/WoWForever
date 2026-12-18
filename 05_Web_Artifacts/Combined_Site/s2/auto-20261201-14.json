@@ -1,0 +1,17 @@
+{
+ "added": 1796140800000,
+ "auto": true,
+ "b": false,
+ "cls": "Warlock",
+ "conf": "off",
+ "date": "2026-12-01",
+ "impact": 1,
+ "kind": "fix",
+ "name": "Bane of Havoc",
+ "row": null,
+ "spec": "Destruction",
+ "src": "Hotfixes Dec 1",
+ "src_es": "Hotfixes del 1 dic",
+ "text": "Bane of Havoc keeps working when you change targets or the original target despawns.",
+ "text_es": "Bane of Havoc sigue funcionando al cambiar de objetivo o si el objetivo original desaparece."
+}

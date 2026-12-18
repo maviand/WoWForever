@@ -1,0 +1,17 @@
+{
+  "added": 1795006222767,
+  "auto": true,
+  "b": true,
+  "cls": "Rogue",
+  "conf": "off",
+  "date": "2026-11-16",
+  "impact": -1,
+  "kind": "fix",
+  "name": "Poisons",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfixes Nov 16",
+  "src_es": "Hotfixes del 16 nov",
+  "text": "Rogue poison ranks can no longer go above their maximum rank.",
+  "text_es": "Los rangos de venenos del Rogue ya no pueden pasar de su rango máximo."
+}

@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Warlock",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 2,
+  "kind": "buff",
+  "name": "Shadow Mastery",
+  "row": null,
+  "spec": "Affliction",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Shadow damage bonus 1/2/3/4/5% → 2/4/6/8/10%.",
+  "text_es": "Bono de daño Shadow 1/2/3/4/5% → 2/4/6/8/10%."
+}

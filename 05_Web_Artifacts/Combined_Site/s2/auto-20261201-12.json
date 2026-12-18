@@ -1,0 +1,17 @@
+{
+ "added": 1796140800000,
+ "auto": true,
+ "b": false,
+ "cls": "Shaman",
+ "conf": "off",
+ "date": "2026-12-01",
+ "impact": 1,
+ "kind": "fix",
+ "name": "Windfury Totem",
+ "row": null,
+ "spec": "All",
+ "src": "Hotfixes Dec 1",
+ "src_es": "Hotfixes del 1 dic",
+ "text": "Windfury Totem now grants its Attack Power on the extra attack.",
+ "text_es": "Tótem Viento Furioso ahora da su poder de ataque en el ataque extra."
+}

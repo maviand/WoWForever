@@ -1,0 +1,17 @@
+{
+  "added": 1791407603251,
+  "auto": true,
+  "b": false,
+  "cls": "Mage",
+  "conf": "off",
+  "date": "2026-10-01",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Hot Streak → Heating Up",
+  "row": null,
+  "spec": "Fire",
+  "src": "Dev notes Oct 1",
+  "src_es": "Notas de desarrollo 1 oct",
+  "text": "Hot Streak is renamed Heating Up; it no longer depends on a streak.",
+  "text_es": "Hot Streak se renombra Heating Up; ya no depende de una racha."
+}

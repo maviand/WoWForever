@@ -1,0 +1,17 @@
+{
+  "added": 1791982375342,
+  "auto": true,
+  "b": true,
+  "cls": "Racial",
+  "conf": "off",
+  "date": "2026-10-08",
+  "impact": 1,
+  "kind": "fix",
+  "name": "Will of the Forsaken",
+  "row": null,
+  "spec": "Undead",
+  "src": "Dev notes Oct 8",
+  "src_es": "Notas de desarrollo 8 oct",
+  "text": "Fixed Will of the Forsaken sometimes not being usable while asleep or charmed.",
+  "text_es": "Se arregló que Will of the Forsaken a veces no se pudiera usar estando dormido o encantado."
+}

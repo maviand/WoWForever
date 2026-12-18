@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": true,
+  "cls": "Shaman",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 0,
+  "kind": "buff",
+  "name": "Totemic Recall",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Trainer cost 70 silver → 22 silver.",
+  "text_es": "Costo en el entrenador 70 plata → 22 plata."
+}

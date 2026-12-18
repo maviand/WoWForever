@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": true,
+  "cls": "Hunter",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Pet critical strike",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Pet crit chance now uses the higher of your melee or ranged crit (was melee only).",
+  "text_es": "El crítico de la mascota ahora usa el mayor entre tu crítico melee o a distancia (antes solo melee)."
+}

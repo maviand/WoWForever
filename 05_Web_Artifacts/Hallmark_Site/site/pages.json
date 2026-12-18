@@ -1,0 +1,20 @@
+{
+  "hub": "https://claude.ai/artifact/FgJQuJ8iTzfLbDgw9ngF8w",
+  "pages": [
+    {"slug": "roster", "group": "tools", "name": "Forever Roster", "url": "https://claude.ai/artifact/7mZDam4SW3LcdWCSa27vpD", "line": "Where every character stands."},
+    {"slug": "patch-notes", "group": "tools", "name": "Patch Notes Analyzer", "url": "https://claude.ai/artifact/EkVNnZpYuZA9J2LNymU2jt", "line": "What the patch notes change for your nine."},
+    {"slug": "profession-ledger", "group": "tools", "name": "Profession Ledger", "url": "https://claude.ai/artifact/SssRBAhfJCbbGGb7UqzAmZ", "line": "Who is levelling what, and who is waiting on whom."},
+    {"slug": "legacy-optimizer", "group": "tools", "name": "Legacy Optimizer", "url": "https://claude.ai/artifact/Ufcvy135cAo1saqHZejGze", "line": "65 points across nine characters. Spend them on purpose."},
+    {"slug": "addon-codex", "group": "tools", "name": "Forever Addon Codex", "url": "https://claude.ai/artifact/6Cb4UVLp4BxiWQASaJnqtE", "line": "Pick a character, then browse and preview its addons."},
+    {"slug": "class-card-vault", "group": "tools", "name": "Class Card Vault", "url": "https://claude.ai/artifact/7azaiEeZqeC2MoCW2PiUKP", "line": "Nine cards, ready to post."},
+    {"slug": "beta-lab", "group": "tools", "name": "Beta Lab Notebook", "url": "https://claude.ai/artifact/WoVt5KEG6DhvTohLyBox8A", "line": "What the beta showed, and what the roster still needs."},
+    {"slug": "reservation-day", "group": "tools", "name": "Reservation Day", "url": "https://claude.ai/artifact/RcXPwRW9S1w2syPUsrf75c", "line": "Three slots. Nine names. One shot."},
+    {"slug": "launch-night", "group": "tools", "name": "Launch Night Playbook", "url": "https://claude.ai/artifact/Th4yEsQXKc1rNL66yzYQMy", "line": "Launch night, minute by minute."},
+    {"slug": "la-fogata", "group": "fogata", "name": "La Fogata", "url": "https://claude.ai/artifact/68wdcvpN7k6oBmaYGkjYRx", "line": "La guía del gremio: World of Warcraft: Forever, en breve."},
+    {"slug": "reclutamiento", "group": "fogata", "name": "Reclutamiento", "url": "https://claude.ai/artifact/HrQV7sy5cjc5WLyS4hpHoF", "line": "Un gremio se arma persona por persona."},
+    {"slug": "estatutos", "group": "fogata", "name": "Estatutos", "url": "https://claude.ai/artifact/HXDa3c4yWAj2j3pLQgTdJN", "line": "Reglas claras para que el gremio dure."},
+    {"slug": "fogata-discord", "group": "fogata", "name": "Discord", "url": "https://claude.ai/artifact/BAZZDhvgpQ9igXG2qewoXX", "line": "El servidor listo antes de que entre el primero."},
+    {"slug": "noches-de-raid", "group": "fogata", "name": "Noches de Raid", "url": "https://claude.ai/artifact/4SduZTZhX4swVN2zEPkSt9", "line": "¿Qué noche nos queda a todos?"},
+    {"slug": "forja", "group": "fogata", "name": "Forja del Gremio", "url": "https://claude.ai/artifact/5gWX6EkJ51SSxADXhwZqC1", "line": "20 nombres para un solo gremio."}
+  ]
+}

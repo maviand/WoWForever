@@ -1,0 +1,17 @@
+{
+ "added": 1795622400000,
+ "auto": true,
+ "b": false,
+ "cls": "Druid",
+ "conf": "off",
+ "date": "2026-11-25",
+ "impact": -1,
+ "kind": "rework",
+ "name": "Moonfury → Dreamstate",
+ "row": null,
+ "spec": "Balance",
+ "src": "Hotfixes Nov 25",
+ "src_es": "Hotfixes del 25 nov",
+ "text": "Moonfury is removed and replaced by Dreamstate: 20–100% of Innervate's benefit for you when you cast it on someone else.",
+ "text_es": "Se elimina Moonfury y la reemplaza Dreamstate: recibes del 20 al 100% del efecto de Estimular cuando se lo lanzas a otro."
+}

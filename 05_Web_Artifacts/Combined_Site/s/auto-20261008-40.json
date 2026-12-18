@@ -1,0 +1,17 @@
+{
+  "added": 1791982375342,
+  "auto": true,
+  "b": true,
+  "cls": "Warrior",
+  "conf": "off",
+  "date": "2026-10-08",
+  "impact": 2,
+  "kind": "fix",
+  "name": "Rage from damage taken",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 8",
+  "src_es": "Notas de desarrollo 8 oct",
+  "text": "Rage from damage taken rebalanced to 20–40% by level and several calculation bugs fixed, so Warriors should gain more Rage.",
+  "text_es": "La Ira por daño recibido se rebalanceó a 20–40% según nivel y se arreglaron varios bugs, así que los Guerreros deberían sacar más Ira."
+}

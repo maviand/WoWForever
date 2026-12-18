@@ -1,0 +1,17 @@
+{
+  "added": 1791982375342,
+  "auto": true,
+  "b": true,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-10-08",
+  "impact": 1,
+  "kind": "rework",
+  "name": "Wolfshead Helm",
+  "row": null,
+  "spec": "Feral",
+  "src": "Dev notes Oct 8",
+  "src_es": "Notas de desarrollo 8 oct",
+  "text": "Wolfshead Helm now grants 5 extra Energy when you use Shifting Power; its Rage effect is unchanged.",
+  "text_es": "Wolfshead Helm ahora da 5 de Energía extra cuando usas Shifting Power; su efecto de Ira no cambia."
+}

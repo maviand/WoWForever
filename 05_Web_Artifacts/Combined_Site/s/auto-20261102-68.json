@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Paladin",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 1,
+  "kind": "rework",
+  "name": "Holy Power",
+  "row": null,
+  "spec": "Holy",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Now +10–50% critical healing for Holy spells, instead of +3–15% crit on Holy Shock/Strike and +1–5% on others.",
+  "text_es": "Ahora +10–50% de sanación crítica en hechizos Holy, en vez de +3–15% de crítico en Holy Shock/Strike y +1–5% en los demás."
+}

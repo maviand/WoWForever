@@ -1,0 +1,17 @@
+{
+  "added": 1795006222767,
+  "auto": true,
+  "b": true,
+  "cls": "All",
+  "conf": "off",
+  "date": "2026-11-17",
+  "impact": 0,
+  "kind": "fix",
+  "name": "Reagent Economy",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfixes Nov 17",
+  "src_es": "Hotfixes del 17 nov",
+  "text": "The Reagent Economy legacy perk should no longer randomly stop working.",
+  "text_es": "El legado Reagent Economy ya no debería dejar de funcionar al azar."
+}

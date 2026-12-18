@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": -1,
+  "kind": "fix",
+  "name": "Omen of Clarity",
+  "row": null,
+  "spec": "Restoration",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Faerie Fire cast in Cat, Bear or Dire Bear Form no longer triggers Omen of Clarity.",
+  "text_es": "Faerie Fire en Cat, Bear o Dire Bear Form ya no activa Omen of Clarity."
+}

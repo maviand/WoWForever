@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": true,
+  "cls": "Shaman",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Totemic Call",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Totemic Projection is renamed Totemic Call, pulls your totems to you, and its cooldown drops to 30 sec.",
+  "text_es": "Totemic Projection ahora se llama Totemic Call, te trae los totems a ti y su cooldown baja a 30 seg."
+}

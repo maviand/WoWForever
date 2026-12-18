@@ -1,0 +1,17 @@
+{
+  "added": 1796064000000,
+  "auto": true,
+  "b": false,
+  "cls": "Warlock",
+  "conf": "off",
+  "date": "2026-11-23",
+  "impact": 1,
+  "kind": "fix",
+  "name": "Intensity",
+  "row": null,
+  "spec": "Destruction",
+  "src": "Hotfixes Nov 23",
+  "src_es": "Hotfixes del 23 nov",
+  "text": "Intensity now works on Incinerate.",
+  "text_es": "Intensity ahora funciona con Incinerate."
+}

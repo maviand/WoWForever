@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": true,
+  "cls": "Paladin",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 1,
+  "kind": "fix",
+  "name": "Seal of Fury",
+  "row": null,
+  "spec": "Protection",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Seal of Fury is no longer overwritten by Power Word: Shield.",
+  "text_es": "Seal of Fury ya no se borra con Power Word: Shield."
+}

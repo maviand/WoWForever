@@ -1,0 +1,17 @@
+{
+ "added": 1795622400000,
+ "auto": true,
+ "b": false,
+ "cls": "Druid",
+ "conf": "off",
+ "date": "2026-11-25",
+ "impact": 1,
+ "kind": "rework",
+ "name": "Improved Moonfire → Moon and Stars",
+ "row": null,
+ "spec": "Balance",
+ "src": "Hotfixes Nov 25",
+ "src_es": "Hotfixes del 25 nov",
+ "text": "Improved Moonfire is renamed Moon and Stars and also gives Starfire a 50/100% chance not to lose cast time when you take damage.",
+ "text_es": "Improved Moonfire pasa a llamarse Moon and Stars y también da a Fuego estelar 50/100% de probabilidad de no perder tiempo de lanzamiento al recibir daño."
+}

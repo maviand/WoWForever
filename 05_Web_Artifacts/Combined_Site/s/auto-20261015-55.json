@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": true,
+  "cls": "Mage",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": -2,
+  "kind": "nerf",
+  "name": "Ice Lance",
+  "row": null,
+  "spec": "Frost",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Bonus damage against Frozen targets 300% → 200%.",
+  "text_es": "Daño extra contra objetivos congelados 300% → 200%."
+}

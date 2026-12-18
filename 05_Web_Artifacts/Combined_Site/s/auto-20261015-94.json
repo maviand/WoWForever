@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": true,
+  "cls": "Shaman",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Grounding Totem",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Grounding Totem is now destroyed after redirecting a spell.",
+  "text_es": "Grounding Totem ahora se destruye después de redirigir un hechizo."
+}

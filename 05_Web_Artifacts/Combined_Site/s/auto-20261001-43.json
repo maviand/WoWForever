@@ -1,0 +1,17 @@
+{
+  "added": 1791407603251,
+  "auto": true,
+  "b": false,
+  "cls": "Warrior",
+  "conf": "off",
+  "date": "2026-10-01",
+  "impact": -1,
+  "kind": "rework",
+  "name": "Raging Blows",
+  "row": null,
+  "spec": "Fury",
+  "src": "Dev notes Oct 1",
+  "src_es": "Notas de desarrollo 1 oct",
+  "text": "Cuts Cleave and Whirlwind Rage cost by 3, but Whirlwind no longer strikes with the off-hand.",
+  "text_es": "Baja 3 de Ira el costo de Cleave y Whirlwind, pero Whirlwind ya no golpea con la mano izquierda."
+}

@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Rogue",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Subtlety row reshuffle",
+  "row": null,
+  "spec": "Subtlety",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Dirty Deeds 5 → 2; Premeditation and Serrated Blades 4 → 3; Elusiveness 2 → 4; Heightened Senses 4 → 5.",
+  "text_es": "Dirty Deeds 5 → 2; Premeditation y Serrated Blades 4 → 3; Elusiveness 2 → 4; Heightened Senses 4 → 5."
+}

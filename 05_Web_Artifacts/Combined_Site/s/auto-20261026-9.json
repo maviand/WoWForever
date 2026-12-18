@@ -1,0 +1,17 @@
+{
+  "added": 1793192640667,
+  "auto": true,
+  "b": false,
+  "cls": "Racial",
+  "conf": "off",
+  "date": "2026-10-26",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Wind Blessed",
+  "row": null,
+  "spec": "Skyborne",
+  "src": "Dev notes Oct 26",
+  "src_es": "Notas de desarrollo 26 oct",
+  "text": "Haste bonus 3% → 2%.",
+  "text_es": "El bono de haste baja de 3% → 2%."
+}

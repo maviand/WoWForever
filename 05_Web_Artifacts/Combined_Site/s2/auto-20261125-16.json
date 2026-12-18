@@ -1,0 +1,17 @@
+{
+ "added": 1795622400000,
+ "auto": true,
+ "b": false,
+ "cls": "All",
+ "conf": "off",
+ "date": "2026-11-25",
+ "impact": -1,
+ "kind": "nerf",
+ "name": "Revelation enchant",
+ "row": null,
+ "spec": "All",
+ "src": "Hotfixes Nov 25",
+ "src_es": "Hotfixes del 25 nov",
+ "text": "Revelation now rolls once per wave of an area spell and no longer over a whole channel.",
+ "text_es": "Revelación ahora tira una vez por oleada de un hechizo de área y ya no durante todo un canalizado."
+}

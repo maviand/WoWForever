@@ -1,0 +1,17 @@
+{
+  "added": 1791982375342,
+  "auto": true,
+  "b": true,
+  "cls": "All",
+  "conf": "off",
+  "date": "2026-10-08",
+  "impact": 0,
+  "kind": "nerf",
+  "name": "Booty Bay Bruiser's Buckshot",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 8",
+  "src_es": "Notas de desarrollo 8 oct",
+  "text": "Booty Bay Bruiser's Buckshot no longer knocks targets back.",
+  "text_es": "Booty Bay Bruiser's Buckshot ya no empuja a los objetivos."
+}

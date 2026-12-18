@@ -1,0 +1,17 @@
+{
+  "added": 1791407603251,
+  "auto": true,
+  "b": true,
+  "cls": "Warrior",
+  "conf": "off",
+  "date": "2026-10-01",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Heroic Strike",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 1",
+  "src_es": "Notas de desarrollo 1 oct",
+  "text": "Queuing Heroic Strike no longer raises off-hand hit chance.",
+  "text_es": "Poner en cola Heroic Strike ya no sube la probabilidad de golpe de la mano izquierda."
+}

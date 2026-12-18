@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Paladin",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Conviction",
+  "row": 2,
+  "spec": "Retribution",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Moves to row 2; 5 points for 1–5% melee crit → 3 points for 2/4/6% crit on all spells and attacks.",
+  "text_es": "Pasa a la fila 2; 5 puntos por 1–5% de crítico melee → 3 puntos por 2/4/6% de crítico en todo."
+}

@@ -1,0 +1,17 @@
+{
+ "added": 1796140800000,
+ "auto": true,
+ "b": false,
+ "cls": "Mage",
+ "conf": "off",
+ "date": "2026-12-01",
+ "impact": -2,
+ "kind": "nerf",
+ "name": "Fingers of Frost",
+ "row": null,
+ "spec": "Frost",
+ "src": "Hotfixes Dec 1",
+ "src_es": "Hotfixes del 1 dic",
+ "text": "Fingers of Frost now rolls once per Blizzard wave instead of once per target hit.",
+ "text_es": "Fingers of Frost ahora tira una vez por oleada de Ventisca en vez de una por objetivo."
+}

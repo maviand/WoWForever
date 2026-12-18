@@ -1,0 +1,17 @@
+{
+ "added": 1796313600000,
+ "auto": true,
+ "b": false,
+ "cls": "Paladin",
+ "conf": "off",
+ "date": "2026-12-03",
+ "impact": 0,
+ "kind": "fix",
+ "name": "Eye for an Eye",
+ "row": null,
+ "spec": "Retribution",
+ "src": "Hotfixes Dec 3",
+ "src_es": "Hotfixes del 3 dic",
+ "text": "Fixed a bug where Eye for an Eye struck your current target instead of the enemy that hit you.",
+ "text_es": "Corregido: Ojo por ojo golpeaba a tu objetivo actual en vez de al enemigo que te golpeó."
+}

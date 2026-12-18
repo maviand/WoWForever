@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Mage",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Arcane Resilience",
+  "row": 1,
+  "spec": "Arcane",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Moves to row 1; max points 2 → 3, armor from Intellect 50% → 75%.",
+  "text_es": "Pasa a la fila 1; puntos máximos 2 → 3, armadura por Intellect 50% → 75%."
+}

@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Druid",
+  "conf": "one",
+  "date": "2026-10-30",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Primal Bite",
+  "row": null,
+  "spec": "Feral",
+  "src": "Datamined Oct 30",
+  "src_es": "Datamineo 30 oct",
+  "text": "Datamined: talent rank weapon damage bonus +26 → +42.",
+  "text_es": "Datamineado: bono de daño de arma del rango de talento +26 → +42."
+}

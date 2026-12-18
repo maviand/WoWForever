@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Warrior",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 2,
+  "kind": "new",
+  "name": "Reckless Swings",
+  "row": 4,
+  "spec": "Fury",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "New row 4 talent: 15 sec CD, costs 25% base Health; your next 4 melee hits within 8 sec give 5 extra Rage each.",
+  "text_es": "Talento nuevo en la fila 4: CD de 15 seg, cuesta 25% de la vida base; tus próximos 4 golpes en 8 seg dan 5 de Ira extra cada uno."
+}

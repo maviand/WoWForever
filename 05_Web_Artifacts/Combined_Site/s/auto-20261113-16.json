@@ -1,0 +1,17 @@
+{
+  "added": 1795006222767,
+  "auto": true,
+  "b": false,
+  "cls": "All",
+  "conf": "off",
+  "date": "2026-11-13",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Blessed Band of Light",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfixes Nov 13",
+  "src_es": "Hotfixes del 13 nov",
+  "text": "Blessed Band of Light loses its Hit stat; owners can trade it one-way for a Channeler's Ring at Pix Xizzix until raids open.",
+  "text_es": "Blessed Band of Light pierde su Golpe; se puede cambiar (sin vuelta atrás) por un Channeler's Ring con Pix Xizzix hasta que abran las bandas."
+}

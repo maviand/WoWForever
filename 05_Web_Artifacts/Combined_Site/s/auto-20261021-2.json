@@ -1,0 +1,17 @@
+{
+  "added": 1793192640667,
+  "auto": true,
+  "b": false,
+  "cls": "Shaman",
+  "conf": "one",
+  "date": "2026-10-21",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Lava Burst",
+  "row": null,
+  "spec": "Elemental",
+  "src": "Hotfix report Oct 21",
+  "src_es": "Reporte de hotfix 21 oct",
+  "text": "Rank 3 bonus damage vs. targets with your Flame Shock 54% → 20%, matching ranks 2 and 4.",
+  "text_es": "El bono de daño del Rank 3 contra objetivos con tu Flame Shock baja de 54% → 20%, igual que los rangos 2 y 4."
+}

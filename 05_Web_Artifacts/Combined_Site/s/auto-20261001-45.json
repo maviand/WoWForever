@@ -1,0 +1,17 @@
+{
+  "added": 1791407603251,
+  "auto": true,
+  "b": false,
+  "cls": "Warrior",
+  "conf": "off",
+  "date": "2026-10-01",
+  "impact": 1,
+  "kind": "new",
+  "name": "Gore Drinker",
+  "row": 6,
+  "spec": "Fury",
+  "src": "Dev notes Oct 1",
+  "src_es": "Notas de desarrollo 1 oct",
+  "text": "New row 6 talent: Enrage, Berserker Rage, Bloodrage, Death Wish and Bloodthirst make your next 3 melee hits heal 0.5/1% max health.",
+  "text_es": "Talento nuevo en la fila 6: Enrage, Berserker Rage, Bloodrage, Death Wish y Bloodthirst hacen que tus próximos 3 golpes curen 0.5/1% de salud máx."
+}

@@ -1,0 +1,17 @@
+{
+  "added": 1795006222767,
+  "auto": true,
+  "b": true,
+  "cls": "All",
+  "conf": "off",
+  "date": "2026-11-17",
+  "impact": -1,
+  "kind": "fix",
+  "name": "Might of Stormwind",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfixes Nov 17",
+  "src_es": "Hotfixes del 17 nov",
+  "text": "Might of Stormwind now cancels on death and no longer applies to non-players.",
+  "text_es": "Might of Stormwind ahora se cancela al morir y ya no se aplica a quienes no son jugadores."
+}

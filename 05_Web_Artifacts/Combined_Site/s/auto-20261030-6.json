@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": true,
+  "cls": "All",
+  "conf": "one",
+  "date": "2026-10-30",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Enchant Boots - Minor Speed",
+  "row": null,
+  "spec": "All",
+  "src": "Datamined Oct 30",
+  "src_es": "Datamineo 30 oct",
+  "text": "Datamined: movement speed 8% → 4%.",
+  "text_es": "Datamineado: velocidad de movimiento 8% → 4%."
+}

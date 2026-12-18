@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Mage",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 0,
+  "kind": "removed",
+  "name": "Piercing Ice",
+  "row": null,
+  "spec": "Frost",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Blizzard confirms Piercing Ice is removed (first seen in the Oct 20 report).",
+  "text_es": "Blizzard confirma que quitaron Piercing Ice (salió primero en el reporte del 20 oct)."
+}

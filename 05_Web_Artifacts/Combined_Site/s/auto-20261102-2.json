@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": true,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Ferocious Bite",
+  "row": null,
+  "spec": "Feral",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "New Rank 1 at level 24; the existing ranks each move up one rank.",
+  "text_es": "Nuevo Rango 1 a nivel 24; los rangos que había suben uno cada uno."
+}

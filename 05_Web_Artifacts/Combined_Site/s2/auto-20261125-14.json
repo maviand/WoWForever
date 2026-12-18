@@ -1,0 +1,17 @@
+{
+ "added": 1795622400000,
+ "auto": true,
+ "b": false,
+ "cls": "Rogue",
+ "conf": "off",
+ "date": "2026-11-25",
+ "impact": 0,
+ "kind": "fix",
+ "name": "Poisons",
+ "row": null,
+ "spec": "All",
+ "src": "Hotfixes Nov 25",
+ "src_es": "Hotfixes del 25 nov",
+ "text": "All poisons and Blinding Powder are temporarily bind-on-pickup while a bug is fixed.",
+ "text_es": "Todos los venenos y el Polvo cegador son temporalmente ligados al recogerse mientras se arregla un error."
+}

@@ -1,0 +1,17 @@
+{
+ "added": 1795622400000,
+ "auto": true,
+ "b": false,
+ "cls": "Druid",
+ "conf": "off",
+ "date": "2026-11-25",
+ "impact": 0,
+ "kind": "fix",
+ "name": "Hurricane",
+ "row": null,
+ "spec": "All",
+ "src": "Hotfixes Nov 25",
+ "src_es": "Hotfixes del 25 nov",
+ "text": "Hurricane now lands its final hit.",
+ "text_es": "Huracán ahora conecta su último golpe."
+}

@@ -1,0 +1,17 @@
+{
+  "added": 1793192640667,
+  "auto": true,
+  "b": true,
+  "cls": "Paladin",
+  "conf": "one",
+  "date": "2026-10-23",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Righteous Fury",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfix report Oct 23",
+  "src_es": "Reporte de hotfix 23 oct",
+  "text": "Now learned at level 16 → 10; the effect is unchanged.",
+  "text_es": "Ahora se aprende a nivel 16 → 10; el efecto es el mismo."
+}

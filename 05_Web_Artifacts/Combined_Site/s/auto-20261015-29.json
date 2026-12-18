@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Furor",
+  "row": null,
+  "spec": "Feral",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Keeps your Energy from the last Cat Form when shifting to Bear or Dire Bear (Energy still doesn't regen there).",
+  "text_es": "Guarda tu Energy del último Cat Form al pasar a Bear o Dire Bear (ahí la Energy sigue sin regenerar)."
+}

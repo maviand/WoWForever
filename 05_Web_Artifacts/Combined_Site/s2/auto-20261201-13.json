@@ -1,0 +1,17 @@
+{
+ "added": 1796140800000,
+ "auto": true,
+ "b": false,
+ "cls": "Warlock",
+ "conf": "off",
+ "date": "2026-12-01",
+ "impact": 1,
+ "kind": "fix",
+ "name": "Demonic Sacrifice · Demonic Pact",
+ "row": null,
+ "spec": "Demonology",
+ "src": "Hotfixes Dec 1",
+ "src_es": "Hotfixes del 1 dic",
+ "text": "You no longer lose the Demonic Sacrifice buff on login with a Demonic Pact pet out.",
+ "text_es": "Ya no pierdes el beneficio de Sacrificio demoníaco al entrar con una mascota de Demonic Pact."
+}

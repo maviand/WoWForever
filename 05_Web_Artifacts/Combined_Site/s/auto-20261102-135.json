@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": true,
+  "cls": "Shaman",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Shocks",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Earth, Flame and Frost Shock base damage reverts to the higher Classic values.",
+  "text_es": "El daño base de Earth, Flame y Frost Shock vuelve a los valores de Classic, que son más altos."
+}

@@ -1,0 +1,17 @@
+{
+ "added": 1796140800000,
+ "auto": true,
+ "b": false,
+ "cls": "Racial",
+ "conf": "off",
+ "date": "2026-12-01",
+ "impact": -1,
+ "kind": "nerf",
+ "name": "Touch of the Grave",
+ "row": null,
+ "spec": "Undead",
+ "src": "Hotfixes Dec 1",
+ "src_es": "Hotfixes del 1 dic",
+ "text": "Touch of the Grave no longer triggers on targets under breakable crowd control or roots.",
+ "text_es": "Toque de la tumba ya no se activa sobre objetivos con control de masas que se rompe o enraizados."
+}

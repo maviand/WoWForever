@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Priest",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 1,
+  "kind": "rework",
+  "name": "Holy Binding",
+  "row": null,
+  "spec": "Holy",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Binding Heal is replaced: Flash Heal on another target also heals you for 50%, with no threat.",
+  "text_es": "Reemplaza Binding Heal: Flash Heal en otro objetivo también te cura 50% a ti, sin amenaza."
+}

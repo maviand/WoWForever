@@ -1,0 +1,17 @@
+{
+  "added": 1791407603251,
+  "auto": true,
+  "b": false,
+  "cls": "Warrior",
+  "conf": "off",
+  "date": "2026-10-01",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Improved Berserker Rage",
+  "row": 5,
+  "spec": "Fury",
+  "src": "Dev notes Oct 1",
+  "src_es": "Notas de desarrollo 1 oct",
+  "text": "Moves from row 6 to row 5.",
+  "text_es": "Pasa de la fila 6 a la fila 5."
+}

@@ -1,0 +1,17 @@
+{
+  "added": 1791407603251,
+  "auto": true,
+  "b": false,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-10-01",
+  "impact": 2,
+  "kind": "new",
+  "name": "Shifting Power",
+  "row": 4,
+  "spec": "Feral",
+  "src": "Dev notes Oct 1",
+  "src_es": "Notas de desarrollo 1 oct",
+  "text": "New row 4 talent, Cat Form only: 16 sec cooldown, spends 55% of base mana to instantly gain 40 Energy.",
+  "text_es": "Talento nuevo en la fila 4, solo en Cat Form: 16 s de reutilización, gasta 55% del maná base para ganar 40 de Energía al instante."
+}

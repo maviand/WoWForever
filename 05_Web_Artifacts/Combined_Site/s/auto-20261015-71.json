@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Paladin",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 0,
+  "kind": "fix",
+  "name": "Sanctified Judgement",
+  "row": null,
+  "spec": "Retribution",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Its Mana return no longer generates threat.",
+  "text_es": "Su retorno de Mana ya no genera amenaza."
+}

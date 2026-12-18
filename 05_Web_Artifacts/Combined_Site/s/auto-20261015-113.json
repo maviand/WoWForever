@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Shaman",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Water Shield",
+  "row": null,
+  "spec": "Restoration",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Can now trigger from any spell critical strike, not just critical heals.",
+  "text_es": "Ahora se activa con cualquier crítico de hechizo, no solo con sanaciones críticas."
+}

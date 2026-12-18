@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Shaman",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Improved Ghost Wolf",
+  "row": 4,
+  "spec": "Enhancement",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Moves from row 2 to row 4.",
+  "text_es": "Pasa de la fila 2 a la 4."
+}

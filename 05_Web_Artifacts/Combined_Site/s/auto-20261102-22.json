@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": -1,
+  "kind": "removed",
+  "name": "Gift of the Earthmother",
+  "row": null,
+  "spec": "Restoration",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Gift of the Earthmother is removed.",
+  "text_es": "Quitaron Gift of the Earthmother."
+}

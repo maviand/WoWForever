@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Priest",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Vampiric Embrace",
+  "row": null,
+  "spec": "Shadow",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Can no longer be resisted; cooldown 1 min → 30 sec.",
+  "text_es": "Ya no se puede resistir; cooldown 1 min → 30 seg."
+}

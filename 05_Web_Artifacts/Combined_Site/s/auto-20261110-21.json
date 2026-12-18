@@ -1,0 +1,17 @@
+{
+  "added": 1794401537470,
+  "auto": true,
+  "b": false,
+  "cls": "All",
+  "conf": "off",
+  "date": "2026-11-10",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Sparklance Wand",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfixes Nov 10",
+  "src_es": "Hotfixes del 10 nov",
+  "text": "Sparklance Wand damage type Nature → Arcane.",
+  "text_es": "Tipo de daño de Sparklance Wand: Nature → Arcane."
+}

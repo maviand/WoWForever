@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Moonkin Aura",
+  "row": null,
+  "spec": "Balance",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "The 3% crit bonus applies to all crit types again, and no longer stacks with Leader of the Pack.",
+  "text_es": "El 3% de crítico vuelve a aplicar a todo tipo de crítico, y ya no se suma con Leader of the Pack."
+}

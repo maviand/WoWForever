@@ -1,0 +1,17 @@
+{
+ "added": 1796745600000,
+ "auto": true,
+ "b": false,
+ "cls": "All",
+ "conf": "off",
+ "date": "2026-12-08",
+ "impact": 1,
+ "kind": "buff",
+ "name": "Healthstones, absorbs and healing items",
+ "row": null,
+ "spec": "All",
+ "src": "Hotfixes Dec 8",
+ "src_es": "Hotfixes del 8 dic",
+ "text": "Healthstones and many healing and absorb items are 25% stronger to match the Stamina change.",
+ "text_es": "Piedras de salud y muchos objetos de sanación y absorción son 25% más fuertes para acompañar el cambio de Aguante."
+}

@@ -1,0 +1,17 @@
+{
+  "added": 1795006222767,
+  "auto": true,
+  "b": true,
+  "cls": "Paladin",
+  "conf": "off",
+  "date": "2026-11-11",
+  "impact": -1,
+  "kind": "rework",
+  "name": "Judgement",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfixes Nov 11",
+  "src_es": "Hotfixes del 11 nov",
+  "text": "Judgement now counts as a ranged attack: it uses your ranged hit chance and no longer triggers melee item or effect procs.",
+  "text_es": "Judgement ahora cuenta como ataque a distancia: usa tu probabilidad de golpe a distancia y ya no activa procs cuerpo a cuerpo."
+}

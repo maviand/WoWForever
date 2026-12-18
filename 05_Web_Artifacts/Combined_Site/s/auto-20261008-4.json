@@ -1,0 +1,17 @@
+{
+  "added": 1791982375342,
+  "auto": true,
+  "b": true,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-10-08",
+  "impact": 1,
+  "kind": "fix",
+  "name": "Bear Form Rage from damage taken",
+  "row": null,
+  "spec": "Feral",
+  "src": "Dev notes Oct 8",
+  "src_es": "Notas de desarrollo 8 oct",
+  "text": "Rage from damage taken rebalanced to 20–40% by level and several calculation bugs fixed, so bears should get more Rage.",
+  "text_es": "La Ira por daño recibido se rebalanceó a 20–40% según nivel y se arreglaron varios bugs, así que los osos deberían sacar más Ira."
+}

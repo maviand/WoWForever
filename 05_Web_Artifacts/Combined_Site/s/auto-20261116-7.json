@@ -1,0 +1,17 @@
+{
+  "added": 1795006222767,
+  "auto": true,
+  "b": true,
+  "cls": "Shaman",
+  "conf": "off",
+  "date": "2026-11-16",
+  "impact": -2,
+  "kind": "fix",
+  "name": "Windfury Totem",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfixes Nov 16",
+  "src_es": "Hotfixes del 16 nov",
+  "text": "Windfury Totem attacks now respect armor, have an internal cooldown, generate Rage, and no longer get extra proc tries from Mutilate, Execute or shield abilities.",
+  "text_es": "Los ataques de Windfury Totem ahora respetan la armadura, tienen enfriamiento interno, generan Ira y ya no tienen intentos extra con Mutilate, Execute o escudos."
+}

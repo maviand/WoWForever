@@ -1,0 +1,69 @@
+
+/* ---------- the game skin: frames, title capitals, gilded controls ---------- */
+body { background: radial-gradient(1200px 520px at 50% -120px, var(--color-glow), transparent 70%) no-repeat, var(--color-paper); line-height: 1.6; }
+h1, h2 { font-family: var(--font-display); font-weight: 600; color: var(--color-heading); letter-spacing: 0.01em; line-height: 1.12; }
+h3, h4 { font-family: var(--font-body); font-weight: 400; color: var(--color-heading); letter-spacing: 0; }
+.fig, .readout b { font-family: var(--font-display); font-weight: 600; color: var(--color-heading); letter-spacing: 0; }
+
+/* the divider: a gold rule that fades at both ends, a diamond at its centre */
+.flourish { position: relative; height: 12px; margin-block: var(--space-lg); }
+.flourish::before { content: ""; position: absolute; inset: 5px 0 auto; height: 1px; background: linear-gradient(90deg, transparent, var(--color-gold-deep) 20%, var(--color-gold) 50%, var(--color-gold-deep) 80%, transparent); }
+.flourish::after { content: ""; position: absolute; left: 50%; top: 1px; width: 9px; height: 9px; transform: translateX(-50%) rotate(45deg); background: var(--color-paper); border: 1px solid var(--color-gold); }
+
+/* site bar: a dark band with a gold edge */
+.site { background: linear-gradient(180deg, var(--color-paper-2), var(--color-paper)); border-bottom: 1px solid var(--color-gold-deep); box-shadow: 0 1px 0 rgb(0 0 0 / 0.5); }
+.mark { font-family: var(--font-display); font-weight: 700; color: var(--color-heading); letter-spacing: 0.02em; }
+.menu > summary, .iconbtn { border-radius: var(--radius-well); box-shadow: inset 0 0 0 1px var(--color-rule-2); font-weight: 400; }
+.menu > summary:hover, .iconbtn:hover { box-shadow: inset 0 0 0 1px var(--color-gold); background: var(--color-paper-3); }
+.site nav.sec a { border-radius: var(--radius-well); }
+.site nav.sec a:hover { color: var(--color-heading); background: transparent; text-decoration: underline; text-decoration-color: var(--color-gold-deep); }
+
+/* framed panels: a gold outer line, a dark inner line, gold corner brackets */
+.panel, .tablewrap, .menu-panel, .framed, .readout > div { position: relative; background: linear-gradient(180deg, var(--color-paper-2), var(--color-paper)); border: 1px solid var(--color-gold-deep); border-radius: var(--radius-card); box-shadow: inset 0 0 0 1px rgb(0 0 0 / 0.55), inset 0 0 0 2px var(--color-rule); }
+.panel::before, .framed::before, .menu-panel::before, .readout > div::before { content: ""; position: absolute; inset: -1px; pointer-events: none; border-radius: var(--radius-card);
+  background:
+    linear-gradient(var(--color-gold), var(--color-gold)) top left / 14px 2px no-repeat,
+    linear-gradient(var(--color-gold), var(--color-gold)) top left / 2px 14px no-repeat,
+    linear-gradient(var(--color-gold), var(--color-gold)) top right / 14px 2px no-repeat,
+    linear-gradient(var(--color-gold), var(--color-gold)) top right / 2px 14px no-repeat,
+    linear-gradient(var(--color-gold), var(--color-gold)) bottom left / 14px 2px no-repeat,
+    linear-gradient(var(--color-gold), var(--color-gold)) bottom left / 2px 14px no-repeat,
+    linear-gradient(var(--color-gold), var(--color-gold)) bottom right / 14px 2px no-repeat,
+    linear-gradient(var(--color-gold), var(--color-gold)) bottom right / 2px 14px no-repeat; }
+.menu-panel { box-shadow: inset 0 0 0 1px rgb(0 0 0 / 0.55), inset 0 0 0 2px var(--color-rule), var(--shadow-card); }
+.menu-panel h2 { font-family: var(--font-display); font-weight: 600; color: var(--color-heading); font-size: var(--text-sm); }
+.menu-panel a:hover { background: var(--color-paper-3); color: var(--color-heading); }
+.menu-panel a[aria-current="page"] { box-shadow: inset 2px 0 0 var(--color-gold); color: var(--color-heading); }
+
+/* buttons: a dark plate with a gold edge; the primary is gilded */
+.btn { border-radius: var(--radius-well); background: linear-gradient(180deg, var(--color-paper-3), var(--color-paper-2)); box-shadow: inset 0 0 0 1px var(--color-gold-deep), inset 0 1px 0 rgb(255 255 255 / 0.06); color: var(--color-ink); font-family: var(--font-body); font-weight: 400; letter-spacing: 0.01em; }
+.btn:hover { background: linear-gradient(180deg, var(--color-paper-3), var(--color-paper-3)); box-shadow: inset 0 0 0 1px var(--color-gold), inset 0 1px 0 rgb(255 255 255 / 0.08); color: var(--color-heading); }
+.btn.gold, .btn.primary { background: linear-gradient(180deg, #FFE9A8 0%, var(--color-gold) 38%, var(--color-gold-deep) 100%); color: #1A1200; box-shadow: inset 0 0 0 1px #6A4410, inset 0 1px 0 rgb(255 255 255 / 0.5), 0 2px 0 rgb(0 0 0 / 0.45); }
+.btn.gold:hover, .btn.primary:hover { background: linear-gradient(180deg, #FFF3CC 0%, #FFD36A 40%, var(--color-gold) 100%); color: #1A1200; }
+
+/* inputs: sunk wells */
+input[type=text], input[type=search], input[type=number], input[type=date], input[type=time], input[type=url], select, textarea { background: var(--color-well); border: 1px solid var(--color-rule-2); border-radius: var(--radius-well); box-shadow: inset 0 1px 3px rgb(0 0 0 / 0.45); font-family: var(--font-body); }
+input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 1px; }
+input[type=checkbox], input[type=radio], input[type=range] { accent-color: var(--color-gold); }
+
+/* tables: a framed log */
+th { font-family: var(--font-body); font-weight: 400; color: var(--color-heading); background: rgb(0 0 0 / 0.18); border-bottom: 1px solid var(--color-gold-deep); }
+td { border-bottom-color: var(--color-rule); }
+tbody tr:hover td { background: var(--wash); }
+
+/* chips: small square tags in quality colours */
+.chip { border-radius: 3px; font-family: var(--font-body); }
+
+/* page head */
+.head { border-bottom: 0; padding-bottom: 0; }
+.head h1 { font-size: clamp(2rem, 1.2rem + 3vw, var(--text-5xl)); max-width: 22ch; }
+.head .crumb a { color: var(--color-gold-deep); }
+.head .crumb a:hover { color: var(--color-heading); }
+.readout > div { padding: var(--space-sm) var(--space-md); min-width: 150px; }
+
+/* section heads */
+.sh h2 { font-size: var(--text-2xl); }
+
+footer.foot { border-top: 1px solid var(--color-gold-deep); }
+footer.foot a { color: var(--color-heading); }
+.toast { border-radius: var(--radius-well); background: var(--color-paper-3); color: var(--color-ink); box-shadow: inset 0 0 0 1px var(--color-gold-deep), var(--shadow-card); }

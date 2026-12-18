@@ -1,0 +1,17 @@
+{
+  "added": 1791982375342,
+  "auto": true,
+  "b": false,
+  "cls": "Hunter",
+  "conf": "off",
+  "date": "2026-10-08",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Entrapment",
+  "row": null,
+  "spec": "Survival",
+  "src": "Dev notes Oct 8",
+  "src_es": "Notas de desarrollo 8 oct",
+  "text": "Now has diminishing returns and only triggers on Frost Trap's initial activation, not periodically.",
+  "text_es": "Ahora tiene rendimientos decrecientes y solo se activa con la activación inicial de Frost Trap, no de forma periódica."
+}

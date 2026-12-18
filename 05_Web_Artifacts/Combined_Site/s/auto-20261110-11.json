@@ -1,0 +1,17 @@
+{
+  "added": 1794401537470,
+  "auto": true,
+  "b": false,
+  "cls": "Shaman",
+  "conf": "off",
+  "date": "2026-11-10",
+  "impact": -2,
+  "kind": "nerf",
+  "name": "Mental Dexterity",
+  "row": null,
+  "spec": "Enhancement",
+  "src": "Hotfixes Nov 10",
+  "src_es": "Hotfixes del 10 nov",
+  "text": "Attack Power from Intellect 50/100/150% → 33/66/100%.",
+  "text_es": "Attack Power por Intellect 50/100/150% → 33/66/100%."
+}

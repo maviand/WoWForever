@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Future Divorced Committee//Rested XP//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Alt rested XP full
+BEGIN:VEVENT
+UID:rested-0-20261128@fdc
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=America/Santo_Domingo:20261208T120000
+DTEND;TZID=America/Santo_Domingo:20261208T130000
+SUMMARY:Rested XP full: Maviand Swiftclaw (L10)
+DESCRIPTION:Night Elf Druid\, level 10. Rested XP reaches the 150% cap after 10 days logged out in an inn (assumed rest start Nov 28 12:00). Log in and spend it on kills before levelling.
+BEGIN:VALARM
+TRIGGER:-PT0M
+ACTION:DISPLAY
+DESCRIPTION:Rested XP full: Maviand Swiftclaw
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rested-1-20261128@fdc
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=America/Santo_Domingo:20261208T120000
+DTEND;TZID=America/Santo_Domingo:20261208T130000
+SUMMARY:Rested XP full: Thorgrim Thunderhorn (L6)
+DESCRIPTION:Dwarf Shaman\, level 6. Rested XP reaches the 150% cap after 10 days logged out in an inn (assumed rest start Nov 28 12:00). Log in and spend it on kills before levelling.
+BEGIN:VALARM
+TRIGGER:-PT0M
+ACTION:DISPLAY
+DESCRIPTION:Rested XP full: Thorgrim Thunderhorn
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rested-2-20261128@fdc
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=America/Santo_Domingo:20261208T120000
+DTEND;TZID=America/Santo_Domingo:20261208T130000
+SUMMARY:Rested XP full: Jeraziah Dawnhammer (L6)
+DESCRIPTION:Human Paladin\, level 6. Rested XP reaches the 150% cap after 10 days logged out in an inn (assumed rest start Nov 28 12:00). Log in and spend it on kills before levelling.
+BEGIN:VALARM
+TRIGGER:-PT0M
+ACTION:DISPLAY
+DESCRIPTION:Rested XP full: Jeraziah Dawnhammer
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rested-3-20261128@fdc
+DTSTAMP:20261128T120000Z
+DTSTART;TZID=America/Santo_Domingo:20261208T120000
+DTEND;TZID=America/Santo_Domingo:20261208T130000
+SUMMARY:Rested XP full: Seraphina Raytinker (L2)
+DESCRIPTION:Gnome Priest\, level 2. Rested XP reaches the 150% cap after 10 days logged out in an inn (assumed rest start Nov 28 12:00). Log in and spend it on kills before levelling.
+BEGIN:VALARM
+TRIGGER:-PT0M
+ACTION:DISPLAY
+DESCRIPTION:Rested XP full: Seraphina Raytinker
+END:VALARM
+END:VEVENT
+END:VCALENDAR

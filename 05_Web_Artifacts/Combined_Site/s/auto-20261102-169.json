@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": true,
+  "cls": "All",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 1,
+  "kind": "fix",
+  "name": "Low-rank spell procs",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Talents no longer lose proc chance from low-rank spells, except Blizzard ranks 12+ levels below you.",
+  "text_es": "Los talentos ya no pierden chance de activarse con rangos bajos, menos Blizzard de rangos 12+ niveles por debajo."
+}

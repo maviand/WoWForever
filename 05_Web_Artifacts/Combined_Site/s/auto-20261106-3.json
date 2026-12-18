@@ -1,0 +1,17 @@
+{
+  "added": 1794401537470,
+  "auto": true,
+  "b": false,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-11-06",
+  "impact": 1,
+  "kind": "fix",
+  "name": "Bloom",
+  "row": null,
+  "spec": "Restoration",
+  "src": "Hotfixes Nov 6",
+  "src_es": "Hotfixes del 6 nov",
+  "text": "Bloom now heals its target correctly.",
+  "text_es": "Bloom ahora sí cura bien a su objetivo."
+}

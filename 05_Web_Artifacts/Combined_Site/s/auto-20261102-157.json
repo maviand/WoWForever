@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Warrior",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Two-Handed Weapon Specialization",
+  "row": null,
+  "spec": "Arms",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Damage bonus 1/2/3% → 2/4/6%.",
+  "text_es": "Bono de daño 1/2/3% → 2/4/6%."
+}

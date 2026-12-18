@@ -1,0 +1,17 @@
+{
+  "added": 1791982375342,
+  "auto": true,
+  "b": false,
+  "cls": "Warrior",
+  "conf": "off",
+  "date": "2026-10-08",
+  "impact": -1,
+  "kind": "fix",
+  "name": "Deep Wounds",
+  "row": null,
+  "spec": "Arms",
+  "src": "Dev notes Oct 8",
+  "src_es": "Notas de desarrollo 8 oct",
+  "text": "No longer scales with off-hand Attack Power, since it is a rolling damage over time effect.",
+  "text_es": "Ya no escala con el Poder de Ataque de la mano izquierda, porque es un daño en el tiempo acumulativo."
+}

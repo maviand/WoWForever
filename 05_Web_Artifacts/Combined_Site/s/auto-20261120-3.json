@@ -1,0 +1,17 @@
+{
+  "added": 1796064000000,
+  "auto": true,
+  "b": false,
+  "cls": "All",
+  "conf": "off",
+  "date": "2026-11-20",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Stormshroud Armor",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfixes Nov 20",
+  "src_es": "Hotfixes del 20 nov",
+  "text": "3-piece bonus: proc chance on melee attack 4% → 3%, energy restored 30 → 18.",
+  "text_es": "Bono de 3 piezas: probabilidad al atacar 4% → 3%, energía restaurada 30 → 18."
+}

@@ -1,0 +1,18 @@
+{
+  "added": 1796064000000,
+  "auto": true,
+  "b": true,
+  "cls": "Racial",
+  "conf": "off",
+  "date": "2026-11-19",
+  "impact": 0,
+  "kind": "fix",
+  "name": "Cultivation",
+  "rel": "prof",
+  "row": null,
+  "spec": "Tauren",
+  "src": "Hotfixes Nov 19",
+  "src_es": "Hotfixes del 19 nov",
+  "text": "Succeeds more reliably on herbs you have the Herbalism skill for; fixed with Purple Lotus.",
+  "text_es": "Funciona con más seguridad en hierbas para las que tienes Herbalism; arreglado con Purple Lotus."
+}

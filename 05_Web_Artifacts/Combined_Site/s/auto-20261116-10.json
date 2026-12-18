@@ -1,0 +1,17 @@
+{
+  "added": 1795006222767,
+  "auto": true,
+  "b": false,
+  "cls": "Warrior",
+  "conf": "off",
+  "date": "2026-11-16",
+  "impact": 1,
+  "kind": "fix",
+  "name": "Legacy of Valor",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfixes Nov 16",
+  "src_es": "Hotfixes del 16 nov",
+  "text": "The Revered Champion now correctly offers Legacy of Valor to qualified Warriors.",
+  "text_es": "El Revered Champion ahora sí ofrece Legacy of Valor a los Warriors que califican."
+}

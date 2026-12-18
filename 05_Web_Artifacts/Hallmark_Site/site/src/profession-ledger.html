@@ -1,0 +1,152 @@
+<title>Profession Ledger</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Marcellus&display=swap">
+<style>/*@SITE*/
+/* Hallmark · page: Profession Ledger · screen: the skill ledger, one row per character, each skill a climb keyed to the heat ramp at 150, 225 and 300 · signature: the ledger · states: synced, this device only */
+.capbar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-md); color: var(--color-muted); font-size: var(--text-sm); }
+.capbar input { width: 88px; }
+.ledger { border-top: 1px solid var(--color-gold-deep); }
+.lr { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 4fr) minmax(0, 4fr); gap: var(--space-lg); align-items: center; padding-block: var(--space-md); border-bottom: 1px solid var(--color-rule); }
+.lr-who { display: grid; gap: var(--space-3xs); min-width: 0; }
+.lr-who b { font-family: var(--font-body); font-weight: 400; color: var(--color-heading); font-size: var(--text-xl); line-height: 1.2; }
+.lr-who span { display: inline-flex; align-items: center; gap: var(--space-xs); font-size: var(--text-sm); color: var(--color-muted); }
+.sk { display: grid; gap: var(--space-xs); min-width: 0; }
+.sk .top { display: flex; justify-content: space-between; align-items: center; gap: var(--space-xs); font-size: var(--text-sm); }
+.sk .top span { color: var(--color-ink-2); }
+.sk input[type=number] { width: 80px; min-height: 36px; padding: var(--space-2xs) var(--space-xs); text-align: right; font-variant-numeric: tabular-nums; }
+.sk input[type=range] { width: 100%; margin: 0; }
+.ms { display: flex; gap: var(--space-2xs); }
+.ms span { flex: 1; height: 5px; border-radius: 1px; background: var(--color-well); box-shadow: inset 0 0 0 1px var(--color-rule); font-size: 0; }
+.ms span:nth-child(1).hit { background: var(--heat-3); }
+.ms span:nth-child(2).hit { background: var(--heat-4); }
+.ms span:nth-child(3).hit { background: var(--heat-5); }
+.ms-key { display: flex; gap: var(--space-2xs); font-size: var(--text-xs); color: var(--color-muted); }
+.ms-key span { flex: 1; text-align: right; font-variant-numeric: tabular-nums; }
+@media (max-width: 52rem) { .lr { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .lr-who { grid-column: 1 / -1; } }
+@media (max-width: 34rem) { .lr { grid-template-columns: minmax(0, 1fr); } }
+.flow { border-top: 1px solid var(--color-gold-deep); }
+.fl { display: grid; grid-template-columns: minmax(0, 4fr) auto minmax(0, 6fr); gap: var(--space-lg); align-items: baseline; padding-block: var(--space-md); border-bottom: 1px solid var(--color-rule); font-size: var(--text-sm); }
+.fl > div > b { font-weight: 500; font-size: var(--text-md); display: inline-flex; align-items: center; gap: var(--space-xs); }
+.fl .ar { color: var(--color-muted); }
+.fl small { display: block; color: var(--color-muted); font-size: var(--text-sm); margin-top: var(--space-3xs); }
+.fl .own { color: var(--color-ok); }
+@media (max-width: 40rem) { .fl { grid-template-columns: minmax(0, 1fr); gap: var(--space-2xs); } .fl .ar { display: none; } }
+.ct td, .ct th { text-align: center; }
+.ct td:first-child, .ct th:first-child { text-align: left; }
+.ct input[type=checkbox] { width: 20px; height: 20px; }
+.ct input[type=text] { width: 100%; min-width: 160px; }
+.ct td b { font-weight: 500; display: inline-flex; align-items: center; gap: var(--space-xs); }
+</style>
+<script>(function(){"use strict";
+var W=window.WF={};
+W.esc=function(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
+W.$=function(s,r){return(r||document).querySelector(s)};W.$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+var tt;W.toast=function(m){var t=W.$("#toast");if(!t)return;t.textContent=m;t.classList.add("show");clearTimeout(tt);tt=setTimeout(function(){t.classList.remove("show")},1800)};
+W.copy=function(str,msg){function fb(){try{var a=document.createElement("textarea");a.value=str;a.style.cssText="position:fixed;opacity:0";document.body.appendChild(a);a.select();document.execCommand("copy");document.body.removeChild(a);return true}catch(e){return false}}
+var ok=function(){W.toast(msg||"Copied")};
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(str).then(ok).catch(function(){if(fb())ok()})}else if(fb())ok()};
+W.copyIcon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>';
+W.uid=function(){return Date.now().toString(36)+Math.random().toString(36).slice(2,7)};
+function lsGet(k){try{var r=localStorage.getItem("wf_"+k);return r?JSON.parse(r):null}catch(e){return null}}
+function lsSet(k,v){try{localStorage.setItem("wf_"+k,JSON.stringify(v))}catch(e){}}
+W.dbp=null;var dbReady=(async function(){try{if(window.claude&&window.claude.use){W.dbp=await window.claude.use("db")}}catch(e){}return W.dbp})();
+function sync(on){var s=W.$("#sync");if(s){s.className="sync"+(on?" on":"");s.lastChild.textContent=on?"Synced":"This device only"}}
+/* single-document state */
+W.store=function(key,init,onChange){var st=Object.assign({},init,lsGet(key)||{}),timer=null,ref=null,api={};
+api.get=function(){return st};
+api.set=function(fn){fn(st);lsSet(key,st);onChange&&onChange(st);if(ref){clearTimeout(timer);timer=setTimeout(function(){timer=null;ref.set({v:st}).catch(function(){})},700)}};
+api.reset=function(){api.set(function(s){Object.keys(s).forEach(function(k){delete s[k]});Object.assign(s,JSON.parse(JSON.stringify(init)))})};
+dbReady.then(function(db){if(!db){sync(false);return}try{ref=db.doc("state/"+key);ref.onSnapshot(function(s){sync(true);if(timer)return;if(s.exists){var d=s.data().v;if(d&&JSON.stringify(d)!==JSON.stringify(st)){st=Object.assign({},init,d);lsSet(key,st);onChange&&onChange(st)}}else if(JSON.stringify(st)!==JSON.stringify(init)){ref.set({v:st}).catch(function(){})}},function(){sync(false)})}catch(e){sync(false)}});
+return api};
+/* shared collection of docs */
+W.coll=function(name,onChange,seed){var items=lsGet("c_"+name),api={},col=null;if(!items){items={};(seed||[]).forEach(function(d){items[d.id]=d})}
+api.all=function(){return Object.keys(items).map(function(k){return items[k]})};
+api.get=function(id){return items[id]};
+api.put=function(d){items[d.id]=d;lsSet("c_"+name,items);onChange&&onChange();if(col)col.doc(d.id).set(d).catch(function(){})};
+api.del=function(id){delete items[id];lsSet("c_"+name,items);onChange&&onChange();if(col)col.doc(id).delete().catch(function(){})};
+dbReady.then(function(db){if(!db){sync(false);return}try{col=db.collection(name);col.onSnapshot(function(s){sync(true);if(s.empty&&Object.keys(items).length){api.all().forEach(function(d){col.doc(d.id).set(d).catch(function(){})});return}var n={};s.docs.forEach(function(x){n[x.id]=Object.assign({id:x.id},x.data())});items=n;lsSet("c_"+name,items);onChange&&onChange()},function(){sync(false)})}catch(e){sync(false)}});
+return api};
+W.R=[
+{k:"mage",cls:"Mage",name:"Pyrolord Emberspanner",race:"Gnome",role:"MAIN",specs:["Fire","Arcane"],profs:["Tailoring","Enchanting"],c:"var(--cls-mage)"},
+{k:"druid",cls:"Druid",name:"Maviand Swiftclaw",race:"Night Elf",role:"MAIN",specs:["Feral","Restoration"],profs:["Herbalism","Alchemy"],c:"var(--cls-druid)"},
+{k:"warrior",cls:"Warrior",name:"Legionaire Ironvow",race:"Human",role:"ALT",specs:["Fury","Protection"],profs:["Mining","Blacksmithing"],c:"var(--cls-warrior)"},
+{k:"hunter",cls:"Hunter",name:"Wildheart Thornstride",race:"Night Elf",role:"ALT",specs:["Beast Mastery","Survival"],profs:["Skinning","Leatherworking"],c:"var(--cls-hunter)"},
+{k:"shaman",cls:"Shaman",name:"Thorgrim Thunderbringer",race:"Dwarf",role:"ALT",specs:["Enhancement","Elemental"],profs:["Mining","Engineering"],c:"var(--cls-shaman)"},
+{k:"paladin",cls:"Paladin",name:"Aldric Dawnhammer",race:"Dwarf",role:"ALT",specs:["Protection","Retribution"],profs:["Mining","Blacksmithing"],c:"var(--cls-paladin)"},
+{k:"priest",cls:"Priest",name:"Seraphine Lightmender",race:"Night Elf",role:"ALT",specs:["Discipline","Holy"],profs:["Tailoring","Herbalism"],c:"var(--cls-priest)"},
+{k:"rogue",cls:"Rogue",name:"Vex Nightwhisper",race:"Human",role:"ALT",specs:["Combat","Assassination"],profs:["Engineering","Mining"],c:"var(--cls-rogue)"},
+{k:"warlock",cls:"Warlock",name:"Malachai Hellbringer",race:"Gnome",role:"ALT",specs:["Demonology","Destruction"],profs:["Tailoring","Enchanting"],c:"var(--cls-warlock)"}];
+W.T={launch:Date.UTC(2026,10,4,23,0,0),resOpen:Date.UTC(2026,9,27,7,0,0),resClose:Date.UTC(2026,10,4,7,59,0),betaEnd:Date.UTC(2026,9,21,7,0,0)};
+/* theme */
+var TH=[null,"light","dark"],ti=0;try{var sv=localStorage.getItem("wf_theme");ti=Math.max(0,TH.indexOf(sv))}catch(e){}
+function ico(m){if(m==="light")return'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>';if(m==="dark")return'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/></svg>';return'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2"/></svg>'}
+function ap(){var m=TH[ti],b=W.$("#themeBtn");if(m)document.documentElement.setAttribute("data-ff",m);else document.documentElement.removeAttribute("data-ff");if(b){b.innerHTML=ico(m);b.setAttribute("aria-label","Theme: "+(m||"auto"))}try{m?localStorage.setItem("wf_theme",m):localStorage.removeItem("wf_theme")}catch(e){}}
+document.addEventListener("DOMContentLoaded",function(){var b=W.$("#themeBtn");if(b)b.addEventListener("click",function(){ti=(ti+1)%3;ap()});ap()});
+/* countdown helper: target ms epoch */
+W.cd=function(ms){var d=ms-Date.now();if(d<=0)return"now";var D=Math.floor(d/864e5),H=Math.floor(d%864e5/36e5),M=Math.floor(d%36e5/6e4);return D+"d "+H+"h "+M+"m"};
+})();
+</script>
+
+<header class="site"><div class="site-in wrap">
+  <a class="mark" href="@HUB@" target="_blank" rel="noopener">WoW Forever</a>
+  <!--@MENU:profession-ledger-->
+  <nav class="sec" aria-label="Sections"><a href="#skills">Skills</a><a href="#supply">Supply</a><a href="#camps">Campsites</a><a href="#second">Secondary</a></nav>
+  <span class="spacer"></span>
+  <span class="sync" id="sync"><i></i><span>This device only</span></span>
+  <button type="button" class="iconbtn" id="themeBtn" aria-label="Theme"></button>
+</div></header>
+
+<main class="wrap">
+<header class="head">
+  <p class="crumb"><a href="@HUB@" target="_blank" rel="noopener">Roster and planning</a></p>
+  <h1>Who is levelling what, and who is waiting on whom.</h1>
+  <p class="lede">Log skill for every character, watch the 150, 225 and 300 thresholds light up, and see which crafter is blocked on which gatherer. Jewelcrafting does not exist in Forever.</p>
+  <div class="flourish" aria-hidden="true"></div>
+  <div class="readout"><div><small>Total skill</small><b id="tS">0</b></div><div><small>Thresholds hit</small><b id="tM">0 / 54</b></div><div><small>Campsite tiers</small><b id="tC">0 / 27</b></div></div>
+</header>
+
+<section class="blk" id="skills"><div class="sh"><h2>Levelling by character</h2><p>Skill cap of 300 is an assumption from the milestone tiers. Confirm it in the beta and change it here.</p></div>
+<div class="capbar"><label for="cap">Skill cap</label> <input type="number" id="cap" min="75" max="600" step="25"> <span>Milestones stay at 150, 225 and 300.</span></div>
+<div class="ledger" id="pcs"></div></section>
+
+<section class="blk" id="supply"><div class="sh"><h2>Who feeds whom</h2><p>Each crafter needs a gatherer. Green means the feeder is also on your roster; the level shows how far the feeder is ahead or behind.</p></div><div class="flow" id="flow"></div></section>
+
+<section class="blk" id="camps"><div class="sh"><h2>Three tiers per profession</h2><p>Tier 1 recipes become available at skill 20; better blueprints drop from dungeon bosses. Tier requirements are not confirmed, so record them here as you learn them.</p></div>
+<div class="tablewrap ct"><table id="ct"></table></div></section>
+
+<section class="blk" id="second"><div class="sh"><h2>Secondary professions</h2><p>Cooking is required for every campfire, so someone on the roster needs it early.</p></div>
+<div class="tablewrap ct"><table id="sc"></table></div></section>
+</main>
+
+<footer class="foot wrap"><div><p>Profession Ledger, a Forever Roster companion. Coverage: all nine primary professions are on the roster at least once.</p><p>Fan-made planning pages for a WoW Forever guild. Not affiliated with or endorsed by Blizzard Entertainment.</p></div><p><a href="@HUB@" target="_blank" rel="noopener">All WoW Forever pages</a></p></footer>
+
+<script>
+(function(){var $=WF.$,E=WF.esc,R=WF.R;
+var PF=["Tailoring","Enchanting","Herbalism","Alchemy","Mining","Blacksmithing","Skinning","Leatherworking","Engineering"];
+var FEED={Alchemy:"Herbalism",Blacksmithing:"Mining",Engineering:"Mining",Leatherworking:"Skinning",Enchanting:"Tailoring"};
+var FEEDTXT={Alchemy:"Herbs for potions and flasks",Blacksmithing:"Ore and bars for weapons and plate",Engineering:"Bars for gadgets",Leatherworking:"Leather for gear",Enchanting:"Gear to disenchant, from Tailoring and Blacksmithing"};
+var S=WF.store("professions",{cap:300,sk:{},camp:{},sec:{}},render);
+function k(c,p){return c+"|"+p}
+function who(r){return'<span class="swatch" style="--c:'+r.c+'"></span>'+E(r.name)}
+function render(){var s=S.get(),ts=0,tm=0,tc=0;
+$("#cap").value=s.cap;
+$("#pcs").innerHTML=R.map(function(r){return'<div class="lr"><div class="lr-who"><b>'+E(r.name)+'</b><span><i class="swatch" style="--c:'+r.c+'"></i>'+r.cls+', '+r.role.toLowerCase()+'</span></div>'+r.profs.map(function(p){var v=s.sk[k(r.k,p)]||0;ts+=v;
+return'<div class="sk"><div class="top"><span>'+p+'</span><input type="number" min="0" max="'+s.cap+'" value="'+v+'" data-sk="'+k(r.k,p)+'" aria-label="'+p+' skill for '+E(r.name)+'"></div><input type="range" min="0" max="'+s.cap+'" value="'+v+'" data-sk="'+k(r.k,p)+'" aria-label="'+p+' slider"><div class="ms" aria-label="Milestones">'+[150,225,300].map(function(m){if(v>=m)tm++;return'<span class="'+(v>=m?"hit":"")+'">'+m+'</span>'}).join("")+'</div><div class="ms-key" aria-hidden="true"><span>150</span><span>225</span><span>300</span></div></div>'}).join("")+'</div>'}).join("");
+var rows=[];R.forEach(function(r){r.profs.forEach(function(p){if(FEED[p]){var fs=R.filter(function(x){return x.profs.indexOf(FEED[p])>=0});var mine=r.profs.indexOf(FEED[p])>=0;
+var mv=s.sk[k(r.k,p)]||0,best=Math.max.apply(null,fs.map(function(x){return s.sk[k(x.k,FEED[p])]||0}));
+rows.push('<div class="fl"><div><b>'+who(r)+'</b><small>'+p+' '+mv+'</small></div><span class="ar">needs</span><div><b>'+FEED[p]+'</b>, '+(mine?'<span class="own">own gatherer</span>':"mail from "+fs.map(function(x){return x.name.split(" ")[0]}).join(", "))+'<small>'+FEEDTXT[p]+'. Best feeder at '+best+(best<mv?" (behind the crafter)":"")+'</small></div></div>')}})});
+$("#flow").innerHTML=rows.join("");
+$("#ct").innerHTML='<thead><tr><th>Profession</th><th>Tier 1</th><th>Tier 2</th><th>Tier 3</th><th>Requirement notes</th></tr></thead><tbody>'+PF.map(function(p){var c=s.camp[p]||{};return'<tr><td><b>'+p+'</b></td>'+[1,2,3].map(function(t){if(c["t"+t])tc++;return'<td><input type="checkbox" data-camp="'+p+'|t'+t+'"'+(c["t"+t]?" checked":"")+' aria-label="'+p+' tier '+t+'"></td>'}).join("")+'<td><input type="text" data-camp="'+p+'|n" value="'+E(c.n||"")+'" placeholder="What opened it?"></td></tr>'}).join("")+'</tbody>';
+$("#sc").innerHTML='<thead><tr><th>Character</th><th>Cooking</th><th>First Aid</th><th>Fishing</th></tr></thead><tbody>'+R.map(function(r){var c=s.sec[r.k]||{};return'<tr><td><b>'+who(r)+'</b></td>'+["cook","aid","fish"].map(function(x){return'<td><input type="checkbox" data-sec="'+r.k+'|'+x+'"'+(c[x]?" checked":"")+' aria-label="'+x+' for '+E(r.name)+'"></td>'}).join("")+'</tr>'}).join("")+'</tbody>';
+$("#tS").textContent=ts;$("#tM").textContent=tm+" / 54";$("#tC").textContent=tc+" / 27"}
+document.addEventListener("input",function(e){var t=e.target;if(t.dataset.sk&&t.type==="range"){var n=t.closest(".sk").querySelector("input[type=number]");n.value=t.value}});
+document.addEventListener("change",function(e){var t=e.target;
+if(t.dataset.sk)S.set(function(s){s.sk[t.dataset.sk]=Math.max(0,Math.min(s.cap,+t.value||0))});
+else if(t.id==="cap")S.set(function(s){s.cap=Math.max(75,+t.value||300)});
+else if(t.dataset.camp){var a=t.dataset.camp.split("|");S.set(function(s){(s.camp[a[0]]||(s.camp[a[0]]={}))[a[1]]=a[1]==="n"?t.value:t.checked})}
+else if(t.dataset.sec){var b=t.dataset.sec.split("|");S.set(function(s){(s.sec[b[0]]||(s.sec[b[0]]={}))[b[1]]=t.checked})}});
+render()})();
+</script>
+<!--@MENUJS-->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>

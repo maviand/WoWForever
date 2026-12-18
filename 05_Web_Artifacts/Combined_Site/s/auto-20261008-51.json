@@ -1,0 +1,17 @@
+{
+  "added": 1791982375342,
+  "auto": true,
+  "b": true,
+  "cls": "All",
+  "conf": "off",
+  "date": "2026-10-08",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Dungeon quest rewards",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 8",
+  "src_es": "Notas de desarrollo 8 oct",
+  "text": "Various dungeon quest rewards lowered from Rare to Uncommon, with stats updated.",
+  "text_es": "Varias recompensas de misiones de mazmorra bajan de Rara a Poco común, con stats actualizados."
+}

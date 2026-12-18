@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Shaman",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": -1,
+  "kind": "removed",
+  "name": "Lava Burst",
+  "row": null,
+  "spec": "Elemental",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Removed and replaced by Call of Thunder: +5% crit chance on Lightning Bolt and Chain Lightning.",
+  "text_es": "Lo quitaron y lo reemplaza Call of Thunder: +5% de crítico en Lightning Bolt y Chain Lightning."
+}

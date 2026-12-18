@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Hunter",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 2,
+  "kind": "buff",
+  "name": "Trueshot Aura",
+  "row": null,
+  "spec": "Marksmanship",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Trueshot Aura is now raid-wide.",
+  "text_es": "Trueshot Aura ahora es para toda la raid."
+}

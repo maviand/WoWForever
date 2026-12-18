@@ -1,0 +1,17 @@
+{
+  "added": 1795006222767,
+  "auto": true,
+  "b": false,
+  "cls": "Shaman",
+  "conf": "off",
+  "date": "2026-11-17",
+  "impact": 1,
+  "kind": "fix",
+  "name": "Flurry",
+  "row": null,
+  "spec": "Enhancement",
+  "src": "Hotfixes Nov 17",
+  "src_es": "Hotfixes del 17 nov",
+  "text": "Shaman Flurry no longer loses stacks when Windfury Totem attacks land.",
+  "text_es": "Flurry del Shaman ya no pierde stacks cuando pegan los ataques de Windfury Totem."
+}

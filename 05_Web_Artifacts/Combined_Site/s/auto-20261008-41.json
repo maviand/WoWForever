@@ -1,0 +1,17 @@
+{
+  "added": 1791982375342,
+  "auto": true,
+  "b": true,
+  "cls": "Warrior",
+  "conf": "off",
+  "date": "2026-10-08",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Demoralizing Shout",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 8",
+  "src_es": "Notas de desarrollo 8 oct",
+  "text": "Demoralizing Shout now generates threat on every target it hits.",
+  "text_es": "Demoralizing Shout ahora genera amenaza en todos los objetivos que afecta."
+}

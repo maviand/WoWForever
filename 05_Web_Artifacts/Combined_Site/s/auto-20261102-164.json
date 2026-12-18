@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Warrior",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Gore Drinker",
+  "row": 5,
+  "spec": "Fury",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Moves from row 6 to row 5 and now links from Blood Craze instead of Enrage.",
+  "text_es": "Pasa de la fila 6 a la 5 y ahora sale de Blood Craze en vez de Enrage."
+}

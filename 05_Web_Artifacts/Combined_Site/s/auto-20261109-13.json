@@ -1,0 +1,17 @@
+{
+  "added": 1794401537470,
+  "auto": true,
+  "b": false,
+  "cls": "All",
+  "conf": "off",
+  "date": "2026-11-09",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Nifty Stopwatch",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfixes Nov 9",
+  "src_es": "Hotfixes del 9 nov",
+  "text": "Nifty Stopwatch no longer shares a cooldown with movement abilities.",
+  "text_es": "Nifty Stopwatch ya no comparte cooldown con las habilidades de movimiento."
+}

@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": true,
+  "cls": "Hunter",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 2,
+  "kind": "buff",
+  "name": "Fire Traps",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Fire Traps now scale with Attack Power.",
+  "text_es": "Las Fire Traps ahora escalan con Attack Power."
+}

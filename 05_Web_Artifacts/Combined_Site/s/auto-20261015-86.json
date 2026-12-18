@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Priest",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Improved Mind Blast",
+  "row": 2,
+  "spec": "Shadow",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Moves from row 3 to row 2.",
+  "text_es": "Pasa de la fila 3 a la 2."
+}

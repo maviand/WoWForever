@@ -1,0 +1,1146 @@
+<!doctype html><html><head><script>/* Warcraft Forever combined site: bridge for a page shown inside the shell.
+   - window.WFC stands in for window.claude: it reaches the shell's capabilities, rebuilding data in the shell's realm so the store sees plain JSON.
+   - Self-republish ("artifact") is blocked so a page can never overwrite the combined artifact; La Fogata's shared state goes to the store instead ("fogata-store").
+   - Links to the old standalone artifacts open the matching page inside the shell. */
+(function(){
+  var framed = false; try { framed = window.parent !== window && !!window.parent.document; } catch (e) {}
+  if (!framed) { window.WFC = { use: function (n) { return window.claude && window.claude.use ? window.claude.use(n) : Promise.resolve(null); } }; return; }
+  var P = window.parent;
+  document.documentElement.classList.add("wf-framed");
+  var st = document.createElement("style"); st.textContent = ".wf-framed .nav .brand{display:none}"; document.head.appendChild(st);
+  function parentClaude() {
+    return new Promise(function (res) {
+      var t0 = Date.now();
+      (function poll() { var c = null; try { c = P.claude; } catch (e) {} if (c && c.use) return res(c); if (Date.now() - t0 > 10000) return res(null); setTimeout(poll, 100); })();
+    });
+  }
+  function conv(a) {
+    if (a === null || typeof a !== "object") return a;
+    if (typeof Blob !== "undefined" && a instanceof Blob) return new P.Blob([a], { type: a.type });
+    if (ArrayBuffer.isView(a)) return new P.Uint8Array(a.buffer.slice(a.byteOffset, a.byteOffset + a.byteLength));
+    if (a instanceof ArrayBuffer) return a.slice(0);
+    if (Array.isArray(a)) { var arr = new P.Array(); for (var i = 0; i < a.length; i++) arr.push(conv(a[i])); return arr; }
+    var proto = Object.getPrototypeOf(a);
+    if (proto === Object.prototype || proto === null) { var o = new P.Object(); Object.keys(a).forEach(function (k) { var v = a[k]; if (v !== undefined && typeof v !== "function") o[k] = conv(v); }); return o; }
+    return a;
+  }
+  function wrap(o) {
+    if (o === null || typeof o !== "object") return o;
+    if (typeof o.then === "function") return o;
+    return new Proxy({}, { get: function (_, k) {
+      var v = o[k];
+      if (typeof v !== "function") return v;
+      return function () { var args = Array.prototype.map.call(arguments, conv); return wrap(v.apply(o, args)); };
+    }, has: function (_, k) { return k in o; } });
+  }
+  function fogataStore() {
+    return parentClaude().then(function (c) { return c ? c.use("db") : null; }).then(function (db) {
+      if (!db) return null;
+      return { publish: function (state) { return db.doc("fogata/shared").set(conv({ state: state, at: Date.now() })); } };
+    }, function () { return null; });
+  }
+  window.WFC = Object.freeze({ bridged: true, use: function (name) {
+    if (name === "artifact" || name === "self") return Promise.resolve(null);
+    if (name === "fogata-store") return fogataStore();
+    return parentClaude().then(function (c) { return c ? Promise.resolve(c.use(name)) : null; }).then(function (ns) { return ns ? wrap(ns) : null; }, function () { return null; });
+  } });
+  var MAP = {"7mZDam4SW3LcdWCSa27vpD":"roster","EkVNnZpYuZA9J2LNymU2jt":"patch-notes","SssRBAhfJCbbGGb7UqzAmZ":"profession-ledger","Ufcvy135cAo1saqHZejGze":"legacy-optimizer","6Cb4UVLp4BxiWQASaJnqtE":"addon-codex","7azaiEeZqeC2MoCW2PiUKP":"class-card-vault","68wdcvpN7k6oBmaYGkjYRx":"la-fogata","HrQV7sy5cjc5WLyS4hpHoF":"reclutamiento","HXDa3c4yWAj2j3pLQgTdJN":"estatutos","BAZZDhvgpQ9igXG2qewoXX":"fogata-discord","4SduZTZhX4swVN2zEPkSt9":"noches-de-raid"};
+  document.addEventListener("click", function (e) {
+    var a = e.target && e.target.closest ? e.target.closest("a[href]") : null; if (!a) return;
+    var m = String(a.getAttribute("href")).match(/claude\.ai\/(?:code\/)?artifact\/([A-Za-z0-9_-]+)/);
+    if (!m || !MAP[m[1]]) return;
+    e.preventDefault(); e.stopPropagation(); try { P.postMessage({ wfNav: MAP[m[1]] }, "*"); } catch (err) {}
+  }, true);
+})();
+</script><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+
+<title>Almost a Guild</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Google+Sans+Code:wght@400;500;600&display=swap');
+
+  :root{
+    /* dark palette (default) — Wowhead-style dark UI, accents = real WoW item-quality colors */
+    --bg:#composited; /* placeholder overwritten below, ignore */
+  }
+  :root{
+    /* Navy + gold — shared identity with the Forever Roster page, the
+       one-pager and the class name cards in this folder */
+    --bg:#070B14;
+    --surface:#121B2E;
+    --surface-2:#182339;
+    --border:#26324D;
+    --text:#ECE7D8;
+    --text-dim:#C5CEE3;
+    --text-faint:#95A2BE;
+    --accent:#F2C14E;         /* Gold — shared primary accent */
+    --accent-strong:#FFD873;
+    --accent-ink:#1a1200;
+    --epic:#a335ee;           /* Epic purple */
+    --rare:#3B7BFF;           /* Azure — matches the roster page's tank/blue */
+    --uncommon:#6FD39A;       /* Ok green — matches the roster page's heal/ok */
+    --poor:#8a92a6;           /* Poor gray */
+    --heirloom:#9FB6E8;       /* Sky blue — matches the roster page's community tag */
+    --warn:#F0A04B;           /* Amber — matches the roster page's dps/warn */
+    --gold:#F2C14E;           /* Artifact gold (same as accent) */
+    --danger:#E2555A;
+    --shadow: 0 12px 28px -14px rgba(0,0,0,.6);
+  }
+  @media (prefers-color-scheme: light){
+    :root:not([data-theme="dark"]){
+      --bg:#EDF1F8;
+      --surface:#ffffff;
+      --surface-2:#F0F3FA;
+      --border:#D3DBEA;
+      --text:#101A33;
+      --text-dim:#33415F;
+      --text-faint:#586582;
+      --accent:#8F6300;
+      --accent-strong:#6b4a00;
+      --accent-ink:#fff6ec;
+      --epic:#8a2be2;
+      --rare:#2F62D6;
+      --uncommon:#1B7F4E;
+      --poor:#6b6f76;
+      --heirloom:#2B4E9E;
+      --warn:#A85A08;
+      --gold:#8F6300;
+      --danger:#a8392f;
+      --shadow: 0 12px 28px -18px rgba(16,26,51,.28);
+    }
+  }
+  :root[data-theme="light"]{
+    --bg:#EDF1F8;
+    --surface:#ffffff;
+    --surface-2:#F0F3FA;
+    --border:#D3DBEA;
+    --text:#101A33;
+    --text-dim:#33415F;
+    --text-faint:#586582;
+    --accent:#8F6300;
+    --accent-strong:#6b4a00;
+    --accent-ink:#fff6ec;
+    --epic:#8a2be2;
+    --rare:#2F62D6;
+    --uncommon:#1B7F4E;
+    --poor:#6b6f76;
+    --heirloom:#2B4E9E;
+    --warn:#A85A08;
+    --gold:#8F6300;
+    --danger:#a8392f;
+    --shadow: 0 12px 28px -18px rgba(16,26,51,.28);
+  }
+
+  *{box-sizing:border-box;}
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:'Google Sans','Product Sans',Roboto,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    line-height:1.62;
+    padding-inline:20px;
+    padding-block:0 48px;
+  }
+  h1,h2,h3,h4{
+    font-family:'Google Sans','Product Sans',Roboto,sans-serif;
+    font-weight:700;
+    text-wrap:balance;
+    color:var(--text);
+    margin:0;
+  }
+  a{color:var(--accent-strong);}
+  code,.mono{font-family:'Google Sans Code','JetBrains Mono',Consolas,monospace;}
+  .wrap{max-width:900px;margin-inline:auto;}
+
+  /* ---------- top nav ---------- */
+  .topnav{
+    position:sticky;top:env(safe-area-inset-top,0px);z-index:20;
+    background:color-mix(in srgb, var(--bg) 90%, transparent);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--border);
+    margin-inline:-20px;padding-inline:20px;
+  }
+  .topnav-row{
+    max-width:900px;margin-inline:auto;display:flex;gap:16px;align-items:center;
+    padding-block:12px;overflow-x:auto;scrollbar-width:none;
+  }
+  .topnav-row::-webkit-scrollbar{display:none;}
+  .topnav-brand{font-weight:700;font-size:1rem;color:var(--accent);white-space:nowrap;flex:none;letter-spacing:.01em;}
+  .topnav a{font-size:.8rem;color:var(--text-dim);text-decoration:none;white-space:nowrap;font-weight:500;}
+  .topnav a:hover{color:var(--accent-strong);}
+
+  /* ---------- hero ---------- */
+  .hero{padding-block:44px 8px;}
+  .kicker{
+    display:inline-flex;align-items:center;gap:8px;
+    font-family:'Google Sans Code',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--accent);margin-bottom:14px;
+  }
+  .kicker::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent);}
+  h1.title{font-size:clamp(2.1rem,6vw,3.1rem);line-height:1.04;max-width:14ch;letter-spacing:-.01em;}
+  .subtitle{color:var(--text-dim);font-size:1.05rem;max-width:58ch;margin-top:14px;}
+
+  .quickfacts{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:1px;background:var(--border);border:1px solid var(--border);border-radius:12px;overflow:hidden;
+    margin-top:28px;box-shadow:var(--shadow);
+  }
+  .qf{background:var(--surface);padding:16px 18px;}
+  .qf-label{font-family:'Google Sans Code',monospace;font-size:.66rem;letter-spacing:.06em;text-transform:uppercase;color:var(--text-faint);}
+  .qf-value{font-weight:700;font-size:1.1rem;margin-top:4px;color:var(--text);}
+
+  /* ---------- sections ---------- */
+  section{padding-block:40px;border-top:1px solid var(--border);}
+  section:first-of-type{border-top:none;}
+  .section-eyebrow{
+    font-family:'Google Sans Code',monospace;font-size:.72rem;letter-spacing:.07em;
+    text-transform:uppercase;color:var(--text-faint);margin-bottom:8px;
+  }
+  h2.section-title{
+    font-size:clamp(1.5rem,4vw,1.9rem);margin-bottom:14px;letter-spacing:.005em;
+    padding-bottom:12px;border-bottom:2px solid var(--gold);
+  }
+  h3{font-size:1.18rem;margin-top:26px;margin-bottom:8px;color:var(--accent-strong);font-weight:700;}
+  h4.class-name{font-size:1.05rem;color:var(--text);font-weight:700;margin:0;}
+  p{margin:12px 0;max-width:70ch;color:var(--text);}
+  p.dim{color:var(--text-dim);}
+  ul,ol{margin:12px 0;padding-left:1.3em;max-width:66ch;}
+  li{margin-bottom:6px;}
+  strong{color:var(--text);font-weight:700;}
+
+  .callout{
+    border:1px solid var(--border);border-left:3px solid var(--accent);
+    background:var(--surface);border-radius:10px;padding:16px 18px;margin:18px 0;box-shadow:var(--shadow);
+  }
+  .callout.warn{border-left-color:var(--danger);}
+  .callout.good{border-left-color:var(--uncommon);}
+  .callout-label{
+    font-family:'Google Sans Code',monospace;font-size:.68rem;letter-spacing:.06em;
+    text-transform:uppercase;color:var(--accent-strong);margin-bottom:6px;font-weight:600;
+  }
+  .callout.warn .callout-label{color:var(--danger);}
+  .callout.good .callout-label{color:var(--uncommon);}
+
+  /* ---------- tags (role) ---------- */
+  .tag{
+    display:inline-block;font-family:'Google Sans Code',monospace;font-size:.66rem;
+    letter-spacing:.03em;padding:2px 8px;border-radius:999px;font-weight:600;white-space:nowrap;
+  }
+  .tag-tank{background:color-mix(in srgb, var(--rare) 22%, transparent);color:var(--rare);}
+  .tag-heal{background:color-mix(in srgb, var(--uncommon) 22%, transparent);color:var(--uncommon);}
+  .tag-dps{background:color-mix(in srgb, var(--warn) 26%, transparent);color:var(--warn);}
+  .tag-hybrid{background:color-mix(in srgb, var(--accent) 24%, transparent);color:var(--accent-strong);}
+  .tag-new{background:color-mix(in srgb, var(--heirloom) 22%, transparent);color:var(--heirloom);}
+
+  /* ---------- confidence quality-tags (Wowhead item-quality inspired) ---------- */
+  .qtag{
+    display:inline-block;font-family:'Google Sans Code',monospace;font-size:.62rem;
+    letter-spacing:.02em;padding:1px 7px;border-radius:5px;font-weight:600;white-space:nowrap;
+    vertical-align:1px;margin-left:4px;border:1px solid currentColor;
+  }
+  .qtag-official{color:var(--accent);background:color-mix(in srgb, var(--accent) 14%, transparent);}
+  .qtag-corroborated{color:var(--epic);background:color-mix(in srgb, var(--epic) 14%, transparent);}
+  .qtag-single{color:var(--rare);background:color-mix(in srgb, var(--rare) 14%, transparent);}
+  .qtag-spec{color:var(--poor);background:color-mix(in srgb, var(--poor) 16%, transparent);}
+
+  .qlegend{display:flex;flex-wrap:wrap;gap:10px 16px;margin:16px 0 8px;font-size:.82rem;color:var(--text-dim);align-items:center;}
+  .qlegend span.qtag{margin-left:0;}
+
+  /* ---------- tables ---------- */
+  .table-scroll{overflow-x:auto;margin:16px 0;border:1px solid var(--border);border-radius:12px;box-shadow:var(--shadow);}
+  table{border-collapse:collapse;width:100%;min-width:540px;background:var(--surface);}
+  th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--border);font-size:.9rem;vertical-align:top;}
+  th{font-family:'Google Sans Code',monospace;font-size:.66rem;letter-spacing:.05em;text-transform:uppercase;color:var(--text-faint);background:var(--surface-2);}
+  tr:last-child td{border-bottom:none;}
+  td .sub{color:var(--text-dim);font-size:.83rem;}
+
+  /* ---------- timeline ---------- */
+  .timeline{margin:22px 0;position:relative;padding-left:22px;border-left:2px solid var(--border);}
+  .tl-item{position:relative;padding-bottom:26px;}
+  .tl-item:last-child{padding-bottom:2px;}
+  .tl-item::before{
+    content:"";position:absolute;left:-27.5px;top:3px;width:11px;height:11px;
+    border-radius:50%;background:var(--accent);border:2px solid var(--bg);box-shadow:0 0 0 2px var(--accent);
+  }
+  .tl-date{font-family:'Google Sans Code',monospace;font-size:.72rem;letter-spacing:.04em;color:var(--accent-strong);text-transform:uppercase;}
+  .tl-title{font-weight:700;font-size:1.03rem;margin-top:2px;}
+  .tl-desc{color:var(--text-dim);font-size:.9rem;margin-top:3px;max-width:58ch;}
+
+  /* ---------- checklist ---------- */
+  .checklist{list-style:none;margin:16px 0;padding:0;display:flex;flex-direction:column;gap:2px;}
+  .cl-item{display:flex;align-items:flex-start;gap:12px;background:var(--surface);border:1px solid var(--border);padding:12px 14px;border-radius:10px;}
+  .cl-item input{
+    appearance:none;width:19px;height:19px;flex:none;margin-top:2px;
+    border:2px solid var(--border);border-radius:5px;cursor:pointer;display:grid;place-content:center;background:var(--surface-2);
+  }
+  .cl-item input:checked{background:var(--accent);border-color:var(--accent);}
+  .cl-item input:checked::after{content:"✓";color:var(--accent-ink);font-size:13px;font-weight:700;line-height:1;}
+  .cl-item label{cursor:pointer;font-size:.94rem;}
+  .cl-item .cl-when{display:block;font-family:'Google Sans Code',monospace;font-size:.7rem;color:var(--text-faint);margin-top:2px;letter-spacing:.03em;}
+
+  /* ---------- grid cards ---------- */
+  .cardgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:18px 0;}
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px 18px;box-shadow:var(--shadow);}
+  .card h4{font-size:1rem;color:var(--accent-strong);margin-bottom:6px;}
+  .card p{margin:0;font-size:.9rem;color:var(--text-dim);}
+
+  /* ---------- class detail blocks ---------- */
+  .classlist{display:flex;flex-direction:column;gap:10px;margin:18px 0;}
+  details.classcard{
+    background:var(--surface);border:1px solid var(--border);border-radius:12px;
+    box-shadow:var(--shadow);overflow:hidden;
+  }
+  details.classcard summary{
+    list-style:none;cursor:pointer;padding:16px 18px;display:flex;align-items:center;gap:12px;
+    justify-content:space-between;
+  }
+  details.classcard summary::-webkit-details-marker{display:none;}
+  .cc-left{display:flex;align-items:center;gap:12px;}
+  .cc-chevron{color:var(--text-faint);font-size:.8rem;transition:transform .15s;flex:none;}
+  details[open] .cc-chevron{transform:rotate(90deg);}
+  .cc-tagline{color:var(--text-dim);font-size:.85rem;margin-top:2px;}
+  .classbody{padding:0 18px 20px;border-top:1px solid var(--border);}
+  .specblock{margin-top:18px;padding-top:14px;border-top:1px dashed var(--border);}
+  .specblock:first-child{border-top:none;margin-top:14px;padding-top:0;}
+  .spec-title{font-weight:700;color:var(--text);font-size:.98rem;margin-bottom:4px;}
+  .spec-title .tag{margin-left:8px;}
+
+  /* ---------- divider ---------- */
+  .flame-divider{display:flex;align-items:center;justify-content:center;gap:14px;margin:6px 0 28px;color:var(--gold);}
+  .flame-divider::before,.flame-divider::after{content:"";flex:1;height:1px;background:var(--border);}
+  .flame-divider svg{width:18px;height:18px;flex:none;}
+
+  footer{padding-block:36px 8px;border-top:1px solid var(--border);margin-top:12px;}
+  footer p{font-size:.8rem;color:var(--text-faint);max-width:74ch;}
+  footer a{color:var(--text-faint);}
+
+  @media (max-width:600px){
+    .hero{padding-block:30px 4px;}
+    section{padding-block:30px;}
+  }
+
+  /* ---------- language toggle ---------- */
+  .topnav-row{overflow-x:visible;}
+  .topnav-links{display:flex;gap:16px;overflow-x:auto;scrollbar-width:none;min-width:0;flex:1;}
+  .topnav-links::-webkit-scrollbar{display:none;}
+  .langtoggle{
+    position:relative;display:inline-flex;align-items:center;flex:none;
+    width:64px;height:28px;padding:2px;border-radius:999px;
+    background:var(--surface-2);border:1px solid var(--border);cursor:pointer;
+    font-family:'Google Sans Code',monospace;-webkit-tap-highlight-color:transparent;
+  }
+  .langtoggle .lt-thumb{
+    position:absolute;top:2px;left:2px;width:30px;height:22px;border-radius:999px;
+    background:var(--accent);transition:transform .18s ease;box-shadow:var(--shadow);
+  }
+  .langtoggle[data-lang="es"] .lt-thumb{transform:translateX(30px);}
+  .langtoggle .lt-label{
+    position:relative;z-index:1;flex:1;text-align:center;
+    font-size:.62rem;font-weight:700;letter-spacing:.03em;color:var(--text-faint);
+    transition:color .18s ease;
+  }
+  .langtoggle[data-lang="en"] .lt-label.lt-en{color:var(--accent-ink);}
+  .langtoggle[data-lang="es"] .lt-label.lt-es{color:var(--accent-ink);}
+
+  /* ---------- accessibility & motion ---------- */
+  a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, [tabindex]:focus-visible{
+    outline:2px solid var(--accent); outline-offset:2px; border-radius:4px;
+  }
+  @media (prefers-reduced-motion: reduce){
+    *{ transition-duration:.001ms !important; animation-duration:.001ms !important; }
+  }
+
+  /* ---------- theme toggle ---------- */
+  .themetoggle{
+    flex:none; display:inline-flex; align-items:center; justify-content:center;
+    width:28px; height:28px; border-radius:999px; border:1px solid var(--border);
+    background:var(--surface-2); color:var(--text-dim); cursor:pointer; font-size:.88rem; line-height:1;
+  }
+  .themetoggle:hover{ color:var(--accent-strong); border-color:var(--accent); }
+  .themetoggle .ti-sun{ display:none; }
+  .themetoggle[data-theme-active="dark"] .ti-moon{ display:inline; }
+  .themetoggle[data-theme-active="dark"] .ti-sun{ display:none; }
+  .themetoggle[data-theme-active="light"] .ti-moon{ display:none; }
+  .themetoggle[data-theme-active="light"] .ti-sun{ display:inline; }
+
+  /* ---------- claim widgets (roster / professions) ---------- */
+  .claim-btn{
+    font-family:'Google Sans Code',monospace; font-size:.66rem; font-weight:600;
+    padding:3px 9px; border-radius:999px; border:1px solid var(--border);
+    background:var(--surface-2); color:var(--text-dim); cursor:pointer; white-space:nowrap;
+  }
+  .claim-btn:hover:not(:disabled){ border-color:var(--accent); color:var(--accent-strong); }
+  .claim-btn:disabled{ cursor:default; opacity:.5; }
+  .claim-btn-un{ padding:3px 7px; margin-left:4px; color:var(--danger); border-color:var(--danger); }
+  .claim-name{ font-size:.83rem; font-weight:600; color:var(--text); }
+  .claim-slot{ display:inline-flex; align-items:center; gap:6px; }
+  .syncnote{ font-size:.74rem; color:var(--text-faint); margin:8px 0 0; }
+  .checklist-progress{ font-family:'Google Sans Code',monospace; font-size:.74rem; color:var(--text-faint); margin:-6px 0 12px; }
+
+  /* ---------- classes: filter chips ---------- */
+  .classfilter{ display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:16px 0 4px; }
+  .cf-label{ font-size:.78rem; color:var(--text-dim); margin-right:2px; }
+  .cf-chip{
+    font-family:'Google Sans Code',monospace; font-size:.7rem; font-weight:600;
+    padding:5px 12px; border-radius:999px; border:1px solid var(--border);
+    background:var(--surface); color:var(--text-dim); cursor:pointer;
+  }
+  .cf-chip:hover{ border-color:var(--accent); }
+  .cf-chip[aria-pressed="true"]{ background:var(--accent); border-color:var(--accent); color:var(--accent-ink); }
+
+  /* ---------- professions claim sheet ---------- */
+  .profclaim{ display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:10px; margin:16px 0; }
+  .profclaim-item{
+    background:var(--surface); border:1px solid var(--border); border-radius:10px;
+    padding:12px 14px; box-shadow:var(--shadow); display:flex; flex-direction:column; gap:8px;
+  }
+  .profclaim-item .pc-head{ display:flex; align-items:center; justify-content:space-between; gap:8px; }
+  .profclaim-item .pc-name{ font-weight:700; font-size:.9rem; }
+  .profclaim-names{ font-size:.8rem; color:var(--text-dim); min-height:1.1em; }
+
+  /* ---------- beta notes ---------- */
+  .betanotes textarea{
+    width:100%; min-height:120px; resize:vertical; border-radius:10px; border:1px solid var(--border);
+    background:var(--surface-2); color:var(--text); font-family:'Google Sans',sans-serif; font-size:.9rem;
+    padding:12px 14px; line-height:1.5;
+  }
+  .betanotes-meta{ font-size:.75rem; color:var(--text-faint); margin-top:6px; }
+  .savebtn{
+    margin-top:8px; font-family:'Google Sans Code',monospace; font-size:.74rem; font-weight:700;
+    padding:8px 16px; border-radius:8px; border:1px solid var(--accent); background:var(--accent);
+    color:var(--accent-ink); cursor:pointer;
+  }
+  .savebtn:disabled{ opacity:.5; cursor:default; background:var(--surface-2); border-color:var(--border); color:var(--text-faint); }
+
+  /* ---------- copy buttons ---------- */
+  .copybtn{
+    font-family:'Google Sans Code',monospace; font-size:.68rem; font-weight:600;
+    padding:6px 12px; border-radius:8px; border:1px solid var(--border); background:var(--surface-2);
+    color:var(--text-dim); cursor:pointer; margin:10px 8px 0 0;
+  }
+  .copybtn:hover{ border-color:var(--accent); color:var(--accent-strong); }
+</style>
+<div class="topnav">
+<div class="topnav-row">
+<span class="topnav-brand">🔥 Almost a Guild</span>
+<div class="topnav-links">
+<a data-i18n="s1" href="#overview">Overview</a>
+<a data-i18n="s2" href="#ruleset">Ruleset</a>
+<a data-i18n="s4" href="#roster">Roster</a>
+<a data-i18n="rd_nav" href="#raids">Raids</a><a data-i18n="s5" href="#classes">Classes</a>
+<a data-i18n="s6" href="#professions">Professions</a>
+<a data-i18n="s7" href="#systems">Systems</a>
+<a data-i18n="s8" href="#culture">Culture</a>
+<a data-i18n="s9" href="#schedule">Schedule</a>
+</div>
+<button aria-label="English / Español" class="langtoggle" data-lang="en" id="langToggle" type="button"><span aria-hidden="true" class="lt-thumb"></span><span aria-hidden="true" class="lt-label lt-en">EN</span><span aria-hidden="true" class="lt-label lt-es">ES</span></button><button aria-label="Toggle light / dark theme" aria-pressed="false" class="themetoggle" data-theme-active="light" id="themeToggle" type="button"><span aria-hidden="true" class="ti-moon">☽</span><span aria-hidden="true" class="ti-sun">☀</span></button>
+</div>
+</div>
+<div class="wrap">
+<div class="hero">
+<div class="kicker" data-i18n="nh_k">Guild guide · WoW: Forever</div>
+<h1 class="title" data-i18n="nh_t">Almost a Guild</h1>
+<p class="subtitle" data-i18n="nh_s">How we play WoW: Forever together: ruleset, roles, where each class stands, professions, campfires and the weekly schedule.</p>
+<div class="quickfacts">
+<div class="qf"><div class="qf-label" data-i18n="s17">Ruleset</div><div class="qf-value" data-i18n="s21">Normal</div></div>
+<div class="qf"><div class="qf-label" data-i18n="s18">Guild ambition</div><div class="qf-value" data-i18n="s22">Casual, social-first</div></div>
+<div class="qf"><div class="qf-label" data-i18n="s19">Core → target</div><div class="qf-value" data-i18n="s23">10 → 20 players</div></div>
+<div class="qf"><div class="qf-label" data-i18n="nh_l">Live since</div><div class="qf-value" data-i18n="nh_lv">Nov 4, 2026</div></div>
+</div>
+<div class="qf"><div class="qf-label" data-i18n="qf_r">Next raid reset</div><div class="qf-value" id="qfCountdownValue">Tue 11:00 AM AST</div></div>
+</div>
+</div>
+<section id="overview">
+<div class="section-eyebrow" data-i18n="s25">01 — What you're actually walking into</div>
+<h2 class="section-title" data-i18n="s26">World of Warcraft: Forever, in brief</h2>
+<p data-i18n="no_p2">WoW: Forever is Blizzard's official "Classic+": vanilla Azeroth with the level cap still at 60, built forward with new zones, dungeons and systems. It went live on November 4, 2026 on patch 1.60.1 and has had hotfixes almost every day since. The first raids, Barrow Deeps (10), Hyjal Summit (20) and Onyxia's Lair (40), opened on December 9. Next on Blizzard's roadmap: Hardcore realms this winter, then a spring 2027 update with two raids, two dungeons and a legendary questline, and a summer update that touches professions and Legacy. None of those has a date yet.</p>
+<div class="cardgrid">
+<div class="card"><h4 data-i18n="s27">New ground</h4><p data-i18n="s28">Four new zones (Mount Hyjal, the Riverglades, Shen'dralas, Zephras Isle), nine new dungeons, two new max-level raids at launch, and 1,000 new quests spread across the 1–60 bracket.</p></div>
+<div class="card"><h4 data-i18n="s29">New characters</h4><p data-i18n="s30">A new neutral race, the Skyborne, plus new race/class pairings — including some that break vanilla's old faction locks. Full breakdown below.</p></div>
+<div class="card"><h4 data-i18n="s31">Itemization rework</h4><p data-i18n="s32">Hit and crit are unified across spell/melee/ranged, weapon skill is trimmed off most gear, and hybrid specs get real support instead of leftover stats. Full class-by-class detail in the Classes section.</p></div>
+<div class="card"><h4 data-i18n="s33">Two new systems</h4><p data-i18n="s34"><strong>Legacy</strong> (account-wide progression across alts) and <strong>Campfire</strong> (a placeable social/crafting hub). Both covered in full further down.</p></div>
+</div>
+<div class="callout">
+<div class="callout-label" data-i18n="s35">Why this matters before you even log in</div>
+<p data-i18n="s389" style="margin:0;">Nothing here is a traditional realm list. Forever is <strong>realmless</strong> — you pick a ruleset once, and it quietly decides your world PvP exposure, who you can group with, and even how names work. Get that choice right first; everything else in this guide builds on it.</p>
+</div>
+</section>
+<div class="flame-divider"><svg fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24"><path d="M12 2c2 3-1 4-1 7 0 1.5 1 2 2 2s2-1 2-2c2 2 3 4 3 6a6 6 0 0 1-12 0c0-3 2-5 3-7 1-1.5 2-3.5 3-6z"></path></svg></div>
+<section id="ruleset">
+<div class="section-eyebrow" data-i18n="s36">02 — Foundation</div>
+<h2 class="section-title" data-i18n="s37">Ruleset: Normal</h2>
+<p data-i18n="s390">Forever splits its population into four separate, non-interoperable ecosystems — <strong>Normal</strong>, <strong>PvP</strong>, <strong>Roleplaying</strong>, and <strong>Hardcore</strong> — each with its own economy, auction house, and mail. You cannot group across them, and Horde can't group with Alliance in any of them. This is the first decision your ten make, and it has to be unanimous before anyone reserves a name.</p>
+<p data-i18n="s391"><strong>Recommendation: Normal.</strong> Open-world PvP requires mutual consent, so your guild spends its time questing, professions-grinding, and raiding together instead of getting camped mid-quest by an opposing guild that outgears you. Given the group's stated goal — <em>casual, social-first, eventually scaling to 20-player raids</em> — Normal removes the single biggest source of unplanned friction. Save PvP-ruleset ambitions for later; nothing stops a curious member from rolling a Hardcore alt on the side once the main guild is established.</p>
+<div class="table-scroll">
+<table>
+<thead><tr><th data-i18n="s38">Ruleset</th><th data-i18n="s39">What it actually changes</th><th data-i18n="s40">Fit for your group</th></tr></thead>
+<tbody>
+<tr><td data-i18n="s41"><strong>Normal</strong></td><td data-i18n="s42">World PvP needs mutual consent. Standard economy and pacing.</td><td data-i18n="s43">✅ Recommended — matches casual, cooperative goals</td></tr>
+<tr><td data-i18n="s44">PvP</td><td data-i18n="s45">Contested zones are genuinely dangerous; travel and farming carry real risk.</td><td data-i18n="s46">Only if the group wants that tension on top of everything else</td></tr>
+<tr><td data-i18n="s47">Roleplaying</td><td data-i18n="s48">Same rules as Normal, plus naming/behavior expectations for immersion.</td><td data-i18n="s49">Only if in-character play is actually a draw, not just flavor</td></tr>
+<tr><td data-i18n="s50">Hardcore</td><td data-i18n="s51">Permanent character death. Progress is fully isolated from the other three.</td><td data-i18n="hc_row">Not for the main guild. Blizzard plans Hardcore for this winter, with no date yet</td></tr>
+</tbody>
+</table>
+</div>
+<h3 data-i18n="nr_h">Two setup details</h3>
+<p data-i18n="nr_p"><strong>Two-part names.</strong> Characters use a first-and-last-name format, unique per region rather than per realm, so a shared surname is an easy way to spot guildmates.</p>
+<p data-i18n="s393"><strong>Language preference.</strong> Forever matches players by a selected language preference within a ruleset. Since your core ten are Dominican and likely play primarily in Spanish, set that preference explicitly during account setup — it shapes who you run into while pugging group content before your own twenty is full, and it's independent of faction, so it doesn't narrow the choice below.</p>
+</section>
+<div class="flame-divider"><svg fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24"><path d="M12 2c2 3-1 4-1 7 0 1.5 1 2 2 2s2-1 2-2c2 2 3 4 3 6a6 6 0 0 1-12 0c0-3 2-5 3-7 1-1.5 2-3.5 3-6z"></path></svg></div>
+
+<div class="flame-divider"><svg fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24"><path d="M12 2c2 3-1 4-1 7 0 1.5 1 2 2 2s2-1 2-2c2 2 3 4 3 6a6 6 0 0 1-12 0c0-3 2-5 3-7 1-1.5 2-3.5 3-6z"></path></svg></div>
+<section id="roster">
+<div class="section-eyebrow" data-i18n="s147">04 — Composition</div>
+<h2 class="section-title" data-i18n="s148">Roles and the road from 10 to 20</h2>
+<p data-i18n="cp_p">Tier 1 is open in three sizes since <strong>December 9</strong>: <strong>Barrow Deeps (10)</strong>, <strong>Hyjal Summit (20)</strong> and <strong>Onyxia's Lair (40)</strong>. The plan of starting at 10 and growing to 20 lines up with the first two. Treat Onyxia as a night shared with another guild, not something to build the roster around. Details in the <a href="#raids">Raids</a> section.</p>
+<div class="table-scroll">
+<table>
+<thead><tr><th data-i18n="s149">Roster size</th><th data-i18n="s150">Tanks</th><th data-i18n="s151">Healers</th><th data-i18n="s152">DPS</th><th data-i18n="s153">Target content</th></tr></thead>
+<tbody>
+<tr><td data-i18n="s154"><strong>10 (core)</strong></td><td data-i18n="s155">2</td><td data-i18n="s156">2–3</td><td data-i18n="s157">5–6</td><td data-i18n="s158">Barrow Deeps, all leveling dungeons</td></tr>
+<tr><td data-i18n="s159"><strong>20 (grown)</strong></td><td data-i18n="s160">3–4</td><td data-i18n="s161">4–5</td><td data-i18n="s162">11–13</td><td data-i18n="s163">Hyjal Summit</td></tr>
+</tbody>
+</table>
+</div>
+<p data-i18n="s398">One itemization change is worth building your class plan around: <strong>spell, melee, and ranged hit and crit are now unified stats</strong> <span class="qtag qtag-official">Official</span>, and hybrids get real support instead of scraps — Retribution Paladin and Enhancement Shaman are Blizzard's own named beneficiaries. For a friend group that wants flexibility without a raid full of pure specialists, this is the moment to actually let one or two people main a hybrid DPS spec and mean it. Full per-class detail is in the <a href="#classes">Classes section</a> below.</p>
+<h3 data-i18n="nt_h">Tanks</h3>
+<p data-i18n="nt_p2">Protection Warrior and Bear Druid both tank all three raids. Bears have Primal Bite as their capstone, more Rage and a 50% threat bonus; Warriors have Vanguard, Bastion and a block-scaling Shield Slam, retuned on Dec 15. Protection Paladins had their threat adjusted on Dec 7.</p>
+</section>
+<div class="flame-divider"><svg fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24"><path d="M12 2c2 3-1 4-1 7 0 1.5 1 2 2 2s2-1 2-2c2 2 3 4 3 6a6 6 0 0 1-12 0c0-3 2-5 3-7 1-1.5 2-3.5 3-6z"></path></svg></div>
+<section id="raids">
+<div class="section-eyebrow" data-i18n="rd_eye">Live since Dec 9 — Raids</div>
+<h2 class="section-title" data-i18n="rd_h">The three raids, and where we fit</h2>
+<p data-i18n="rd_p">The first raids opened on <strong>December 9</strong> at 3:00 PM PST (7:00 PM in Santo Domingo) for level 60 characters. All three reset weekly on <strong>Tuesday at 7:00 AM PST, 11:00 AM AST</strong>, so a weekend raid night always sits in the middle of the lockout. Blizzard has been easing them since: lower melee damage and boss health in Barrow Deeps and Hyjal Summit on Dec 10, more boss tuning on Dec 11 and Dec 15, and better gear from all three on Dec 14.</p>
+<div class="table-scroll"><table>
+<thead><tr><th data-i18n="rh1">Raid</th><th data-i18n="rh2">Size</th><th data-i18n="rh3">Bosses</th><th data-i18n="rh4">Where</th><th data-i18n="rh5">For Almost a Guild</th></tr></thead>
+<tbody>
+<tr><td><strong>Barrow Deeps</strong></td><td>10</td><td>8</td><td data-i18n="rr1">Under Mount Hyjal, Illidan's old prison. Entrances from Mount Hyjal, Winterspring and Blackmaw Hold.</td><td data-i18n="rr2">First target. The core ten fits exactly: 2 tanks, 2–3 healers, 5–6 DPS.</td></tr>
+<tr><td><strong>Hyjal Summit</strong></td><td>20</td><td>13</td><td data-i18n="rr3">The summit, by Nordrassil. Several routes between bosses.</td><td data-i18n="rr4">The goal for the 20-player roster. "The Wild King Must Die" now has a reward; if you finished it before Dec 15, claim it from Rix Xizzix in Booty Bay.</td></tr>
+<tr><td><strong>Onyxia's Lair</strong></td><td>40</td><td>1</td><td data-i18n="rr5">Dustwallow Marsh. One three-phase fight with heavy fire damage.</td><td data-i18n="rr6">Every raider needs the Drakefire Amulet in their bags. Bring fire resistance, and team up with another guild for the 40.</td></tr>
+</tbody></table></div>
+<div class="callout"><div class="callout-label" data-i18n="rd_att_h">Onyxia attunement, Alliance</div><p style="margin:0;" data-i18n="rd_att">Starts with "Dragonkin Menace" from Helendis Riverhorn in the Burning Steppes, runs through "The True Masters", Blackrock Depths and Highlord Bolvar's "The Dragon's Eye" in Stormwind, and ends in Upper Blackrock Spire with the Blood of the Black Dragon Champion. Several steps are elite: run them as a guild group.</p></div>
+<div class="callout good"><div class="callout-label" data-i18n="rd_leg_h">Three Legacy points</div><p style="margin:0;" data-i18n="rd_leg">Each raid has a Conqueror challenge: Onyxia, all 8 Barrow Deeps bosses, all 13 Hyjal Summit bosses. Each adds 1 point to the account. Track them in <a href="#" data-wf="legacy-optimizer">Legacy Optimizer</a>.</p></div>
+</section>
+<section id="classes">
+<div class="section-eyebrow" data-i18n="nc_eye">05 — Classes</div>
+<h2 class="section-title" data-i18n="nc_h">Where each class stands now</h2>
+<p data-i18n="nc_p2">The short version, as of Blizzard's Dec 15 hotfixes. Abilities that were announced at BlizzCon and later renamed or removed are left out. For every change with its date and source, open <a href="#" data-wf="patch-notes">Patch Notes Analyzer</a>.</p>
+<div class="callout good"><div class="callout-label" data-i18n="nc_all_h2">For everyone, December</div><p style="margin:0;" data-i18n="nc_all2">Dec 1: Stamina gives 15 health per point above 20, and food, bandages, healing potions and drinks restore 25% more, while outdoor enemies hit 20% harder. Dec 7: bind-on-pickup boss loot only goes to players present at the kill. Dec 8: many healing and absorb items are 25% stronger. Dec 9: Might of Stormwind and Rallying Cry of the Dragonslayer now work in every capital.</p></div>
+<div class="cardgrid">
+<div class="card"><h4>Warrior</h4><p data-i18n="nc0d">Every Warrior gets Victory Rush, and Weaponmaster replaces the four weapon specializations. Arms adds Spearing Strike and Bloodthrill. Fury was rebuilt on Nov 2: Bloodthirst now needs Death Wish, with Reckless Swings and Improved Whirlwind added. Protection gets Vanguard (Charge and Thunder Clap in Defensive Stance), Bastion and a Shield Slam that scales with block. Crits now generate extra Rage. <em>Dec 15: Arms, Fury and Protection were all retuned; Patch Notes Analyzer has the numbers.</em></p></div>
+<div class="card"><h4>Druid</h4><p data-i18n="nc1d">Feral lost Tiger's Fury and Berserk. Primal Bite (the old Mangle) is now the Bear capstone behind Leader of the Pack, Shifting Power the Cat capstone, and Lacerate a 1-point talent. Bears get more Rage and a 50% threat bonus. Balance was reworked on Nov 25: Starlight Wrath, Moon and Stars, Dreamstate, and Moonkin Form now adds 10% Arcane and Nature damage. Restoration has Wild Growth and the new Bloom. <em>Dec 7: another tuning pass across the specs.</em></p></div>
+<div class="card"><h4>Paladin</h4><p data-i18n="nc2d">Holy Strike arrives at level 6, Seal of Fury is new, Judgement no longer consumes your Seal, and Consecration is baseline at 20. On Nov 2 Salvation and Blessing of Light were removed. Holy gained Oath of Light (now 60 min), Protection the Shieldsworn capstone with Holy Shield moved to row 5, and Retribution the Unsealed Wrath capstone. Judgement counts as a ranged attack, except Judgement of Command. <em>Dec 3 fixed Eye for an Eye and Sanctified Judgements. Dec 15 reworked Holy: Oath of Light no longer costs mana, and Holy Shock, Infusion of Light, Illumination and Light's Vigil changed.</em></p></div>
+<div class="card"><h4>Hunter</h4><p data-i18n="nc3d">Beast Mastery summons Hawks that dive the target (fixed on Nov 25), Marksmanship gets Lone Wolf and Sniper Shot, and Survival is now the melee spec with Strider Kick and bleeding Mongoose Bites. Pets have Aggressive mode back. Arcane Shot and Summon Hawk cost a flat 11% of base mana. <em>Dec 4 cut Hunter damage broadly: Arcane Shot about 30% less, smaller Hunter's Mark and Trueshot Aura, a 30 sec Volley, and Strider Kick now shares a cooldown with Aimed Shot and Multi-Shot. Dec 7 removed early talents with a refund; Dec 8 gave pets 25% more health and Mend Pet 25% more healing.</em></p></div>
+<div class="card"><h4>Rogue</h4><p data-i18n="nc4d">Every Rogue gets Shank at level 24 and the Poised passive. Assassination has Mutilate, a passive Venom and Blood Splatter; Combat has Hack and Slash and Restless Blades; Subtlety lost Thousand Cuts and Cutthroat but gained Boot Knife and the Death Mark capstone. Rogues can use one-handed axes. <em>Dec 3 fixed Relentless Strikes and Shank resets from Preparation; Dec 7 retuned the specs.</em></p></div>
+<div class="card"><h4>Priest</h4><p data-i18n="nc5d">Discipline gets Penance and Divine Aegis; Holy has Prayer of Mending and Holy Binding, which replaced Binding Heal. Shadowform now gives 10% damage, 50% cheaper Shadow spells and double crit damage. Shadow lost Improved Fade and Shadow Infinity, and gained Dark Inspiration and a Mind Flay that ramps each tick. <em>Dec 7 removed early talents with a refund. Dec 15 changed Soul Warding, Penance and Power Infusion.</em></p></div>
+<div class="card"><h4>Shaman</h4><p data-i18n="nc6d">Every Shaman gets Totemic Projection and Call of the Elements. Elemental lost Lava Burst again on Nov 2 (Call of Thunder is back) and Elemental Mastery is now Lightning Mastery. Enhancement has Maelstrom Weapon, reworked Nov 10, and an 8 sec Stormstrike. Restoration's Riptide is now a 12 sec heal over time only. Windfury Totem procs from all melee abilities. <em>Dec 15 changed Riptide, Purification, Tidal Focus and Mana Tide Totem for Restoration.</em></p></div>
+<div class="card"><h4>Mage</h4><p data-i18n="nc7d">Arcane Blast now stacks spell damage from Intellect, Arcane Wrath is the 16-point talent, and Missile Barrage triggers from Arcane Missiles. Hot Streak became Heating Up. Frost Blast and Piercing Ice are gone; Ice Lance hits frozen targets for 300% more on an 8 sec cooldown shared with Fire Blast. Frostfire Bolt is talentable. <em>Dec 11: lower ranks of Ice Barrier, Mana Shield and the Wards absorb more. Dec 14: Winter's Chill now procs by Frostbolt cast time (50% on a 1.5 sec cast).</em></p></div>
+<div class="card"><h4>Warlock</h4><p data-i18n="nc8d">Every DoT can crit, Banes replace Curse of Agony and Curse of Doom, and Life Tap scales with Spirit. Affliction's Wrack is a 6 sec channel that speeds up your DoTs; Demonology has Demonic Pact; Destruction has Incinerate, Shadow and Flame and Bane of Havoc. Demons have Aggressive mode back. <em>Dec 8: demons have 25% more health and Health Funnel heals 25% more. Dec 11: Drain Life hits harder at low ranks. Dec 14: Power Overwhelming works only inside raids.</em></p></div>
+</div>
+</section>
+<div class="flame-divider"><svg fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24"><path d="M12 2c2 3-1 4-1 7 0 1.5 1 2 2 2s2-1 2-2c2 2 3 4 3 6a6 6 0 0 1-12 0c0-3 2-5 3-7 1-1.5 2-3.5 3-6z"></path></svg></div>
+<section id="professions">
+<div class="section-eyebrow" data-i18n="s282">06 — Economy</div>
+<h2 class="section-title" data-i18n="s283">Professions strategy</h2>
+<p data-i18n="np_p">Forever adds over 600 new recipes, plus Advanced Blueprints that drop from dungeon bosses. Every profession also builds a campsite object in three tiers, at skill 20, 140 and 300 (Cooking has two), so a guild that covers all nine primary professions turns every campfire into a buff station.</p>
+<div class="table-scroll">
+<table>
+<thead><tr><th data-i18n="s284">Profession</th><th data-i18n="s285">Confirmed Campfire contribution</th><th data-i18n="s286">Who should take it</th></tr></thead>
+<tbody>
+<tr><td data-i18n="s287">Blacksmithing</td><td data-i18n="s288">Attack Power buff item</td><td data-i18n="s289">A melee DPS or tank who's already gearing that way</td></tr>
+<tr><td data-i18n="s290">Tailoring</td><td data-i18n="s291">Spirit buff item</td><td data-i18n="s292">A healer or caster — doubles as their own gear pipeline</td></tr>
+<tr><td data-i18n="s293">Herbalism</td><td data-i18n="s294">Intellect buff item</td><td data-i18n="s295">Pair with Alchemy on the same character for a tight loop</td></tr>
+<tr><td data-i18n="s296">Everything else</td><td data-i18n="s297">Has its own campsite object at skill 20, 140 and 300</td><td data-i18n="s298">Assign by gathering-vs-crafting preference; avoid doubling up</td></tr>
+</tbody>
+</table>
+</div>
+<div class="callout">
+<div class="callout-label" data-i18n="s299">Coordination tip</div>
+<p data-i18n="s405" style="margin:0;">With ten people and two professions each, you can realistically cover all primary professions at least once without anyone duplicating. Use the claim sheet below so nobody doubles up.</p>
+</div>
+<p data-i18n="s406">One more system worth knowing before you pick: the Legacy tree includes a <strong>Reagent Economy</strong> perk that removes class-ability reagent requirements account-wide once unlocked. It's a Resourcefulness-tree perk, not a profession itself, but it changes how aggressively your professions-focused players need to farm reagents versus craft-and-sell material.</p>
+<div class="callout good"><div class="callout-label" data-i18n="pd_h">December profession changes</div><p style="margin:0;" data-i18n="pd_p">Dec 8: Craftsman's Writs are one-time quests with more reputation and gold, Expert and Artisan writs have level requirements, and missing Engineering and Leatherworking patterns are back. Dec 11: most 30-minute stat elixirs now last an hour and flask and elixir reagents cost less, a good week for Alchemy; disenchanting raid items no longer gives Malleable Essence of Nature. Track skill in <a href="#" data-wf="profession-ledger">Profession Ledger</a>.</p></div>
+<h3 data-i18n="s429">Who's on what — live claim sheet</h3><p data-i18n="s430">Click a profession below to put your name on it — updates for everyone who can edit this page.</p><div class="profclaim"><div class="profclaim-item" data-prof="alchemy"><div class="pc-head"><span class="pc-name">Alchemy</span><button class="claim-btn profclaim-btn" type="button">—</button></div><div class="profclaim-names"></div></div><div class="profclaim-item" data-prof="blacksmithing"><div class="pc-head"><span class="pc-name">Blacksmithing</span><button class="claim-btn profclaim-btn" type="button">—</button></div><div class="profclaim-names"></div></div><div class="profclaim-item" data-prof="enchanting"><div class="pc-head"><span class="pc-name">Enchanting</span><button class="claim-btn profclaim-btn" type="button">—</button></div><div class="profclaim-names"></div></div><div class="profclaim-item" data-prof="engineering"><div class="pc-head"><span class="pc-name">Engineering</span><button class="claim-btn profclaim-btn" type="button">—</button></div><div class="profclaim-names"></div></div><div class="profclaim-item" data-prof="herbalism"><div class="pc-head"><span class="pc-name">Herbalism</span><button class="claim-btn profclaim-btn" type="button">—</button></div><div class="profclaim-names"></div></div><div class="profclaim-item" data-prof="leatherworking"><div class="pc-head"><span class="pc-name">Leatherworking</span><button class="claim-btn profclaim-btn" type="button">—</button></div><div class="profclaim-names"></div></div><div class="profclaim-item" data-prof="mining"><div class="pc-head"><span class="pc-name">Mining</span><button class="claim-btn profclaim-btn" type="button">—</button></div><div class="profclaim-names"></div></div><div class="profclaim-item" data-prof="skinning"><div class="pc-head"><span class="pc-name">Skinning</span><button class="claim-btn profclaim-btn" type="button">—</button></div><div class="profclaim-names"></div></div><div class="profclaim-item" data-prof="tailoring"><div class="pc-head"><span class="pc-name">Tailoring</span><button class="claim-btn profclaim-btn" type="button">—</button></div><div class="profclaim-names"></div></div></div><p class="syncnote" id="syncStatusProf"></p></section>
+<section id="systems">
+<div class="section-eyebrow" data-i18n="s300">07 — New mechanics</div>
+<h2 class="section-title" data-i18n="s301">Legacy and Campfire, explained</h2>
+<h3 data-i18n="s302">Legacy: your account's long game</h3>
+<p data-i18n="s407">Legacy is <strong>account-wide</strong> progression earned through Legacy Challenges, spent independently on each character across three trees: <strong>Adventure</strong> (rested-XP and leveling perks), <strong>Professions</strong> (gathering yield, like Bountiful Harvest), and <strong>Resourcefulness</strong> (economy perks like the Reagent Economy above). The account can earn 65 points at launch, one per Legacy Challenge, and each character can spend up to 16. Every rank costs 1 point, and each tree has at least one perk behind a 10-point gate, so 16 points reach only one of those per character.</p>
+<p class="dim" data-i18n="s408">Practical read for your guild: Legacy Points earned on anyone's main help fund that same player's future alts, but they don't help a guildmate directly. It's a personal system — plan your own character's tree, don't expect to trade progress with anyone else.</p>
+<h3 data-i18n="s303">Campfire: your mobile guild hall</h3>
+<p data-i18n="s409">Any character can drop a Basic Campfire (learned through Cooking, available to everyone as a secondary skill) to create a campsite offering repairs, a vendor, and one-hour buffs. Its size depends on the cook: a Basic Campfire holds 3 profession objects, a Journeyman 5 (Cooking 90 since the Nov 10 hotfix) and an Expert 10. Each profession adds its object at skill 20, 140 and 300.</p>
+<div class="callout warn">
+<div class="callout-label" data-i18n="s304">Worth flagging even on Normal ruleset</div>
+<p data-i18n="s410" style="margin:0;">Campsites are <strong>not sanctuaries</strong>. On Normal you're safe from unwanted PvP by default, but don't assume a campsite is special protection on top of that — pitch camp somewhere sensible, same as you would any other open-world stop.</p>
+</div>
+<p data-i18n="s411">For your guild specifically: treat the Campfire as the natural default meeting spot before a dungeon run or a group leveling session — it's a small ritual (drop camp, buff up, head out together) that costs nothing and reinforces exactly the social, casual tone your group already chose.</p>
+</section>
+<div class="flame-divider"><svg fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24"><path d="M12 2c2 3-1 4-1 7 0 1.5 1 2 2 2s2-1 2-2c2 2 3 4 3 6a6 6 0 0 1-12 0c0-3 2-5 3-7 1-1.5 2-3.5 3-6z"></path></svg></div>
+<section id="culture">
+<div class="section-eyebrow" data-i18n="s305">08 — Structure</div>
+<h2 class="section-title" data-i18n="s306">Guild structure for a casual, social-first crew</h2>
+<p data-i18n="s412">You chose casual/social first over progression-focused, which means the document's job here is to add just enough structure to prevent friction — not to build a raiding bureaucracy nobody asked for.</p>
+<div class="cardgrid">
+<div class="card"><h4 data-i18n="s307">Leadership</h4><p data-i18n="s308">One Guild Master (whoever's most likely to actually keep logging in for admin tasks) plus two Officers — one owns Discord/recruiting, one owns raid-night logistics. Rotate if it stops being fun for whoever holds it.</p></div>
+<div class="card"><h4 data-i18n="s309">Loot</h4><p data-i18n="s310">Need/Greed for dungeon drops, simple round-robin soft-reserve for raid drops. No DKP spreadsheet — it's overhead a ten-to-twenty friend guild doesn't need at this ambition level.</p></div>
+<div class="card"><h4 data-i18n="s311">Attendance</h4><p data-i18n="s312">No formal policy. A pinned Discord poll before each raid night tells you who's coming; if under threshold, it becomes a dungeon or leveling night instead. Nobody owes an explanation for missing.</p></div>
+<div class="card"><h4 data-i18n="s313">Guild bank</h4><p data-i18n="s314">One shared bank tab for BoE crafting mats and campfire reagents everyone can pull from. Keep gold in personal banks — a shared gold pool is the single most common source of casual-guild drama.</p></div>
+</div>
+</section>
+<section id="schedule">
+<div class="section-eyebrow" data-i18n="s315">09 — Time</div>
+<h2 class="section-title" data-i18n="s316">Schedule and timezone plan</h2>
+<p data-i18n="s413">The Dominican Republic runs on <strong>Atlantic Standard Time (UTC-4) year-round</strong> — no daylight saving to track, which is one less thing to coordinate than most US-based guilds deal with.</p>
+<div class="table-scroll">
+<table>
+<thead><tr><th data-i18n="s317">Slot</th><th data-i18n="s318">Cadence</th><th data-i18n="s319">Purpose</th></tr></thead>
+<tbody>
+<tr><td data-i18n="s320">Weeknight (2x/week, ~90 min)</td><td data-i18n="s321">Flexible, poll-confirmed</td><td data-i18n="s322">Leveling, dungeons, profession runs — drop-in, drop-out</td></tr>
+<tr><td data-i18n="s323">Weekend block (1x/week, 2–3 hrs)</td><td data-i18n="s324">Semi-scheduled</td><td data-i18n="sc_w">Raid night: Barrow Deeps now, Hyjal Summit once we are 20. Lockouts reset Tuesday 11:00 AM AST</td></tr>
+<tr><td data-i18n="s326">Ad hoc</td><td data-i18n="s327">Whenever</td><td data-i18n="s328">Campfire meetups, dungeon pugs, professions farming</td></tr>
+</tbody>
+</table>
+</div>
+<p data-i18n="s414">As you grow toward twenty, expect a wider timezone spread even among friends-of-friends — plan the weekend raid block around whichever two-hour window the most people can consistently hit, using a shared availability poll (When2meet or a Discord scheduling bot) rather than guessing. Re-poll monthly; friend-group schedules drift.</p>
+</section>
+
+
+<div class="flame-divider"><svg fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24"><path d="M12 2c2 3-1 4-1 7 0 1.5 1 2 2 2s2-1 2-2c2 2 3 4 3 6a6 6 0 0 1-12 0c0-3 2-5 3-7 1-1.5 2-3.5 3-6z"></path></svg></div>
+
+
+
+<footer>
+<p data-i18n="s386"><strong>Sources:</strong> <a href="https://news.blizzard.com/en-us/article/24303313/world-of-warcraft-forever-deep-dive-panel-recap" rel="noopener" target="_blank">Official deep-dive panel recap (Paladin, itemization, talent structure)</a> · <a href="https://news.blizzard.com/en-us/article/24303862/world-of-warcraft-forever-whats-next-panel-recap" rel="noopener" target="_blank">"What's Next" panel recap</a> · <a href="https://news.blizzard.com/en-gb/article/24302093/carve-a-new-path-with-world-of-warcraft-forever" rel="noopener" target="_blank">Carve a New Path with WoW: Forever</a> · <a href="https://blizzardwatch.com/2026/09/12/world-warcraft-forever-long-speculated-classic-plus-unveiled-will-launch-worldwide-november-4-2026/" rel="noopener" target="_blank">Blizzard Watch — Forever unveiled</a> · <a href="https://blizzardwatch.com/2026/09/13/world-warcraft-forevers-roadmap-gives-us-ann-idea-expect-rest-2026-summer-2027/" rel="noopener" target="_blank">Blizzard Watch — roadmap</a> · <a href="https://blizzardwatch.com/2026/09/15/need-know-wow-forevers-campfire-system-works" rel="noopener" target="_blank">Campfire system explained</a> · <a href="https://www.wowhead.com/forever" rel="noopener" target="_blank">Wowhead — Forever hub &amp; talent calculator</a> · <a href="https://www.icy-veins.com/wow-forever/warrior-class-overview" rel="noopener" target="_blank">Icy Veins — class overviews (Warrior/Druid/Hunter/Mage/Warlock/Shaman)</a> · <a href="https://classicwowforever.com/" rel="noopener" target="_blank">ClassicWoWForever.com — class change breakdowns</a> · <a href="https://www.zockify.com/forever/" rel="noopener" target="_blank">Zockify — Forever class guides</a> · <a href="https://www.aoeah.com/news/4821--wow-forever-tank-tier-list--best-tanks-ranked-in-warcraft-forever" rel="noopener" target="_blank">Tank tier list (Warrior/Druid/Paladin comparison)</a> · <a href="https://gameinformer.com/blizzcon-2026/2026/09/12/blizzard-announces-world-of-warcraft-forever-expanding-vanilla-wow-with" rel="noopener" target="_blank">Game Informer — content overview</a> · <a href="https://boostroom.com/blog/wow-forever-servers-explained-pve-pvp-rp-and-hardcore-rulesets" rel="noopener" target="_blank">Server/ruleset breakdown</a></p>
+<p data-i18n="nf_p2">Facts follow Blizzard's posts through the Dec 15, 2026 hotfixes and the Dec 9 raid announcement. Class detail with dates and sources lives in Patch Notes Analyzer; the winter, spring and summer 2027 items are Blizzard's roadmap estimates without dates.</p>
+<p class="dim" id="footerBuildNote" style="font-size:.78rem;">This guide was last updated on December 17, 2026. Flag an officer if anything drifts out of date.</p></footer>
+<script>
+(function(){
+  "use strict";
+
+  /* ---------------- THEME TOGGLE ---------------- */
+  (function(){
+    var KEY = 'la-fogata-theme';
+    var btn = document.getElementById('themeToggle');
+    function apply(theme){
+      if(theme === 'light' || theme === 'dark'){
+        document.documentElement.setAttribute('data-theme', theme);
+      } else {
+        document.documentElement.removeAttribute('data-theme');
+      }
+      if(btn){
+        var active = theme || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        btn.setAttribute('data-theme-active', active);
+        btn.setAttribute('aria-pressed', theme === 'light' ? 'true' : 'false');
+      }
+    }
+    var saved = null;
+    try{ saved = localStorage.getItem(KEY); }catch(e){}
+    apply(saved);
+    if(btn){
+      btn.addEventListener('click', function(){
+        var current = document.documentElement.getAttribute('data-theme');
+        var sysDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var currentlyDark = current ? current === 'dark' : sysDark;
+        var next = currentlyDark ? 'light' : 'dark';
+        apply(next);
+        try{ localStorage.setItem(KEY, next); }catch(e){}
+      });
+    }
+  })();
+
+  /* ---------------- COUNTDOWN ---------------- */
+  (function(){
+    var LAUNCH = Date.parse('2026-11-04T23:00:00Z');
+    var TIER1 = Date.parse('2026-12-09T23:00:00Z');
+    var el = document.getElementById('qfCountdownValue');
+    if(!el) return;
+    function fmt(ms){
+      if(ms <= 0) return null;
+      var s = Math.floor(ms/1000);
+      var d = Math.floor(s/86400); s -= d*86400;
+      var h = Math.floor(s/3600); s -= h*3600;
+      var m = Math.floor(s/60);
+      return d + 'd ' + h + 'h ' + m + 'm';
+    }
+    function tick(){
+      var now = new Date(), r = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate(), 15, 0, 0));
+      var add = (2 - r.getUTCDay() + 7) % 7; r.setUTCDate(r.getUTCDate() + add); if(r <= now) r.setUTCDate(r.getUTCDate() + 7);
+      var es = document.documentElement.getAttribute('lang') === 'es';
+      el.textContent = fmt(r - now) + (es ? ' (mar 11:00 AM AST)' : ' (Tue 11:00 AM AST)');
+    }
+    tick();
+    setInterval(tick, 60000);
+  })();
+
+  /* ---------------- LAST VERIFIED / FOOTER BUILD NOTE ---------------- */
+  (function(){
+    var BUILD_DATE = '2026-12-17';
+    var lv = document.getElementById('lastVerified');
+    var fb = document.getElementById('footerBuildNote');
+    var lang = document.documentElement.getAttribute('lang') === 'es' ? 'es' : 'en';
+    var d = new Date(BUILD_DATE + 'T00:00:00Z');
+    var text = lang === 'es'
+      ? ('Contenido de esta sección verificado por última vez el ' + d.toLocaleDateString('es-ES', {year:'numeric', month:'long', day:'numeric', timeZone:'UTC'}) + '.')
+      : ('Class/role content last verified ' + d.toLocaleDateString('en-US', {year:'numeric', month:'long', day:'numeric', timeZone:'UTC'}) + '.');
+    var footText = lang === 'es'
+      ? ('Esta guía se generó y publicó el ' + d.toLocaleDateString('es-ES', {year:'numeric', month:'long', day:'numeric', timeZone:'UTC'}) + '. Avisa a un oficial si algo quedó desactualizado.')
+      : ('This guide was generated and published on ' + d.toLocaleDateString('en-US', {year:'numeric', month:'long', day:'numeric', timeZone:'UTC'}) + '. Flag an officer if anything drifts out of date.');
+    if(lv) lv.textContent = text;
+    if(fb) fb.textContent = footText;
+  })();
+
+  /* ---------------- CLASS FILTER CHIPS ---------------- */
+  (function(){
+    var bar = document.getElementById('classFilterBar');
+    if(!bar) return;
+    var chips = bar.querySelectorAll('.cf-chip');
+    var cards = document.querySelectorAll('.classlist > .classcard');
+    chips.forEach(function(chip){
+      chip.addEventListener('click', function(){
+        var filter = chip.getAttribute('data-filter');
+        chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+        cards.forEach(function(card){
+          if(filter === 'all'){ card.hidden = false; return; }
+          var roles = (card.getAttribute('data-role') || '').split(' ');
+          card.hidden = roles.indexOf(filter) === -1;
+        });
+      });
+    });
+  })();
+
+  /* ---------------- COPY TO DISCORD ---------------- */
+  (function(){
+    function copyText(text, btn){
+      var done = function(ok){
+        if(!btn) return;
+        var original = btn.textContent;
+        btn.textContent = ok ? 'Copied!' : 'Copy failed';
+        setTimeout(function(){ btn.textContent = original; }, 1800);
+      };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){ done(true); }, function(){ fallback(); });
+      } else {
+        fallback();
+      }
+      function fallback(){
+        try{
+          var ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.focus(); ta.select();
+          var ok = document.execCommand('copy');
+          document.body.removeChild(ta);
+          done(ok);
+        }catch(e){ done(false); }
+      }
+    }
+
+    function buildRosterText(faction){
+      var section = document.getElementById('faction');
+      if(!section) return '';
+      var heading = faction === 'horde' ? 'Horde' : 'Alliance';
+      var h3s = section.querySelectorAll('h3');
+      var target = null;
+      h3s.forEach(function(h3){
+        if(!target && h3.textContent.trim().toLowerCase().indexOf(heading.toLowerCase()) === 0){
+          target = h3;
+        }
+      });
+      var table = target ? target.parentElement.querySelector('table, .table-scroll table') : null;
+      if(!table){
+        var scroll = target ? target.nextElementSibling : null;
+        while(scroll && !scroll.querySelector) scroll = scroll.nextElementSibling;
+        table = scroll ? scroll.querySelector('table') : null;
+      }
+      var lines = ['**' + heading + ' roster — Almost a Guild**'];
+      if(table){
+        var rows = table.querySelectorAll('tbody tr');
+        rows.forEach(function(tr){
+          var cells = tr.querySelectorAll('td');
+          if(cells.length < 4) return;
+          var slot = cells[0].textContent.trim();
+          var suggestion = cells[1].textContent.trim();
+          var claimSlot = tr.querySelector('.claim-slot');
+          var claimed = claimSlot ? claimSlot.textContent.trim() : '';
+          lines.push('• ' + slot + ' — ' + suggestion + (claimed ? '  [claimed: ' + claimed + ']' : '  [open]'));
+        });
+      }
+      return lines.join('\n');
+    }
+
+    function buildChecklistText(){
+      var ul = document.getElementById('checklist');
+      var lines = ['**Pre-launch checklist — Almost a Guild**'];
+      if(ul){
+        ul.querySelectorAll('li').forEach(function(li){
+          var box = li.querySelector('input[type="checkbox"]');
+          var label = li.textContent.trim();
+          lines.push((box && box.checked ? '☑ ' : '☐ ') + label);
+        });
+      }
+      return lines.join('\n');
+    }
+
+    document.querySelectorAll('.copybtn').forEach(function(btn){
+      btn.addEventListener('click', function(){
+        var kind = btn.getAttribute('data-copy-kind');
+        var text = '';
+        if(kind === 'roster-horde') text = buildRosterText('horde');
+        else if(kind === 'roster-alliance') text = buildRosterText('alliance');
+        else if(kind === 'checklist') text = buildChecklistText();
+        copyText(text, btn);
+      });
+    });
+  })();
+
+  /* ---------------- SHARED STATE (roster claims, checklist sync, professions, notes) ---------------- */
+  (function(){
+    var userApi = null, artifactApi = null;
+    var state = null;
+    var canEdit = false;
+    var me = null;
+    var publishTimer = null;
+
+    function setSyncNote(id, text){
+      var el = document.getElementById(id);
+      if(el) el.textContent = text;
+    }
+
+    function readSeed(){
+      var el = document.getElementById('shared-state');
+      if(!el) return null;
+      try{ return JSON.parse(el.textContent); }catch(e){ return null; }
+    }
+
+    async function init(){
+      state = readSeed() || {roster:{horde:{},alliance:{}}, checklist:{}, professions:{}, notes:{text:'',updatedBy:null,updatedAt:null}}; render(); try{ var __db = await window.WFC.use('db'); if(__db){ var __s = await __db.doc('fogata/shared').get(); if(__s && __s.exists && __s.data() && __s.data().state){ state = JSON.parse(JSON.stringify(__s.data().state)); render(); } } }catch(e){}
+      if(!window.WFC || typeof window.WFC.use !== 'function'){
+        setNotesReadOnly();
+        return;
+      }
+      try{
+        userApi = await window.WFC.use('user');
+        artifactApi = await window.WFC.use('fogata-store');
+      }catch(e){}
+      if(userApi){
+        try{ canEdit = userApi.canEdit ? !!(await userApi.canEdit()) : false; }catch(e){ canEdit = false; }
+        try{ me = userApi.id ? (await userApi.id()) : null; }catch(e){ me = null; }
+      }
+      render();
+      if(!canEdit){
+        setNotesReadOnly();
+      }
+      wireInteractions();
+    }
+
+    function setNotesReadOnly(){
+      var ta = document.getElementById('betaNotesText');
+      var save = document.getElementById('betaNotesSave');
+      if(ta) ta.setAttribute('readonly', 'readonly');
+      if(save) save.setAttribute('disabled', 'disabled');
+    }
+
+    async function resolveNames(ids){
+      var unique = Array.from(new Set(ids.filter(Boolean)));
+      if(!unique.length) return {};
+      if(userApi && userApi.profiles){
+        try{
+          var profiles = await userApi.profiles(unique);
+          var out = {};
+          unique.forEach(function(id){ out[id] = (profiles[id] && profiles[id].name) || 'Someone'; });
+          return out;
+        }catch(e){}
+      }
+      var fallback = {};
+      unique.forEach(function(id){ fallback[id] = 'Someone'; });
+      return fallback;
+    }
+
+    async function render(){
+      await renderRoster();
+      renderChecklist();
+      await renderProfessions();
+      renderNotes();
+    }
+
+    async function renderRoster(){
+      var slots = document.querySelectorAll('.claim-slot');
+      var ids = [];
+      slots.forEach(function(span){
+        var key = span.getAttribute('data-slot');
+        var parts = key.split('-');
+        var faction = parts[0], num = parts[1];
+        var entry = state.roster && state.roster[faction] && state.roster[faction][num];
+        if(entry && entry.claimedBy) ids.push(entry.claimedBy);
+      });
+      var names = await resolveNames(ids);
+      slots.forEach(function(span){
+        var key = span.getAttribute('data-slot');
+        var parts = key.split('-');
+        var faction = parts[0], num = parts[1];
+        var entry = (state.roster && state.roster[faction] && state.roster[faction][num]) || {claimedBy:null};
+        span.innerHTML = '';
+        if(entry.claimedBy){
+          var nm = document.createElement('span');
+          nm.className = 'claim-name';
+          nm.textContent = names[entry.claimedBy] || 'Someone';
+          span.appendChild(nm);
+          if(canEdit && entry.claimedBy === me){
+            var un = document.createElement('button');
+            un.type = 'button';
+            un.className = 'claim-btn claim-btn-un';
+            un.textContent = '✕';
+            un.setAttribute('aria-label', 'Release this slot');
+            un.addEventListener('click', function(){ toggleRosterClaim(faction, num); });
+            span.appendChild(un);
+          }
+        } else {
+          var btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'claim-btn';
+          btn.textContent = 'Claim';
+          if(!canEdit) btn.disabled = true;
+          btn.addEventListener('click', function(){ toggleRosterClaim(faction, num); });
+          span.appendChild(btn);
+        }
+      });
+    }
+
+    function toggleRosterClaim(faction, num){
+      if(!canEdit) return;
+      if(!state.roster[faction]) state.roster[faction] = {};
+      var entry = state.roster[faction][num] || {claimedBy:null};
+      if(entry.claimedBy === me){
+        entry.claimedBy = null;
+      } else if(!entry.claimedBy){
+        entry.claimedBy = me;
+      } else {
+        return;
+      }
+      state.roster[faction][num] = entry;
+      renderRoster();
+      setSyncNote('syncStatusRoster', 'Saving…');
+      queuePublish('syncStatusRoster');
+    }
+
+    function renderChecklist(){
+      var ul = document.getElementById('checklist');
+      if(!ul) return;
+      var total = 0, done = 0;
+      ul.querySelectorAll('li').forEach(function(li){
+        var box = li.querySelector('input[type="checkbox"]');
+        if(!box) return;
+        total++;
+        var val = state.checklist ? state.checklist[box.id] : undefined;
+        if(typeof val === 'boolean'){
+          box.checked = val;
+        }
+        if(box.checked) done++;
+        if(!box.__wired){
+          box.__wired = true;
+          box.addEventListener('change', function(){
+            if(state.checklist) state.checklist[box.id] = box.checked;
+            paintProgress();
+            if(canEdit){
+              setSyncNote('syncStatusChecklist', 'Saving…');
+              queuePublish('syncStatusChecklist');
+            }
+          });
+        }
+      });
+      paintProgress();
+      function paintProgress(){
+        var el = document.getElementById('checklistProgress');
+        var d = 0, t = 0;
+        ul.querySelectorAll('input[type="checkbox"]').forEach(function(box){ t++; if(box.checked) d++; });
+        if(el) el.textContent = d + ' / ' + t + ' done';
+      }
+    }
+
+    async function renderProfessions(){
+      var items = document.querySelectorAll('.profclaim-item');
+      var allIds = [];
+      items.forEach(function(item){
+        var pid = item.getAttribute('data-prof');
+        var entry = state.professions && state.professions[pid];
+        if(entry && entry.claimants) allIds = allIds.concat(entry.claimants);
+      });
+      var names = await resolveNames(allIds);
+      items.forEach(function(item){
+        var pid = item.getAttribute('data-prof');
+        var entry = (state.professions && state.professions[pid]) || {claimants:[]};
+        var namesEl = item.querySelector('.profclaim-names');
+        var btn = item.querySelector('.profclaim-btn');
+        var mine = me && entry.claimants.indexOf(me) !== -1;
+        if(namesEl){
+          namesEl.textContent = entry.claimants.length
+            ? entry.claimants.map(function(id){ return names[id] || 'Someone'; }).join(', ')
+            : '—';
+        }
+        if(btn){
+          btn.textContent = mine ? 'Leave' : '+ Join';
+          btn.disabled = !canEdit;
+          if(!btn.__wired){
+            btn.__wired = true;
+            btn.addEventListener('click', function(){ toggleProfessionClaim(pid); });
+          }
+        }
+      });
+    }
+
+    function toggleProfessionClaim(pid){
+      if(!canEdit || !me) return;
+      if(!state.professions[pid]) state.professions[pid] = {claimants:[]};
+      var entry = state.professions[pid];
+      var idx = entry.claimants.indexOf(me);
+      if(idx === -1) entry.claimants.push(me);
+      else entry.claimants.splice(idx, 1);
+      renderProfessions();
+      setSyncNote('syncStatusProf', 'Saving…');
+      queuePublish('syncStatusProf');
+    }
+
+    function renderNotes(){
+      var ta = document.getElementById('betaNotesText');
+      var meta = document.getElementById('betaNotesMeta');
+      if(ta && document.activeElement !== ta){
+        ta.value = (state.notes && state.notes.text) || '';
+      }
+      if(meta){
+        if(state.notes && state.notes.updatedAt){
+          var d = new Date(state.notes.updatedAt);
+          meta.textContent = 'Last updated ' + d.toLocaleString();
+        } else {
+          meta.textContent = 'No notes yet.';
+        }
+      }
+    }
+
+    function wireInteractions(){
+      var save = document.getElementById('betaNotesSave');
+      var ta = document.getElementById('betaNotesText');
+      if(save && ta){
+        save.addEventListener('click', function(){
+          if(!canEdit) return;
+          state.notes = {text: ta.value, updatedBy: me, updatedAt: new Date().toISOString()};
+          renderNotes();
+          save.disabled = true;
+          save.textContent = 'Saving…';
+          queuePublish(null, function(){
+            save.disabled = false;
+            save.textContent = 'Save notes';
+          });
+        });
+      }
+    }
+
+    function queuePublish(syncNoteId, after){
+      if(publishTimer) clearTimeout(publishTimer);
+      publishTimer = setTimeout(function(){ doPublish(syncNoteId, after); }, 900);
+    }
+
+    async function doPublish(syncNoteId, after){
+      if(!artifactApi || !artifactApi.publish){
+        if(syncNoteId) setSyncNote(syncNoteId, 'Not connected — change kept locally only.');
+        if(after) after();
+        return;
+      }
+      try{
+        await artifactApi.publish(state);
+        if(syncNoteId) setSyncNote(syncNoteId, 'Saved for everyone.');
+      }catch(e){
+        var code = e && e.code;
+        if(code === 'conflict'){
+          if(syncNoteId) setSyncNote(syncNoteId, 'Someone else just updated this — refreshing…');
+        } else if(code === 'not_writer' || code === 'not_granted'){
+          if(syncNoteId) setSyncNote(syncNoteId, "You don't have edit access to save this for the group.");
+        } else {
+          if(syncNoteId) setSyncNote(syncNoteId, 'Could not save — try again in a moment.');
+        }
+      }
+      if(after) after();
+    }
+
+    function buildPublishHtml(currentState){
+      var pristine = window.__PRISTINE_HTML__;
+      var json = JSON.stringify(currentState).replace(/<\/script/gi, '<\\/script');
+      var re = /(<script[^>]*\bid="shared-state"[^>]*>)([\s\S]*?)(<\/script>)/;
+      return pristine.replace(re, function(_, open, _old, close){
+        return open + json + close;
+      });
+    }
+
+    if(document.readyState === 'loading'){
+      document.addEventListener('DOMContentLoaded', init);
+    } else {
+      init();
+    }
+  })();
+
+})();
+</script>
+<script id="shared-state" type="application/json">{"roster":{"horde":{"1":{"claimedBy":null},"2":{"claimedBy":null},"3":{"claimedBy":null},"4":{"claimedBy":null},"5":{"claimedBy":null},"6":{"claimedBy":null},"7":{"claimedBy":null},"8":{"claimedBy":null},"9":{"claimedBy":null},"10":{"claimedBy":null}},"alliance":{"1":{"claimedBy":null},"2":{"claimedBy":null},"3":{"claimedBy":null},"4":{"claimedBy":null},"5":{"claimedBy":null},"6":{"claimedBy":null},"7":{"claimedBy":null},"8":{"claimedBy":null},"9":{"claimedBy":null},"10":{"claimedBy":null}}},"checklist":{"c1":false,"c1b":false,"c2":false,"c3":false,"c4":false,"c5":false,"c6":false,"c7":false},"professions":{"alchemy":{"claimants":[]},"blacksmithing":{"claimants":[]},"enchanting":{"claimants":[]},"engineering":{"claimants":[]},"herbalism":{"claimants":[]},"leatherworking":{"claimants":[]},"mining":{"claimants":[]},"skinning":{"claimants":[]},"tailoring":{"claimants":[]}},"notes":{"text":"","updatedBy":null,"updatedAt":null}}</script>
+<script>
+  (function(){
+    try{
+      document.querySelectorAll('#checklist input[type="checkbox"]').forEach(function(box){
+        var key = 'la-fogata-' + box.id;
+        var saved = localStorage.getItem(key);
+        if(saved === '1') box.checked = true;
+        box.addEventListener('change', function(){
+          try{ localStorage.setItem(key, box.checked ? '1' : '0'); }catch(e){}
+        });
+      });
+    }catch(e){}
+  })();
+</script>
+<script id="i18n-es-data" type="application/json">{"s1":"Resumen","s2":"Modalidad","s4":"Plantilla","s5":"Clases","s6":"Profesiones","s7":"Sistemas","s8":"Cultura","s9":"Horario","s17":"Modalidad","s18":"Ambición del gremio","s19":"Núcleo → meta","s21":"Normal","s22":"Casual, social ante todo","s23":"10 → 20 jugadores","s25":"01 — En qué te estás metiendo, en concreto","s26":"World of Warcraft: Forever, en resumen","s27":"Terreno nuevo","s28":"Cuatro zonas nuevas (Monte Hyjal, los Prados del Río, Shen'dralas, Isla Zephras), nueve mazmorras nuevas, dos incursiones nuevas de nivel máximo en el lanzamiento, y 1,000 misiones nuevas repartidas entre los niveles 1 y 60.","s29":"Personajes nuevos","s30":"Una nueva raza neutral, los Skyborne, además de nuevas combinaciones de raza/clase — incluidas algunas que rompen los antiguos bloqueos de facción de la versión vanilla. Desglose completo más abajo.","s31":"Rediseño del equipo","s32":"Acierto y golpe crítico se unifican entre hechizo, cuerpo a cuerpo y distancia; la habilidad con armas se recorta de la mayoría del equipo, y las especializaciones híbridas reciben apoyo real en vez de estadísticas sobrantes. Detalle completo por clase en la sección Clases.","s33":"Dos sistemas nuevos","s34":"\u003cstrong>Legado\u003c/strong> (progreso a nivel de cuenta entre todos tus personajes) y \u003cstrong>Fogata\u003c/strong> (un punto de encuentro social y artesanal que puedes colocar donde quieras). Ambos se explican por completo más abajo.","s35":"Por qué esto importa antes de que inicies sesión","s36":"02 — Fundamento","s37":"Modalidad: Normal","s38":"Modalidad","s39":"Qué cambia en realidad","s40":"Qué tan bien encaja con tu grupo","s41":"\u003cstrong>Normal\u003c/strong>","s42":"El PvP en mundo abierto requiere consentimiento mutuo. Economía y ritmo estándar.","s43":"✅ Recomendado — encaja con metas casuales y cooperativas","s44":"PvP","s45":"Las zonas en disputa son genuinamente peligrosas; viajar y farmear implica un riesgo real.","s46":"Solo si el grupo quiere esa tensión además de todo lo demás","s47":"Rol (Roleplaying)","s48":"Las mismas reglas que Normal, más expectativas de nombres y comportamiento para la inmersión.","s49":"Solo si jugar en personaje de verdad atrae al grupo, y no es solo un detalle de sabor","s50":"Hardcore","s51":"Muerte permanente del personaje. El progreso está completamente aislado de las otras tres modalidades.","s147":"04 — Composición","s148":"Roles y el camino de 10 a 20","s149":"Tamaño de plantilla","s150":"Tanques","s151":"Sanadores","s152":"DPS","s153":"Contenido objetivo","s154":"\u003cstrong>10 (núcleo)\u003c/strong>","s155":"2","s156":"2–3","s157":"5–6","s158":"Barrow Deeps, todas las mazmorras de nivelado","s159":"\u003cstrong>20 (crecido)\u003c/strong>","s160":"3–4","s161":"4–5","s162":"11–13","s163":"Cumbre de Hyjal","s282":"06 — Economía","s283":"Estrategia de profesiones","s284":"Profesión","s285":"Contribución confirmada a la Fogata","s286":"Quién debería tomarla","s287":"Herrería","s288":"Objeto de bono de Poder de Ataque","s289":"Un DPS cuerpo a cuerpo o tanque que ya está equipándose en esa dirección","s290":"Sastrería","s291":"Objeto de bono de Espíritu","s292":"Un sanador o lanzador — funciona también como su propia vía de equipamiento","s293":"Herboristería","s294":"Objeto de bono de Intelecto","s295":"Combínala con Alquimia en el mismo personaje para un ciclo eficiente","s296":"Todas las demás","s297":"Confirmado que tiene su propio objeto de campamento, detalles pendientes en la beta","s298":"Asigna según preferencia entre recolección y fabricación; evita duplicar","s299":"Consejo de coordinación","s300":"07 — Mecánicas nuevas","s301":"Legado y Fogata, explicados","s302":"Legado: el largo plazo de tu cuenta","s303":"Fogata: tu sala de gremio móvil","s304":"Vale la pena señalarlo incluso en la modalidad Normal","s305":"08 — Estructura","s306":"Estructura de gremio para un grupo casual y social ante todo","s307":"Liderazgo","s308":"Un Maestro de Gremio (quien tenga más probabilidad de seguir conectándose para tareas administrativas) más dos Oficiales — uno a cargo de Discord/reclutamiento, otro a cargo de la logística de las noches de incursión. Rótenlo si deja de ser divertido para quien lo tenga.","s309":"Botín","s310":"Necesidad/Codicia para el botín de mazmorra, reserva suave simple por turnos para el botín de incursión. Sin hoja de cálculo de DKP — es una carga administrativa que un gremio de amigos de diez a veinte personas no necesita a este nivel de ambición.","s311":"Asistencia","s312":"Sin política formal. Una encuesta fijada en Discord antes de cada noche de incursión te dice quién viene; si no se llega al mínimo, se convierte en una noche de mazmorras o de nivelado en su lugar. Nadie le debe una explicación a nadie por faltar.","s313":"Banco del gremio","s314":"Una pestaña de banco compartida para materiales de fabricación BoE y reactivos de fogata de los que todos puedan tomar. Guarden el oro en los bancos personales — un fondo de oro compartido es la fuente más común de drama en un gremio casual.","s315":"09 — Tiempo","s316":"Plan de horario y zona horaria","s317":"Franja","s318":"Cadencia","s319":"Propósito","s320":"Noche entre semana (2x/semana, ~90 min)","s321":"Flexible, confirmada por encuesta","s322":"Nivelado, mazmorras, corridas de profesiones — entra y sal cuando quieras","s323":"Bloque de fin de semana (1x/semana, 2–3 hrs)","s324":"Semiprogramado","s326":"Ad hoc","s327":"Cuando sea","s328":"Encuentros en la Fogata, mazmorras con desconocidos, farmeo de profesiones","s389":"Nada de esto es una lista de reinos tradicional. Forever es \u003cstrong>sin reinos\u003c/strong> — eliges una modalidad una sola vez, y eso decide silenciosamente tu exposición al PvP de mundo abierto, con quién puedes agrupar, e incluso cómo funcionan los nombres. Acierta primero en esa elección; todo lo demás en esta guía se construye sobre ella.","s390":"Forever divide a su población en cuatro ecosistemas separados y no interoperables — \u003cstrong>Normal\u003c/strong>, \u003cstrong>PvP\u003c/strong>, \u003cstrong>Rol\u003c/strong> y \u003cstrong>Hardcore\u003c/strong> — cada uno con su propia economía, casa de subastas y correo. No pueden agrupar entre ellos, y la Horda no puede agrupar con la Alianza en ninguno. Esta es la primera decisión que deben tomar tus diez, y tiene que ser unánime antes de que alguien reserve un nombre.","s391":"\u003cstrong>Recomendación: Normal.\u003c/strong> El PvP de mundo abierto requiere consentimiento mutuo, así que tu gremio pasa el tiempo haciendo misiones, farmeando profesiones e incursionando juntos, en vez de que los acampe a mitad de misión un gremio rival con mejor equipo. Dada la meta declarada del grupo — \u003cem>casual, social ante todo, escalando eventualmente a incursiones de 20 jugadores\u003c/em> — Normal elimina la fuente más grande de fricción imprevista. Guarden las ambiciones de modalidad PvP para después; nada impide que un miembro curioso cree un alt Hardcore aparte una vez que el gremio principal esté establecido (ver \u003ca href=\"#extras\">Extras\u003c/a>).","s393":"\u003cstrong>Preferencia de idioma.\u003c/strong> Forever empareja jugadores según una preferencia de idioma seleccionada dentro de cada modalidad. Como tus diez del núcleo son dominicanos y probablemente jueguen sobre todo en español, configuren esa preferencia explícitamente durante la creación de la cuenta — determina con quién se encuentran al hacer grupos aleatorios antes de que sus veinte estén completos, y es independiente de la facción, así que no reduce la elección de abajo.","s398":"Hay un cambio de equipamiento que vale la pena tener en cuenta al planear tu clase: \u003cstrong>el acierto y el crítico de hechizo, cuerpo a cuerpo y distancia ahora son estadísticas unificadas\u003c/strong> \u003cspan class=\"qtag qtag-official\">Oficial\u003c/span>, y los híbridos reciben apoyo real en vez de sobras — el Paladín de Vindicación y el Chamán de Mejora son los beneficiarios que el propio Blizzard nombra. Para un grupo de amigos que quiere flexibilidad sin una incursión llena de especialistas puros, este es el momento de dejar que una o dos personas mainéen de verdad una especialización de DPS híbrido. El detalle completo por clase está en la \u003ca href=\"#classes\">sección Clases\u003c/a> de abajo.","s405":"Con diez personas y dos profesiones cada una, pueden cubrir realísticamente todas las profesiones primarias al menos una vez sin que nadie se duplique. Publiquen una hoja simple de reclamos en Discord (ver \u003ca href=\"#discord\">Discord\u003c/a>) antes de la noche de lanzamiento — el peor resultado es tres Mineros y ningún Encantador tres semanas después.","s406":"Un sistema más que vale la pena conocer antes de elegir: el árbol de Legado incluye una ventaja de \u003cstrong>Economía de Reactivos\u003c/strong> que elimina los requisitos de reactivos de habilidades de clase a nivel de cuenta una vez desbloqueada. Es una ventaja del árbol de Recursividad, no una profesión en sí, pero cambia qué tan agresivamente tus jugadores enfocados en profesiones necesitan farmear reactivos en vez de fabricar y vender material.","s407":"Legado es progreso \u003cstrong>a nivel de cuenta\u003c/strong> que se gana mediante Desafíos de Legado, y se gasta de forma independiente en cada personaje entre tres árboles: \u003cstrong>Aventura\u003c/strong> (bonos de experiencia descansada y de nivelado), \u003cstrong>Profesiones\u003c/strong> (rendimiento de recolección, como Cosecha Abundante), y \u003cstrong>Recursividad\u003c/strong> (ventajas de economía como la Economía de Reactivos de arriba). Empiezan con hasta 65 puntos para gastar y un tope de 16 puntos por personaje en el lanzamiento, específicamente para que los alts no se sientan obligatorios solo para mantenerse competitivo.","s408":"Lectura práctica para tu gremio: los Puntos de Legado ganados en el main de cualquiera ayudan a financiar los futuros alts de ese mismo jugador, pero no ayudan directamente a un compañero de gremio. Es un sistema personal — planeen el árbol de su propio personaje, no esperen intercambiar progreso con nadie más.","s409":"Cualquier personaje puede colocar una Fogata Básica (aprendida mediante Cocina, disponible para todos como habilidad secundaria) para crear un campamento que ofrece reparaciones, un vendedor, y bonos de una hora. Hasta tres jugadores cercanos pueden aportar cada uno un objeto fabricado por su profesión al sitio — expandible a diez contribuciones en niveles de habilidad más altos — convirtiendo una parada de descanso en un verdadero punto de encuentro.","s410":"Los campamentos \u003cstrong>no son santuarios\u003c/strong>. En Normal están a salvo del PvP no deseado por defecto, pero no asuman que un campamento es protección especial además de eso — planten el campamento en algún lugar sensato, igual que en cualquier otra parada de mundo abierto.","s411":"Para tu gremio en específico: traten la Fogata como el punto de encuentro natural por defecto antes de una corrida de mazmorra o una sesión de nivelado en grupo — es un pequeño ritual (plantar campamento, ponerse los bonos, salir juntos) que no cuesta nada y refuerza exactamente el tono social y casual que tu grupo ya eligió.","s412":"Eligieron casual/social ante todo por encima de enfocado en progresión, lo que significa que el trabajo del documento aquí es añadir solo la estructura suficiente para prevenir fricción — no construir una burocracia de incursiones que nadie pidió.","s413":"La República Dominicana funciona con \u003cstrong>Hora Estándar del Atlántico (UTC-4) todo el año\u003c/strong> — sin horario de verano que rastrear, una cosa menos que coordinar que la mayoría de los gremios con base en EE. UU. El lanzamiento cae a las \u003cstrong>7:00 PM AST\u003c/strong> el 4 de noviembre (3:00 PM Pacífico convertido — EE. UU. ya habrá salido del horario de verano para esa fecha).","s414":"A medida que crezcan hacia veinte, esperen una dispersión de zonas horarias más amplia incluso entre amigos de amigos — planeen el bloque de incursión de fin de semana alrededor de la ventana de dos horas que más gente pueda cumplir consistentemente, usando una encuesta de disponibilidad compartida (When2meet o un bot de programación de Discord) en vez de adivinar. Vuelvan a encuestar mensualmente; los horarios de los grupos de amigos cambian.","s386":"\u003cstrong>Fuentes:\u003c/strong> \u003ca href=\"https://news.blizzard.com/en-us/article/24303313/world-of-warcraft-forever-deep-dive-panel-recap\" rel=\"noopener\" target=\"_blank\">Resumen oficial del panel de análisis a fondo (Paladín, equipamiento, estructura de talentos)\u003c/a> · \u003ca href=\"https://news.blizzard.com/en-us/article/24303862/world-of-warcraft-forever-whats-next-panel-recap\" rel=\"noopener\" target=\"_blank\">\"Qué sigue\" — resumen del panel\u003c/a> · \u003ca href=\"https://news.blizzard.com/en-gb/article/24302093/carve-a-new-path-with-world-of-warcraft-forever\" rel=\"noopener\" target=\"_blank\">Carve a New Path with WoW: Forever (artículo oficial)\u003c/a> · \u003ca href=\"https://blizzardwatch.com/2026/09/12/world-warcraft-forever-long-speculated-classic-plus-unveiled-will-launch-worldwide-november-4-2026/\" rel=\"noopener\" target=\"_blank\">Blizzard Watch — revelación de Forever\u003c/a> · \u003ca href=\"https://blizzardwatch.com/2026/09/13/world-warcraft-forevers-roadmap-gives-us-ann-idea-expect-rest-2026-summer-2027/\" rel=\"noopener\" target=\"_blank\">Blizzard Watch — hoja de ruta\u003c/a> · \u003ca href=\"https://blizzardwatch.com/2026/09/15/need-know-wow-forevers-campfire-system-works\" rel=\"noopener\" target=\"_blank\">Sistema de Fogata explicado\u003c/a> · \u003ca href=\"https://www.wowhead.com/forever\" rel=\"noopener\" target=\"_blank\">Wowhead — portal de Forever y calculadora de talentos\u003c/a> · \u003ca href=\"https://www.icy-veins.com/wow-forever/warrior-class-overview\" rel=\"noopener\" target=\"_blank\">Icy Veins — resúmenes de clase (Guerrero/Druida/Cazador/Mago/Brujo/Chamán)\u003c/a> · \u003ca href=\"https://classicwowforever.com/\" rel=\"noopener\" target=\"_blank\">ClassicWoWForever.com — desgloses de cambios de clase\u003c/a> · \u003ca href=\"https://www.zockify.com/forever/\" rel=\"noopener\" target=\"_blank\">Zockify — guías de clase de Forever\u003c/a> · \u003ca href=\"https://www.aoeah.com/news/4821--wow-forever-tank-tier-list--best-tanks-ranked-in-warcraft-forever\" rel=\"noopener\" target=\"_blank\">Lista de niveles de tanques (comparación Guerrero/Druida/Paladín)\u003c/a> · \u003ca href=\"https://gameinformer.com/blizzcon-2026/2026/09/12/blizzard-announces-world-of-warcraft-forever-expanding-vanilla-wow-with\" rel=\"noopener\" target=\"_blank\">Game Informer — resumen de contenido\u003c/a> · \u003ca href=\"https://boostroom.com/blog/wow-forever-servers-explained-pve-pvp-rp-and-hardcore-rulesets\" rel=\"noopener\" target=\"_blank\">Desglose de servidor/modalidad\u003c/a>","s429":"Quién lleva qué — hoja de reclamos en vivo","s430":"Toca una profesión de abajo para poner tu nombre — se actualiza para todos los que puedan editar esta página.","nc_eye":"05 — Clases","nc_h":"Cómo está cada clase ahora","nt_h":"Tanques","nh_k":"Guía del gremio · WoW: Forever","nh_t":"Almost a Guild","nh_s":"Cómo jugamos WoW: Forever juntos: modalidad, roles, cómo está cada clase, profesiones, fogatas y el horario semanal.","nh_l":"En vivo desde","nh_lv":"4 nov 2026","np_p":"Forever suma más de 600 recetas nuevas, además de Planos avanzados que sueltan los jefes de mazmorra. Cada profesión también construye un objeto de campamento en tres niveles, con habilidad 20, 140 y 300 (Cocina tiene dos), así que un gremio que cubre las nueve profesiones principales convierte cada fogata en una estación de beneficios.","nr_h":"Dos detalles de configuración","nr_p":"\u003cstrong>Nombres de dos partes.\u003c/strong> Los personajes usan nombre y apellido, únicos por región y no por reino, así que un apellido compartido es una forma fácil de reconocer a los del gremio.","rd_eye":"Desde el 9 dic — Raids","rd_h":"Las tres raids y dónde encajamos","rd_p":"Las primeras raids abrieron el \u003cstrong>9 de diciembre\u003c/strong> a las 3:00 PM PST (7:00 PM en Santo Domingo) para personajes de nivel 60. Las tres reinician cada semana el \u003cstrong>martes a las 7:00 AM PST, 11:00 AM AST\u003c/strong>, así que una noche de raid de fin de semana siempre cae a mitad del bloqueo. Desde entonces Blizzard las ha suavizado: menos daño cuerpo a cuerpo y menos vida de jefes en Barrow Deeps y Hyjal Summit el 10 dic, más ajustes a jefes el 11 y el 15 dic, y mejor equipo en las tres el 14 dic.","rh1":"Raid","rh2":"Tamaño","rh3":"Jefes","rh4":"Dónde","rh5":"Para Almost a Guild","rr1":"Bajo el Monte Hyjal, la antigua prisión de Illidan. Entradas desde Monte Hyjal, Cuna del Invierno y Blackmaw Hold.","rr2":"Primer objetivo. El núcleo de diez encaja justo: 2 tanques, 2–3 sanadores, 5–6 DPS.","rr3":"La cima, junto a Nordrassil. Varias rutas entre jefes.","rr4":"La meta del roster de 20. \"The Wild King Must Die\" ahora tiene recompensa; si la terminaste antes del 15 dic, reclámala con Rix Xizzix en Bahía del Botín.","rr5":"Marjal Revolcafango. Un combate de tres fases con mucho daño de fuego.","rr6":"Cada raider necesita el Drakefire Amulet en la bolsa. Traigan resistencia al fuego y únanse a otro gremio para llegar a 40.","rd_att_h":"Attunement de Onyxia, Alianza","rd_att":"Empieza con \"Dragonkin Menace\" de Helendis Riverhorn en las Estepas Ardientes, sigue con \"The True Masters\", Profundidades de Roca Negra y \"The Dragon's Eye\" del Alto Señor Bolvar en Ventormenta, y termina en la Cumbre de Roca Negra Superior con la sangre del campeón dragón negro. Varios pasos son élite: háganlos en grupo del gremio.","rd_leg_h":"Tres puntos de Legado","rd_leg":"Cada raid tiene un desafío Conqueror: Onyxia, los 8 jefes de Barrow Deeps y los 13 de Hyjal Summit. Cada uno suma 1 punto a la cuenta. Llévalos en \u003ca href=\"#\" data-wf=\"legacy-optimizer\">Legacy Optimizer\u003c/a>.","rd_nav":"Raids","no_p2":"WoW: Forever es el \"Classic+\" oficial de Blizzard: Azeroth vanilla con el nivel máximo en 60, ampliado con zonas, mazmorras y sistemas nuevos. Salió el 4 de noviembre de 2026 con el parche 1.60.1 y desde entonces ha tenido hotfixes casi a diario. Las primeras raids, Barrow Deeps (10), Hyjal Summit (20) y Onyxia's Lair (40), abrieron el 9 de diciembre. Lo próximo en el plan de Blizzard: reinos Hardcore este invierno, luego una actualización de primavera 2027 con dos raids, dos mazmorras y una cadena legendaria, y otra de verano que toca profesiones y Legado. Ninguna tiene fecha todavía.","cp_p":"El Tier 1 está abierto en tres tamaños desde el \u003cstrong>9 de diciembre\u003c/strong>: \u003cstrong>Barrow Deeps (10)\u003c/strong>, \u003cstrong>Hyjal Summit (20)\u003c/strong> y \u003cstrong>Onyxia's Lair (40)\u003c/strong>. El plan de empezar con 10 y crecer a 20 encaja con las dos primeras. Onyxia es una noche compartida con otro gremio, no algo alrededor de lo cual armar el roster. Detalles en la sección \u003ca href=\"#raids\">Raids\u003c/a>.","nt_p2":"El Guerrero de Protección y el Druida Oso tanquean las tres raids. El Oso tiene Primal Bite como talento final, más Ira y un 50% de amenaza; el Guerrero tiene Vanguard, Bastion y un Golpe con escudo que escala con el bloqueo, reajustados el 15 dic. Al Paladín de Protección le ajustaron la amenaza el 7 dic.","hc_row":"No para el gremio principal. Blizzard planea Hardcore para este invierno, aún sin fecha","nc_p2":"La versión corta, al día con los hotfixes de Blizzard del 15 dic. Se omiten las habilidades anunciadas en BlizzCon que luego cambiaron de nombre o se eliminaron. Para ver cada cambio con su fecha y fuente, abre \u003ca href=\"#\" data-wf=\"patch-notes\">Patch Notes Analyzer\u003c/a>.","nc_all_h2":"Para todos, diciembre","nc_all2":"1 dic: el Aguante da 15 de salud por punto por encima de 20, y la comida, las vendas, las pociones y las bebidas recuperan un 25% más, mientras los enemigos del mundo pegan 20% más fuerte. 7 dic: el botín ligado al recogerlo de los jefes solo va a quienes estaban en la muerte del jefe. 8 dic: muchos objetos de sanación y absorción son 25% más fuertes. 9 dic: Might of Stormwind y Rallying Cry of the Dragonslayer funcionan en todas las capitales.","nc0d":"Todo Guerrero recibe Victory Rush, y Weaponmaster reemplaza las cuatro especializaciones de armas. Armas suma Spearing Strike y Bloodthrill. Furia se rehízo el 2 nov: Sed de sangre ahora requiere Deseo de muerte, y se suman Reckless Swings e Improved Whirlwind. Protección recibe Vanguard (Cargar y Atronar en Actitud defensiva), Bastion y un Golpe con escudo que escala con el bloqueo. Los críticos generan Ira extra. \u003cem>15 dic: se reajustaron Armas, Furia y Protección; los números están en Patch Notes Analyzer.\u003c/em>","nc1d":"Feral perdió Furia del tigre y Berserk. Primal Bite (el antiguo Mangle) ahora es el talento final del Oso detrás de Líder de la manada, Shifting Power el del Gato, y Lacerate un talento de 1 punto. El Oso gana más Ira y un 50% de amenaza. Equilibrio se rehízo el 25 nov: Starlight Wrath, Moon and Stars, Dreamstate, y la Forma de lechúcico lunar ahora suma 10% de daño Arcano y de Naturaleza. Restauración tiene Wild Growth y el nuevo Bloom. \u003cem>7 dic: otro ajuste en las especializaciones.\u003c/em>","nc2d":"Golpe sagrado llega en el nivel 6, Seal of Fury es nuevo, el Juicio ya no consume tu Sello y Consagración es básica desde el 20. El 2 nov se eliminaron Salvación y Bendición de luz. Sagrado ganó Oath of Light (ahora 60 min), Protección el talento final Shieldsworn con Escudo sagrado en la fila 5, y Reprensión el talento final Unsealed Wrath. El Juicio cuenta como ataque a distancia, salvo Juicio de orden. \u003cem>El 3 dic se arreglaron Ojo por ojo y Sanctified Judgements. El 15 dic se rehízo Sagrado: Oath of Light ya no cuesta maná y cambiaron Choque sagrado, Infusion of Light, Iluminación y Light's Vigil.\u003c/em>","nc3d":"Bestias invoca Halcones que se lanzan sobre el objetivo (arreglados el 25 nov), Puntería recibe Lone Wolf y Sniper Shot, y Supervivencia ahora es la especialización cuerpo a cuerpo con Strider Kick y Mordedura de mangosta con sangrado. Las mascotas recuperan el modo Agresivo. Disparo Arcano e Invocar halcón cuestan un 11% fijo del maná base. \u003cem>El 4 dic bajó el daño del Cazador en general: Disparo Arcano un 30% menos, Marca del cazador y Aura de disparo certero más débiles, Descarga con 30 s de reutilización, y Strider Kick comparte reutilización con Disparo apuntado y Multidisparo. El 7 dic se quitaron talentos viejos con reembolso; el 8 dic las mascotas ganaron 25% de salud y Aliviar mascota cura 25% más.\u003c/em>","nc4d":"Todo Pícaro recibe Shank en el nivel 24 y la pasiva Poised. Asesinato tiene Mutilar, un Venom pasivo y Blood Splatter; Combate tiene Hack and Slash y Restless Blades; Sutileza perdió Thousand Cuts y Cutthroat pero ganó Boot Knife y el talento final Death Mark. Los Pícaros pueden usar hachas de una mano. \u003cem>El 3 dic se arreglaron Relentless Strikes y el reinicio de Shank con Preparación; el 7 dic se reajustaron las especializaciones.\u003c/em>","nc5d":"Disciplina recibe Penitencia y Égida divina; Sagrado tiene Rezo de alivio y Holy Binding, que reemplazó a Sanación conjunta. Forma de las Sombras ahora da 10% de daño, hechizos de Sombras 50% más baratos y el doble de daño crítico. Sombras perdió Improved Fade y Shadow Infinity, y ganó Dark Inspiration y un Tortura mental que sube con cada tic. \u003cem>El 7 dic se quitaron talentos viejos con reembolso. El 15 dic cambiaron Soul Warding, Penitencia e Infusión de poder.\u003c/em>","nc6d":"Todo Chamán recibe Totemic Projection y Call of the Elements. Elemental volvió a perder Ráfaga de lava el 2 nov (regresa Call of Thunder) y Elemental Mastery ahora es Lightning Mastery. Mejora tiene Arma vorágine, rehecha el 10 nov, y un Golpe de tormenta de 8 s. Mareas vivas de Restauración ahora es solo sanación en el tiempo con 12 s de reutilización. Tótem Viento Furioso se activa con todas las habilidades cuerpo a cuerpo. \u003cem>El 15 dic cambiaron Mareas vivas, Purificación, Enfoque de mareas y Tótem de marea de maná para Restauración.\u003c/em>","nc7d":"Explosión Arcana ahora acumula daño con hechizos según el Intelecto, Arcane Wrath es el talento de 16 puntos y Missile Barrage se activa con Misiles Arcanos. Hot Streak pasó a ser Heating Up. Frost Blast y Piercing Ice desaparecen; Lanza de hielo hace 300% más a objetivos congelados con 8 s de reutilización compartida con Explosión de fuego. Descarga de Fuego helado se obtiene por talento. \u003cem>11 dic: los rangos bajos de Barrera de hielo, Escudo de maná y las Guardas absorben más. 14 dic: Frío invernal ahora depende del tiempo de lanzamiento de Descarga de escarcha (50% con 1,5 s).\u003c/em>","nc8d":"Todos los efectos periódicos pueden hacer crítico, las Banes reemplazan Maldición de agonía y Maldición del apocalipsis, y Transfusión de vida escala con el Espíritu. Wrack de Aflicción es un canalizado de 6 s que acelera tus efectos periódicos; Demonología tiene Demonic Pact; Destrucción tiene Incinerar, Shadow and Flame y Bane of Havoc. Los demonios recuperan el modo Agresivo. \u003cem>8 dic: los demonios tienen 25% más de salud y Canalizar salud cura 25% más. 11 dic: Drenar vida pega más en rangos bajos. 14 dic: Power Overwhelming solo funciona dentro de raids.\u003c/em>","pd_h":"Cambios de profesiones en diciembre","pd_p":"8 dic: los Craftsman's Writs son misiones de una sola vez con más reputación y oro, los de nivel Experto y Artesano piden nivel, y volvieron los patrones de Ingeniería y Peletería que faltaban. 11 dic: la mayoría de los elixires de 30 minutos ahora duran una hora y los reactivos de frascos y elixires cuestan menos, buena semana para Alquimia; desencantar objetos de raid ya no da Malleable Essence of Nature. Lleva la habilidad en \u003ca href=\"#\" data-wf=\"profession-ledger\">Profession Ledger\u003c/a>.","sc_w":"Noche de raid: Barrow Deeps ahora, Hyjal Summit cuando seamos 20. Los bloqueos reinician el martes a las 11:00 AM AST","qf_r":"Próximo reinicio","nf_p2":"Los datos siguen las publicaciones de Blizzard hasta los hotfixes del 15 dic 2026 y el anuncio de raids del 9 dic. El detalle de clases con fechas y fuentes está en Patch Notes Analyzer; lo de invierno, primavera y verano 2027 son estimados del plan de Blizzard, sin fecha."}</script>
+<script>
+  (function(){
+    try{
+      var ES = JSON.parse(document.getElementById('i18n-es-data').textContent);
+      var STORAGE_KEY = 'la-fogata-lang';
+      var cache = {};
+      function applyLang(lang){
+        document.querySelectorAll('[data-i18n]').forEach(function(el){
+          var key = el.getAttribute('data-i18n');
+          if(cache[key] === undefined) cache[key] = el.innerHTML;
+          if(lang === 'es' && Object.prototype.hasOwnProperty.call(ES, key)){
+            el.innerHTML = ES[key];
+          } else {
+            el.innerHTML = cache[key];
+          }
+        });
+        document.documentElement.setAttribute('lang', lang);
+        var btn = document.getElementById('langToggle');
+        if(btn){
+          btn.setAttribute('data-lang', lang);
+          btn.setAttribute('aria-pressed', lang === 'es' ? 'true' : 'false');
+        }
+      }
+      function getInitialLang(){
+        try{
+          var saved = localStorage.getItem(STORAGE_KEY);
+          if(saved === 'en' || saved === 'es') return saved;
+        }catch(e){}
+        return 'en';
+      }
+      var lang = getInitialLang();
+      var btn = document.getElementById('langToggle');
+      if(btn){
+        btn.setAttribute('data-lang', lang);
+        btn.addEventListener('click', function(){
+          lang = (lang === 'en') ? 'es' : 'en';
+          applyLang(lang);
+          try{ localStorage.setItem(STORAGE_KEY, lang); }catch(e){}
+        });
+      }
+      if(lang !== 'en'){ applyLang(lang); }
+      else { document.documentElement.setAttribute('lang', 'en'); }
+    }catch(e){}
+  })();
+</script>
+<script>
+  window.__PRISTINE_HTML__ = "<!doctype html>\n" + document.documentElement.outerHTML;
+</script>
+<script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[data-wf]");if(!a)return;e.preventDefault();try{parent.postMessage({wfNav:a.getAttribute("data-wf")},"*")}catch(x){}});</script></body></html>

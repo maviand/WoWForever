@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Mage",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Precision",
+  "row": null,
+  "spec": "Frost",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Elemental Precision is renamed Precision: 3 points for 2/4/6% hit with all spells (confirms Oct 20 report).",
+  "text_es": "Elemental Precision ahora se llama Precision: 3 puntos para 2/4/6% de hit con todos los hechizos (confirma el reporte del 20 oct)."
+}

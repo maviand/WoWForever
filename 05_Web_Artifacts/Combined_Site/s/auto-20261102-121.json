@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Rogue",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Setup",
+  "row": 1,
+  "spec": "Subtlety",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Moves to row 1; combo point chance 33/66/100% → 15/30/45%.",
+  "text_es": "Pasa a la fila 1; chance de punto de combo 33/66/100% → 15/30/45%."
+}

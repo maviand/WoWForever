@@ -1,0 +1,17 @@
+{
+  "added": 1794401537470,
+  "auto": true,
+  "b": false,
+  "cls": "Priest",
+  "conf": "off",
+  "date": "2026-11-09",
+  "impact": 1,
+  "kind": "fix",
+  "name": "Power Infusion",
+  "row": null,
+  "spec": "Discipline",
+  "src": "Hotfixes Nov 9",
+  "src_es": "Hotfixes del 9 nov",
+  "text": "Power Infusion now stays on allies after you cast it on them.",
+  "text_es": "Power Infusion ahora se queda puesto en los aliados cuando se lo tiras."
+}

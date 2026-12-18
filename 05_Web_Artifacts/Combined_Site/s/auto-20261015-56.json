@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": true,
+  "cls": "Mage",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Cone of Cold",
+  "row": null,
+  "spec": "Frost",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "The first 4 targets hit are slowed an extra 10% for 3 sec longer.",
+  "text_es": "Los primeros 4 objetivos se ralentizan 10% extra por 3 seg más."
+}

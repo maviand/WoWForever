@@ -1,0 +1,17 @@
+{
+  "added": 1796064000000,
+  "auto": true,
+  "b": true,
+  "cls": "Racial",
+  "conf": "off",
+  "date": "2026-11-23",
+  "impact": 0,
+  "kind": "fix",
+  "name": "Wisp Form",
+  "row": null,
+  "spec": "Night Elf",
+  "src": "Hotfixes Nov 23",
+  "src_es": "Hotfixes del 23 nov",
+  "text": "Wisp Form can no longer be applied to living players.",
+  "text_es": "Wisp Form ya no se puede aplicar a jugadores vivos."
+}

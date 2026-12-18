@@ -1,0 +1,17 @@
+{
+ "added": 1797350400000,
+ "auto": true,
+ "b": false,
+ "cls": "Paladin",
+ "conf": "off",
+ "date": "2026-12-15",
+ "impact": 3,
+ "kind": "buff",
+ "name": "Holy Shock · Oath of Light · Infusion of Light",
+ "row": null,
+ "spec": "Holy",
+ "src": "Hotfixes Dec 15",
+ "src_es": "Hotfixes del 15 dic",
+ "text": "Holy Shock base healing +100%. Oath of Light bonus to Holy Shock 600 (was 345) and to Flash of Light 350 (was 175); Oath of Light costs no mana. Infusion of Light cuts Holy Light cast by 1 sec for 15 sec with no charges. Illumination refunds 70% (was 50%).",
+ "text_es": "Choque sagrado +100% de sanación base. Oath of Light suma 600 a Choque sagrado (antes 345) y 350 a Destello de Luz (antes 175), y no cuesta maná. Infusion of Light reduce 1 s el lanzamiento de Luz sagrada durante 15 s sin cargas. Iluminación devuelve 70% (antes 50%)."
+}

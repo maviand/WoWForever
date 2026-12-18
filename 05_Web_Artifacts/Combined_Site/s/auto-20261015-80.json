@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Priest",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 1,
+  "kind": "rework",
+  "name": "Mental Strength",
+  "row": 2,
+  "spec": "Discipline",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Moves from row 4 to row 2 and now gives +2/4/6/8/10% Intellect.",
+  "text_es": "Pasa de la fila 4 a la 2 y ahora da +2/4/6/8/10% de Intellect."
+}

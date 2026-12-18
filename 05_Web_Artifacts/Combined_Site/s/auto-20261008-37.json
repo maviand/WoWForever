@@ -1,0 +1,17 @@
+{
+  "added": 1791982375342,
+  "auto": true,
+  "b": true,
+  "cls": "Warlock",
+  "conf": "off",
+  "date": "2026-10-08",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Summon pet",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 8",
+  "src_es": "Notas de desarrollo 8 oct",
+  "text": "Your current pet is now stunned while you summon a new one.",
+  "text_es": "Tu mascota actual ahora queda aturdida mientras invocas una nueva."
+}

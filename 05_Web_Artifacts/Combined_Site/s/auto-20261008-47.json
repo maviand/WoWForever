@@ -1,0 +1,17 @@
+{
+  "added": 1791982375342,
+  "auto": true,
+  "b": true,
+  "cls": "All",
+  "conf": "off",
+  "date": "2026-10-08",
+  "impact": 1,
+  "kind": "buff",
+  "name": "PvP critical strikes",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 8",
+  "src_es": "Notas de desarrollo 8 oct",
+  "text": "In PvP, critical strikes no longer have reduced effectiveness.",
+  "text_es": "En PvP, los críticos ya no tienen efectividad reducida."
+}

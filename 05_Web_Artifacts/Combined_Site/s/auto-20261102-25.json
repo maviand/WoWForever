@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": -2,
+  "kind": "nerf",
+  "name": "Wild Growth",
+  "row": null,
+  "spec": "Restoration",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Cast time instant → 3 sec.",
+  "text_es": "Tiempo de casteo instantáneo → 3 seg."
+}

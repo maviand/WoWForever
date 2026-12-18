@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Hunter",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Resourcefulness",
+  "row": null,
+  "spec": "Survival",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Now triggers only on melee and ranged ability crits, not from traps.",
+  "text_es": "Ahora solo se activa con críticos de habilidades melee y a distancia, no con trampas."
+}

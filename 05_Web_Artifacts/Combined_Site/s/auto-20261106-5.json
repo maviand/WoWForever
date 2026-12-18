@@ -1,0 +1,17 @@
+{
+  "added": 1794401537470,
+  "auto": true,
+  "b": false,
+  "cls": "Warlock",
+  "conf": "off",
+  "date": "2026-11-06",
+  "impact": -1,
+  "kind": "fix",
+  "name": "Soul Siphon",
+  "row": null,
+  "spec": "Affliction",
+  "src": "Hotfixes Nov 6",
+  "src_es": "Hotfixes del 6 nov",
+  "text": "Soul Siphon no longer lets Wrack boost its own damage.",
+  "text_es": "Soul Siphon ya no deja que Wrack se suba su propio daño."
+}

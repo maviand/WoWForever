@@ -1,0 +1,17 @@
+{
+  "added": 1794401537470,
+  "auto": true,
+  "b": true,
+  "cls": "Hunter",
+  "conf": "off",
+  "date": "2026-11-09",
+  "impact": 0,
+  "kind": "fix",
+  "name": "Targeting aggro",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfixes Nov 9",
+  "src_es": "Hotfixes del 9 nov",
+  "text": "Targeting a distant enemy no longer sometimes pulls it onto the Hunter.",
+  "text_es": "Targetear un enemigo lejos ya no lo jala a veces encima del Hunter."
+}

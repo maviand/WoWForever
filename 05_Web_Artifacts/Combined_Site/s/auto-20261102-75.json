@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Paladin",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Shield Specialization",
+  "row": null,
+  "spec": "Protection",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Now 2 points: +15/30% block value and a 50/100% chance on block to restore 4% max Mana.",
+  "text_es": "Ahora son 2 puntos: +15/30% de block value y 50/100% de chance al bloquear de devolver 4% del Mana máx."
+}

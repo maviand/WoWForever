@@ -1,0 +1,17 @@
+{
+ "added": 1797004800000,
+ "auto": true,
+ "b": false,
+ "cls": "Mage",
+ "conf": "off",
+ "date": "2026-12-11",
+ "impact": 1,
+ "kind": "buff",
+ "name": "Low-rank absorbs",
+ "row": null,
+ "spec": "All",
+ "src": "Hotfixes Dec 11",
+ "src_es": "Hotfixes del 11 dic",
+ "text": "Ice Barrier, Mana Shield, Fire Ward and Frost Ward lower ranks absorb 8–30% more. Max ranks are unchanged.",
+ "text_es": "Los rangos bajos de Barrera de hielo, Escudo de maná, Resguardo contra el fuego y contra la escarcha absorben 8–30% más. Los rangos máximos no cambian."
+}

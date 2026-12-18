@@ -1,0 +1,17 @@
+{
+ "added": 1796832000000,
+ "auto": true,
+ "b": false,
+ "cls": "All",
+ "conf": "off",
+ "date": "2026-12-09",
+ "impact": 0,
+ "kind": "rework",
+ "name": "Capital city world buffs",
+ "row": null,
+ "spec": "All",
+ "src": "Hotfixes Dec 9",
+ "src_es": "Hotfixes del 9 dic",
+ "text": "Warchief's Blessing, Might of Stormwind and Rallying Cry of the Dragonslayer now land in all six capitals, and no longer in Durotar, The Barrens, Elwynn Forest, Westfall or Redridge Mountains.",
+ "text_es": "Bendición del Jefe de Guerra, Poderío de Ventormenta y Grito de batalla del Cazadragones ahora llegan a las seis capitales, y ya no a Durotar, Los Baldíos, Bosque de Elwynn, Páramos de Poniente ni Montañas Crestagrana."
+}

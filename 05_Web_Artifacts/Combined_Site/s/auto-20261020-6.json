@@ -1,0 +1,17 @@
+{
+  "added": 1792587090466,
+  "auto": true,
+  "b": false,
+  "cls": "Mage",
+  "conf": "one",
+  "date": "2026-10-20",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Frost Channeling",
+  "row": 3,
+  "spec": "Frost",
+  "src": "Hotfix report Oct 20",
+  "src_es": "Reporte de hotfix 20 oct",
+  "text": "Moves within row 3 from column 2 to column 1.",
+  "text_es": "Se mueve dentro de la fila 3, de la columna 2 a la columna 1."
+}

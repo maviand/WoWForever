@@ -1,0 +1,17 @@
+{
+  "added": 1791407603251,
+  "auto": true,
+  "b": false,
+  "cls": "Warrior",
+  "conf": "off",
+  "date": "2026-10-01",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Flurry",
+  "row": null,
+  "spec": "Fury",
+  "src": "Dev notes Oct 1",
+  "src_es": "Notas de desarrollo 1 oct",
+  "text": "Now requires Death Wish instead of Enrage to unlock.",
+  "text_es": "Ahora requiere Death Wish en vez de Enrage para desbloquearse."
+}

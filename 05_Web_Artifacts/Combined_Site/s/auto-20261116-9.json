@@ -1,0 +1,17 @@
+{
+  "added": 1795006222767,
+  "auto": true,
+  "b": false,
+  "cls": "Shaman",
+  "conf": "off",
+  "date": "2026-11-16",
+  "impact": 0,
+  "kind": "fix",
+  "name": "Thundering Strikes",
+  "row": null,
+  "spec": "Enhancement",
+  "src": "Hotfixes Nov 16",
+  "src_es": "Hotfixes del 16 nov",
+  "text": "Thundering Strikes no longer requires a weapon equipped to grant its critical strike chance.",
+  "text_es": "Thundering Strikes ya no requiere arma equipada para dar su probabilidad de crítico."
+}

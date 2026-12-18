@@ -1,0 +1,17 @@
+{
+  "added": 1794401537470,
+  "auto": true,
+  "b": false,
+  "cls": "Shaman",
+  "conf": "off",
+  "date": "2026-11-10",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Rage of the Storm",
+  "row": null,
+  "spec": "Enhancement",
+  "src": "Hotfixes Nov 10",
+  "src_es": "Hotfixes del 10 nov",
+  "text": "Quest reward now has 16 Strength instead of 16 Intellect; weapon speed 3.2 → 3.6.",
+  "text_es": "Recompensa de quest ahora trae 16 Strength en vez de 16 Intellect; velocidad del arma 3.2 → 3.6."
+}

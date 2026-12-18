@@ -1,0 +1,17 @@
+{
+  "added": 1791982375342,
+  "auto": true,
+  "b": false,
+  "cls": "Hunter",
+  "conf": "off",
+  "date": "2026-10-08",
+  "impact": -1,
+  "kind": "fix",
+  "name": "Improved Wing Clip",
+  "row": null,
+  "spec": "Survival",
+  "src": "Dev notes Oct 8",
+  "src_es": "Notas de desarrollo 8 oct",
+  "text": "Proc chance corrected, and it is lower when using Wing Clip ranks well below your level.",
+  "text_es": "La probabilidad de activarse se corrigió y baja si usas rangos de Wing Clip muy por debajo de tu nivel."
+}

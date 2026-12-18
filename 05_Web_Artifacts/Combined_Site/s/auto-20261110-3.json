@@ -1,0 +1,17 @@
+{
+  "added": 1794401537470,
+  "auto": true,
+  "b": true,
+  "cls": "Hunter",
+  "conf": "off",
+  "date": "2026-11-10",
+  "impact": -2,
+  "kind": "nerf",
+  "name": "Pet Health",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfixes Nov 10",
+  "src_es": "Hotfixes del 10 nov",
+  "text": "Bug fix: Hunter pets had 150% of normal Health; now 150% → 115%.",
+  "text_es": "Arreglo de bug: las mascotas de Hunter tenían 150% de su vida normal; ahora 150% → 115%."
+}

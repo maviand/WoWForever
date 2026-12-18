@@ -1,0 +1,17 @@
+{
+ "added": 1795622400000,
+ "auto": true,
+ "b": false,
+ "cls": "Hunter",
+ "conf": "off",
+ "date": "2026-11-25",
+ "impact": 1,
+ "kind": "fix",
+ "name": "Pet critical strikes",
+ "row": null,
+ "spec": "All",
+ "src": "Hotfixes Nov 25",
+ "src_es": "Hotfixes del 25 nov",
+ "text": "Pets now have their normal critical strike chance on melee basic attacks (was 0%).",
+ "text_es": "Las mascotas ya tienen su probabilidad normal de crítico en ataques básicos cuerpo a cuerpo (antes 0%)."
+}

@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Mage",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Improved Fire Blast",
+  "row": null,
+  "spec": "Fire",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Wake of Fire reverts to Improved Fire Blast: no kill bonus, Fire Blast range +8/15 yards.",
+  "text_es": "Wake of Fire vuelve a ser Improved Fire Blast: sin bono al matar, alcance de Fire Blast +8/15 yardas."
+}

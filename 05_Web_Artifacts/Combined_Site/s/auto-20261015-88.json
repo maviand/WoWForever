@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Priest",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 1,
+  "kind": "rework",
+  "name": "Improved Mind Flay",
+  "row": null,
+  "spec": "Shadow",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Each Mind Flay tick now deals 10/20% more damage than the previous one.",
+  "text_es": "Cada tick de Mind Flay ahora pega 10/20% más que el anterior."
+}

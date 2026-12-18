@@ -1,0 +1,17 @@
+{
+  "added": 1791982375342,
+  "auto": true,
+  "b": true,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-10-08",
+  "impact": 1,
+  "kind": "fix",
+  "name": "Mana Potions in forms",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 8",
+  "src_es": "Notas de desarrollo 8 oct",
+  "text": "Druids can now use Mana Potions while in Bear, Dire Bear and Cat Form.",
+  "text_es": "Los Druidas ahora pueden usar Mana Potions en Bear, Dire Bear y Cat Form."
+}

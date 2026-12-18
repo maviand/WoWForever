@@ -1,0 +1,17 @@
+{
+  "added": 1791982375342,
+  "auto": true,
+  "b": true,
+  "cls": "All",
+  "conf": "off",
+  "date": "2026-10-08",
+  "impact": 0,
+  "kind": "fix",
+  "name": "Discolored Healing Potion",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 8",
+  "src_es": "Notas de desarrollo 8 oct",
+  "text": "Its damage no longer breaks crowd control.",
+  "text_es": "Su daño ya no rompe el control de masas."
+}

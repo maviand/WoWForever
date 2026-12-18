@@ -1,0 +1,17 @@
+{
+  "added": 1791982375342,
+  "auto": true,
+  "b": true,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-10-08",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Demoralizing Roar",
+  "row": null,
+  "spec": "Feral",
+  "src": "Dev notes Oct 8",
+  "src_es": "Notas de desarrollo 8 oct",
+  "text": "Demoralizing Roar now generates threat on every target it hits.",
+  "text_es": "Demoralizing Roar ahora genera amenaza en todos los objetivos que afecta."
+}

@@ -1,0 +1,17 @@
+{
+  "added": 1792587090466,
+  "auto": true,
+  "b": false,
+  "cls": "Mage",
+  "conf": "one",
+  "date": "2026-10-20",
+  "impact": 2,
+  "kind": "buff",
+  "name": "Ice Barrier",
+  "row": null,
+  "spec": "Frost",
+  "src": "Hotfix report Oct 20",
+  "src_es": "Reporte de hotfix 20 oct",
+  "text": "Absorb +10% (Rank 1 448 → 493), plus 3% Frost damage for 1 min and 3% more while the shield holds.",
+  "text_es": "Absorbe 10% más (Rango 1 448 → 493), y da 3% de daño de Escarcha por 1 min y otro 3% mientras dure el escudo."
+}

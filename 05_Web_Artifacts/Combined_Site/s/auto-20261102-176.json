@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Racial",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 0,
+  "kind": "buff",
+  "name": "Berserking",
+  "row": null,
+  "spec": "Troll",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Blizzard confirms duration 10 sec → 15 sec (first seen in one Oct 27 mirror).",
+  "text_es": "Blizzard confirma duración 10 seg → 15 seg (salió primero en un solo espejo del 27 oct)."
+}

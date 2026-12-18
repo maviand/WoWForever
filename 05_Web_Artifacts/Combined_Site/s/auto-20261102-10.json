@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Genesis",
+  "row": null,
+  "spec": "Balance",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Periodic damage and healing bonus 1/2/3/4/5% → 2/4/6/8/10%.",
+  "text_es": "Bono de daño y sanación periódica 1/2/3/4/5% → 2/4/6/8/10%."
+}

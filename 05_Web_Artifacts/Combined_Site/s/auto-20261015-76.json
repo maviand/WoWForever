@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": true,
+  "cls": "Priest",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Shadow Word: Death crit damage",
+  "row": null,
+  "spec": "Shadow",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Shadow Word: Death now benefits from Shadowform's critical damage bonus.",
+  "text_es": "Shadow Word: Death ahora se beneficia del bono de daño crítico de Shadowform."
+}

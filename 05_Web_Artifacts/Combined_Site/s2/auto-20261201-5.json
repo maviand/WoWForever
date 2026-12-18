@@ -1,0 +1,17 @@
+{
+ "added": 1796140800000,
+ "auto": true,
+ "b": false,
+ "cls": "Mage",
+ "conf": "off",
+ "date": "2026-12-01",
+ "impact": -1,
+ "kind": "nerf",
+ "name": "Blizzard · Clearcasting",
+ "row": null,
+ "spec": "Arcane",
+ "src": "Hotfixes Dec 1",
+ "src_es": "Hotfixes del 1 dic",
+ "text": "Blizzard no longer rolls Clearcasting at lower ranks or twice at max rank.",
+ "text_es": "Ventisca ya no tira Claridad mental en rangos bajos ni dos veces en el rango máximo."
+}

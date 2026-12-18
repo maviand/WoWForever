@@ -1,0 +1,17 @@
+{
+  "added": 1796064000000,
+  "auto": true,
+  "b": false,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-11-23",
+  "impact": 1,
+  "kind": "fix",
+  "name": "Feralheart Raiment",
+  "row": null,
+  "spec": "Feral",
+  "src": "Hotfixes Nov 23",
+  "src_es": "Hotfixes del 23 nov",
+  "text": "4-piece bonus now correctly restores 4 Energy every second for 5 sec (it restored mana).",
+  "text_es": "El bono de 4 piezas ahora sí restaura 4 de Energía por segundo durante 5 s (restauraba maná)."
+}

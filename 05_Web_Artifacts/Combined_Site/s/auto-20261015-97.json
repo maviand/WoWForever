@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": true,
+  "cls": "Shaman",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 2,
+  "kind": "buff",
+  "name": "Chain Lightning",
+  "row": null,
+  "spec": "Elemental",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Mana cost reduced about 35% on all ranks.",
+  "text_es": "Costo de Mana reducido como 35% en todos los rangos."
+}

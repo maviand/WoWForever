@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 1,
+  "kind": "fix",
+  "name": "Feral talents at login",
+  "row": null,
+  "spec": "Feral",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Heart of the Wild, Feral Swiftness, Thick Hide and Leader of the Pack now apply correctly on login.",
+  "text_es": "Heart of the Wild, Feral Swiftness, Thick Hide y Leader of the Pack ahora se aplican bien al conectarse."
+}

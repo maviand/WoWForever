@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Priest",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Improved Power Word: Shield",
+  "row": 3,
+  "spec": "Discipline",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Moves from row 2 to row 3.",
+  "text_es": "Pasa de la fila 2 a la 3."
+}

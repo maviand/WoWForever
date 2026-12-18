@@ -1,0 +1,17 @@
+{
+  "added": 1791407603251,
+  "auto": true,
+  "b": true,
+  "cls": "Priest",
+  "conf": "off",
+  "date": "2026-10-01",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Devouring Plague",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 1",
+  "src_es": "Notas de desarrollo 1 oct",
+  "text": "Can now critically strike.",
+  "text_es": "Ahora puede ser crítico."
+}

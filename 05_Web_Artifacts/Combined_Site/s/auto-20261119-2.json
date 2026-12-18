@@ -1,0 +1,17 @@
+{
+  "added": 1795632000000,
+  "auto": true,
+  "b": false,
+  "cls": "All",
+  "conf": "one",
+  "date": "2026-11-19",
+  "impact": 0,
+  "kind": "fix",
+  "name": "Simple Dress · Simple Black Dress",
+  "row": null,
+  "spec": "All",
+  "src": "Datamined Nov 19",
+  "src_es": "Datamineo 19 nov",
+  "text": "Datamined: both are now Cloth armor (were Miscellaneous).",
+  "text_es": "Datamineado: ambos ahora son armadura de Tela (antes Misceláneo)."
+}

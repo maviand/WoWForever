@@ -1,0 +1,17 @@
+{
+  "added": 1791407603251,
+  "auto": true,
+  "b": false,
+  "cls": "Warrior",
+  "conf": "off",
+  "date": "2026-10-01",
+  "impact": -1,
+  "kind": "removed",
+  "name": "Improved Cleave",
+  "row": null,
+  "spec": "Fury",
+  "src": "Dev notes Oct 1",
+  "src_es": "Notas de desarrollo 1 oct",
+  "text": "Talent removed; Raging Blows now lowers Cleave's Rage cost instead.",
+  "text_es": "Talento eliminado; ahora Raging Blows baja el costo de Ira de Cleave."
+}

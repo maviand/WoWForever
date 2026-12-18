@@ -1,0 +1,17 @@
+{
+  "added": 1794401537470,
+  "auto": true,
+  "b": false,
+  "cls": "Shaman",
+  "conf": "off",
+  "date": "2026-11-09",
+  "impact": 0,
+  "kind": "fix",
+  "name": "Lightning Overload",
+  "row": null,
+  "spec": "Elemental",
+  "src": "Hotfixes Nov 9",
+  "src_es": "Hotfixes del 9 nov",
+  "text": "Lightning Overload copies of Lightning Bolt now deal the correct damage.",
+  "text_es": "Las copias de Lightning Bolt de Lightning Overload ahora hacen el daño correcto."
+}

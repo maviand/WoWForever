@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Racial",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 1,
+  "kind": "rework",
+  "name": "Eureka!",
+  "row": null,
+  "spec": "Gnome",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Now an 8 sec buff with no charges, same effect, and it also benefits Power Word: Shield.",
+  "text_es": "Ahora es un buff de 8 seg sin cargas, mismo efecto, y también beneficia a Power Word: Shield."
+}

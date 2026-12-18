@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Rend and Tear",
+  "row": 6,
+  "spec": "Feral",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Bleed damage bonus 2/4/6/8/10% → 3/6/9/12/15%; moves to column 1.",
+  "text_es": "Bono de daño a sangrados 2/4/6/8/10% → 3/6/9/12/15%; pasa a la columna 1."
+}

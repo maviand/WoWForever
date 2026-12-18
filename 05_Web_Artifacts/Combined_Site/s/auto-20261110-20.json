@@ -1,0 +1,17 @@
+{
+  "added": 1794401537470,
+  "auto": true,
+  "b": false,
+  "cls": "Warrior",
+  "conf": "off",
+  "date": "2026-11-10",
+  "impact": 1,
+  "kind": "fix",
+  "name": "Sweeping Strikes",
+  "row": null,
+  "spec": "Arms",
+  "src": "Hotfixes Nov 10",
+  "src_es": "Hotfixes del 10 nov",
+  "text": "Sweeping Strikes no longer loses charges when there is no second target to hit.",
+  "text_es": "Sweeping Strikes ya no pierde cargas cuando no hay un segundo objetivo."
+}

@@ -1,0 +1,17 @@
+{
+  "added": 1791982375342,
+  "auto": true,
+  "b": false,
+  "cls": "Mage",
+  "conf": "off",
+  "date": "2026-10-08",
+  "impact": -1,
+  "kind": "fix",
+  "name": "Impact",
+  "row": null,
+  "spec": "Fire",
+  "src": "Dev notes Oct 8",
+  "src_es": "Notas de desarrollo 8 oct",
+  "text": "Impact no longer procs from Flamestrike's periodic damage.",
+  "text_es": "Impact ya no se activa con el daño periódico de Flamestrike."
+}

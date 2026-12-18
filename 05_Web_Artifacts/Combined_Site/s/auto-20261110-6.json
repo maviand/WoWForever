@@ -1,0 +1,17 @@
+{
+  "added": 1794401537470,
+  "auto": true,
+  "b": false,
+  "cls": "Hunter",
+  "conf": "off",
+  "date": "2026-11-10",
+  "impact": 2,
+  "kind": "buff",
+  "name": "Hawk",
+  "row": null,
+  "spec": "Beast Mastery",
+  "src": "Hotfixes Nov 10",
+  "src_es": "Hotfixes del 10 nov",
+  "text": "The Hawk pet's melee damage is increased by about 80%.",
+  "text_es": "El daño cuerpo a cuerpo de la mascota Hawk sube como un 80%."
+}

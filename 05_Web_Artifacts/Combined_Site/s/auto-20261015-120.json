@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": true,
+  "cls": "Warrior",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 2,
+  "kind": "buff",
+  "name": "Battle Shout",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Battle Shout is now raid-wide.",
+  "text_es": "Battle Shout ahora es para toda la raid."
+}

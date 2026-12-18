@@ -1,0 +1,17 @@
+{
+  "added": 1794401537470,
+  "auto": true,
+  "b": false,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-11-09",
+  "impact": 1,
+  "kind": "fix",
+  "name": "Natural Instinct",
+  "row": null,
+  "spec": "Feral",
+  "src": "Hotfixes Nov 9",
+  "src_es": "Hotfixes del 9 nov",
+  "text": "Natural Instinct now also applies to Lacerate and Pounce.",
+  "text_es": "Natural Instinct ahora también aplica a Lacerate y Pounce."
+}

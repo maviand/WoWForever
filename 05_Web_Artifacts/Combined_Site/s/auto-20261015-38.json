@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Hunter",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 0,
+  "kind": "fix",
+  "name": "Summon Hawk",
+  "row": null,
+  "spec": "Beast Mastery",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "The hawk now spawns at and stays attached to your target.",
+  "text_es": "El halcón ahora aparece en tu objetivo y se queda pegado a él."
+}

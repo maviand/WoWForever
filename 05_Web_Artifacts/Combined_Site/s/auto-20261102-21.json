@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Reflection · Subtlety",
+  "row": null,
+  "spec": "Restoration",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Swap rows: Reflection 3 → 2, Subtlety 2 → 3.",
+  "text_es": "Se intercambian de fila: Reflection 3 → 2, Subtlety 2 → 3."
+}

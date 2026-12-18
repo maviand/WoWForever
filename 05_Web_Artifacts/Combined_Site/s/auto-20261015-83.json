@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Priest",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Devouring Contagion",
+  "row": null,
+  "spec": "Shadow",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Now spreads to 2 targets; bounced Plagues cost no Mana and don't reset your cooldown.",
+  "text_es": "Ahora salta a 2 objetivos; las Plagues que saltan no cuestan Mana ni reinician tu cooldown."
+}

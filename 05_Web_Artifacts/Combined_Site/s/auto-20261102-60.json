@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Paladin",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Spiritual Focus",
+  "row": 1,
+  "spec": "Holy",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Moves from row 2 to row 1; 2 points → 5 points, same 70% max.",
+  "text_es": "Pasa de la fila 2 a la 1; de 2 puntos → 5 puntos, mismo máximo de 70%."
+}

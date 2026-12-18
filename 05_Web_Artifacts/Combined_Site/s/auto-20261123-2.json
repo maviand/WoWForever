@@ -1,0 +1,17 @@
+{
+  "added": 1796064000000,
+  "auto": true,
+  "b": true,
+  "cls": "Priest",
+  "conf": "off",
+  "date": "2026-11-23",
+  "impact": 0,
+  "kind": "fix",
+  "name": "Mind Vision",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfixes Nov 23",
+  "src_es": "Hotfixes del 23 nov",
+  "text": "Mind Vision should no longer trigger procs.",
+  "text_es": "Mind Vision ya no debería activar procs."
+}

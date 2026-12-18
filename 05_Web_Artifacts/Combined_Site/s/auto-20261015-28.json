@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 2,
+  "kind": "rework",
+  "name": "Leader of the Pack",
+  "row": null,
+  "spec": "Feral",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Now only increases melee and ranged critical strike chance, and it is raid-wide.",
+  "text_es": "Ahora solo aumenta el crítico cuerpo a cuerpo y a distancia, y es para toda la raid."
+}

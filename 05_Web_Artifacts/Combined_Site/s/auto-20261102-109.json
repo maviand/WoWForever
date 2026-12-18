@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Rogue",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 1,
+  "kind": "rework",
+  "name": "Venom",
+  "row": 5,
+  "spec": "Assassination",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Moves from row 7 to row 5 and is now passive: Shank gives +30% Poison damage and +20% Poison chance for 6 sec.",
+  "text_es": "Pasa de la fila 7 a la 5 y ahora es pasivo: Shank da +30% de daño de veneno y +20% de chance de veneno por 6 seg."
+}

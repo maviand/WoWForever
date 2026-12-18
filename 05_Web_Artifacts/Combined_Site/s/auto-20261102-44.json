@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": true,
+  "cls": "Mage",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 1,
+  "kind": "rework",
+  "name": "Arcane Blast",
+  "row": null,
+  "spec": "Arcane",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Mana cost per stack +175% → +100%, Spell Damage per stack 15% → 12% of Intellect, duration 15 → 18 sec.",
+  "text_es": "Costo de Mana por stack +175% → +100%, Spell Damage por stack 15% → 12% del Intellect, duración 15 → 18 seg."
+}

@@ -1,0 +1,17 @@
+{
+  "added": 1795006222767,
+  "auto": true,
+  "b": false,
+  "cls": "All",
+  "conf": "off",
+  "date": "2026-11-16",
+  "impact": 0,
+  "kind": "fix",
+  "name": "Violet Tragan",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfixes Nov 16",
+  "src_es": "Hotfixes del 16 nov",
+  "text": "The Violet Tragan no longer breaks crowd control effects.",
+  "text_es": "Violet Tragan ya no rompe los efectos de control."
+}

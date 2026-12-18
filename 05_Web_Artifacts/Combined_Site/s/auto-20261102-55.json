@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Mage",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Winter's Chill",
+  "row": null,
+  "spec": "Frost",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Each stack now makes your next Cone of Cold deal 20% more damage.",
+  "text_es": "Cada stack ahora hace que tu próximo Cone of Cold pegue 20% más."
+}

@@ -1,0 +1,17 @@
+{
+  "added": 1791982375342,
+  "auto": true,
+  "b": true,
+  "cls": "All",
+  "conf": "off",
+  "date": "2026-10-08",
+  "impact": 1,
+  "kind": "fix",
+  "name": "Weapon swaps",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 8",
+  "src_es": "Notas de desarrollo 8 oct",
+  "text": "Multiple weapon swaps within one global cooldown work again, like a macro swapping a two-hander for sword and shield.",
+  "text_es": "Cambiar varias armas dentro de un mismo GCD vuelve a funcionar, como un macro que cambia de dos manos a espada y escudo."
+}

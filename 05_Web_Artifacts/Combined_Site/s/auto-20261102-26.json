@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": true,
+  "cls": "Hunter",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": -1,
+  "kind": "fix",
+  "name": "Hunter's Mark",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Different ranks no longer stack on one target; Blizzard confirms Rank 4 now beats Rank 3.",
+  "text_es": "Ya no se apilan rangos distintos en un mismo objetivo; Blizzard confirma que el Rango 4 ya da más que el 3."
+}

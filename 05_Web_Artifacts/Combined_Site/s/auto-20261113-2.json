@@ -1,0 +1,17 @@
+{
+  "added": 1795006222767,
+  "auto": true,
+  "b": false,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-11-13",
+  "impact": 2,
+  "kind": "buff",
+  "name": "Wild Growth",
+  "row": null,
+  "spec": "Restoration",
+  "src": "Hotfixes Nov 13",
+  "src_es": "Hotfixes del 13 nov",
+  "text": "Wild Growth spell healing coefficient 3.3% → 6.6%; it can no longer be cast while moving.",
+  "text_es": "El coeficiente de sanación de Wild Growth sube de 3.3% → 6.6%; ya no se puede lanzar en movimiento."
+}

@@ -1,0 +1,17 @@
+{
+ "added": 1796140800000,
+ "auto": true,
+ "b": false,
+ "cls": "Priest",
+ "conf": "off",
+ "date": "2026-12-01",
+ "impact": 1,
+ "kind": "buff",
+ "name": "Shadow Focus",
+ "row": null,
+ "spec": "Shadow",
+ "src": "Hotfixes Dec 1",
+ "src_es": "Hotfixes del 1 dic",
+ "text": "Shadow Focus now also raises the chance that Mana Burn lands.",
+ "text_es": "Concentración en las Sombras ahora también sube la probabilidad de que Quemadura de maná acierte."
+}

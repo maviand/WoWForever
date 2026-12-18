@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Shaman",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": -1,
+  "kind": "rework",
+  "name": "Riptide",
+  "row": null,
+  "spec": "Restoration",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Now heal over time only: no initial heal, Mana cost about −40%, cooldown 6 sec → 12 sec.",
+  "text_es": "Ahora es solo sanación en el tiempo: sin curación inicial, Mana como −40%, cooldown 6 seg → 12 seg."
+}

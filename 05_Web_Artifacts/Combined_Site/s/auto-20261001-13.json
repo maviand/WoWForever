@@ -1,0 +1,17 @@
+{
+  "added": 1791407603251,
+  "auto": true,
+  "b": true,
+  "cls": "Mage",
+  "conf": "off",
+  "date": "2026-10-01",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Comprehension scrolls",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 1",
+  "src_es": "Notas de desarrollo 1 oct",
+  "text": "Mage scrolls from comprehension got a balance pass and can no longer be cast while moving.",
+  "text_es": "Los pergaminos de comprensión del mago se rebalancearon y ya no se pueden lanzar en movimiento."
+}

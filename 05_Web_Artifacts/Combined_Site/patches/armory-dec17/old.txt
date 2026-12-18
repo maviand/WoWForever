@@ -1,0 +1,3 @@
+var ARMSNAP_D='Nov 28';
+var ARMSNAP={mage:{lv:48,p:[['Tailoring',268,300],['Enchanting',206,225]],d:'Nov 28',t:'Level 48 · Frost (22 points) and Fire (17 points) · 1,282 health · 3,831 mana · guild Almost A Guild · Tailoring 268/300 · Enchanting 206/225 · Cooking 200/225 · Fishing 76/150 · First Aid 67/150 · 0 honorable kills'},
+ druid:{lv:10,p:[['Skinning',45,75],['Herbalism',64,75]],d:'Nov 28',t:'Level 10 · Feral Combat (1 point) · item level 1 · 197 health · 319 mana · Skinning 45/75 · Herbalism 64/75 · Cooking 31/75 · First Aid 34/75 · Fishing 2/75 · 0 honorable kills'}};

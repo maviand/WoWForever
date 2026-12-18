@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": true,
+  "cls": "Rogue",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 0,
+  "kind": "fix",
+  "name": "Specialization swap Energy",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Swapping specializations no longer keeps your Energy full.",
+  "text_es": "Cambiar de especialización ya no te deja la Energy llena."
+}

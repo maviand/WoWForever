@@ -1,0 +1,435 @@
+<style>
+#notes .pn-head{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:baseline;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:18px}
+#notes .pn-head h3{font-size:clamp(19px,2.6vw,24px);font-weight:750;letter-spacing:-.01em}
+#notes .pn-head .mono{color:var(--muted);font-size:12.5px}
+#notes .pn-win{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:22px}
+@media(max-width:760px){#notes .pn-win{grid-template-columns:minmax(0,1fr)}}
+#notes .pn-win div{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--panel2)}
+#notes .pn-win small{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:650;margin-bottom:4px}
+#notes .pn-win .up small{color:var(--ok)}#notes .pn-win .dn small{color:var(--bad)}#notes .pn-win .eq small{color:var(--muted)}
+#notes .pn-win p{font-size:14px;color:var(--text2)}
+#notes details{border-top:1px solid var(--line)}
+#notes details:last-of-type{border-bottom:1px solid var(--line)}
+#notes summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 2px;font-weight:750;font-size:17px;color:var(--gold);letter-spacing:.01em}
+#notes summary::-webkit-details-marker{display:none}
+#notes summary::after{content:"+";font-family:var(--mono);color:var(--muted);font-weight:400}
+#notes details[open]>summary::after{content:"−"}
+#notes .pn-body{padding:0 2px 18px}
+#notes h4{font-size:14.5px;font-weight:700;margin:16px 0 6px;color:var(--text)}
+#notes h4:first-child{margin-top:2px}
+#notes h5{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:650;margin:12px 0 4px}
+#notes ul{margin:0;padding-left:20px}
+#notes li{margin:3px 0;color:var(--text2)}
+#notes li b{color:var(--text);font-weight:650}
+#notes .dn-note{margin:10px 0 2px;padding:10px 14px;border-left:3px solid var(--gold);background:var(--wash);border-radius:0 10px 10px 0;font-size:14px;color:var(--text2)}
+#notes .dn-note b{color:var(--gold)}
+#notes .yours{margin:8px 0 4px;padding:9px 14px;border:1px dashed var(--line2);border-radius:10px;font-size:14px;color:var(--text2)}
+#notes .yours b{color:var(--azure)}
+#notes .src{margin-top:16px;font-size:12.5px;color:var(--muted)}
+#notes .src a{color:var(--azure)}
+html[lang="es"] #notes [data-l="en"],html:not([lang="es"]) #notes [data-l="es"]{display:none!important}
+</style>
+<section class="blk" id="notes">
+<div class="sh"><div><div class="eyebrow"><span data-l="en">Latest notes</span><span data-l="es">Notas recientes</span></div><h2><span data-l="en">Raid Week: Hotfixes Dec 3–16</span><span data-l="es">Semana de raids: hotfixes del 3 al 16 dic</span></h2></div>
+<p><span data-l="en">Two weeks of Blizzard hotfixes, rewritten as patch notes and read for your nine. Every class line below is also filed in the change log, so the impact map already counts it.</span><span data-l="es">Dos semanas de hotfixes de Blizzard, reescritos como notas de parche y leídos para tus nueve. Cada línea de clase también está en el registro de cambios, así que el mapa de impacto ya la cuenta.</span></p></div>
+
+<div class="panel">
+<div class="pn-head"><h3><span data-l="en">WoW: Forever · Content Update and Hotfixes</span><span data-l="es">WoW: Forever · Actualización de contenido y hotfixes</span></h3><span class="mono">Dec 3 – Dec 16, 2026</span></div>
+
+<div class="pn-win">
+<div class="up"><small><span data-l="en">Came out ahead</span><span data-l="es">Salieron ganando</span></small><p data-l="en"><b>Seraphina</b> (Penance doubled), <b>Vex</b> (every Rogue finisher and poison up), <b>Thorgrim</b> (Maelstrom Weapon and Call of Thunder), <b>Cassian</b> (Enrage rebuilt).</p><p data-l="es"><b>Seraphina</b> (Penitencia al doble), <b>Vex</b> (suben remates y venenos), <b>Thorgrim</b> (Arma vorágine y Llamada del trueno), <b>Cassian</b> (Enfurecer rehecho).</p></div>
+<div class="eq"><small><span data-l="en">Mixed or quiet</span><span data-l="es">Mixto o sin cambios</span></small><p data-l="en"><b>Jeraziah</b> (more threat, less Seal damage), <b>Maviand</b> (tankier bear, less threat), <b>Malachai</b> (sturdier demons), <b>Pyrolord</b> (leveling shields only).</p><p data-l="es"><b>Jeraziah</b> (más amenaza, menos daño de sello), <b>Maviand</b> (oso más resistente, menos amenaza), <b>Malachai</b> (demonios más duros), <b>Pyrolord</b> (solo escudos para subir de nivel).</p></div>
+<div class="dn"><small><span data-l="en">Took a hit</span><span data-l="es">Recibió un golpe</span></small><p data-l="en"><b>Wildheart</b>: Arcane Shot down about 30%, Hunter's Mark and Trueshot Aura trimmed, Volley on a cooldown. Pets are tougher, and traps now work.</p><p data-l="es"><b>Wildheart</b>: Disparo Arcano baja un 30% aprox., Marca del cazador y Aura de disparo certero recortadas, Descarga con reutilización. Las mascotas aguantan más y las trampas ya funcionan.</p></div>
+</div>
+
+<details open><summary><span data-l="en">New Content: Raids</span><span data-l="es">Contenido nuevo: raids</span></summary><div class="pn-body">
+<div data-l="en">
+<ul>
+<li><b>The Barrow Deeps</b> (10 players, 8 bosses) is now open. Its sealed lower halls require the Brooch of the Wardens, assembled from fragments dropped by the first five bosses plus Watchers reputation.</li>
+<li><b>Hyjal Summit</b> (20 players, 13 bosses) is now open near Nordrassil. This is a new raid, not the Burning Crusade encounter.</li>
+<li><b>Onyxia's Lair</b> (40 players) is now open. Every member of the raid needs the Drakefire Amulet from the Onyxia attunement chain.</li>
+<li>All three raids opened Dec 9 at 3:00 PM PST and share one difficulty. North American lockouts reset Tuesdays at 7:00 AM PST.</li>
+</ul>
+<div class="dn-note"><b>Analyst's Note:</b> Barrow Deeps and Hyjal Summit need nothing but level 60, so they are the first stop for the alts. Onyxia is a 40-player commitment that only makes sense for whichever two characters finish the attunement first.</div>
+</div>
+<div data-l="es">
+<ul>
+<li><b>The Barrow Deeps</b> (10 jugadores, 8 jefes) ya está abierta. Sus salas inferiores selladas piden el Broche de los Celadores, que se arma con fragmentos de los cinco primeros jefes y reputación con los Vigilantes.</li>
+<li><b>Hyjal Summit</b> (20 jugadores, 13 jefes) ya está abierta cerca de Nordrassil. Es una raid nueva, no el encuentro de Burning Crusade.</li>
+<li><b>Guarida de Onyxia</b> (40 jugadores) ya está abierta. Cada miembro necesita el Amuleto de Fuego Draco de la cadena de sintonización.</li>
+<li>Las tres abrieron el 9 dic a las 3:00 PM PST con una sola dificultad. En Norteamérica el reinicio es los martes a las 7:00 AM PST.</li>
+</ul>
+<div class="dn-note"><b>Nota del analista:</b> Barrow Deeps y Hyjal Summit solo piden nivel 60, así que son la primera parada para los alts. Onyxia es un compromiso de 40 jugadores que solo vale la pena para los dos personajes que terminen antes la sintonización.</div>
+</div>
+</div></details>
+
+<details open><summary><span data-l="en">General</span><span data-l="es">General</span></summary><div class="pn-body">
+<div data-l="en">
+<ul>
+<li>Warchief's Blessing, Might of Stormwind and Rallying Cry of the Dragonslayer now apply in all six capital cities.</li>
+<li>Warchief's Blessing and Might of Stormwind no longer apply in Durotar, The Barrens, Elwynn Forest, Westfall or Redridge Mountains.</li>
+<li>Healthstones, several healing foods (Whipper Root Tuber, Manna Biscuits, Tea with Sugar and others) and most absorb trinkets are 25% stronger, matching the Dec 1 Stamina change (15 health per point above 20, was 10).</li>
+<li>Bind-on-Pickup boss loot, including the Dire Maul Tribute chest, now goes only to players present at the kill.</li>
+<li>Lower ranks of Ice Barrier, Mana Shield, Fire Ward, Frost Ward, Power Word: Shield and Drain Life are 7–30% stronger. Max ranks are unchanged.</li>
+</ul>
+<div class="dn-note"><b>Analyst's Note:</b> The low-rank buffs exist to make leveling feel right after the Stamina change. They do nothing at 60, which is why they barely move the impact map.</div>
+</div>
+<div data-l="es">
+<ul>
+<li>Bendición del Jefe de Guerra, Poderío de Ventormenta y Grito de batalla del Cazadragones ahora se aplican en las seis capitales.</li>
+<li>Bendición del Jefe de Guerra y Poderío de Ventormenta ya no se aplican en Durotar, Los Baldíos, Bosque de Elwynn, Páramos de Poniente ni Montañas Crestagrana.</li>
+<li>Piedras de salud, comidas de curación (Whipper Root Tuber, galletas de maná, Té con azúcar y otras) y la mayoría de abalorios de absorción son 25% más fuertes, al ritmo del cambio de Aguante del 1 dic (15 de salud por punto sobre 20, antes 10).</li>
+<li>El botín ligado al recogerse de los jefes, incluido el cofre del Tributo de La Masacre, ahora es solo para quienes estaban en la muerte del jefe.</li>
+<li>Los rangos bajos de Barrera de hielo, Escudo de maná, Resguardos, Palabra de poder: escudo y Drenar vida son 7–30% más fuertes. Los rangos máximos no cambian.</li>
+</ul>
+<div class="dn-note"><b>Nota del analista:</b> Los cambios a rangos bajos son para que subir de nivel se sienta bien tras el cambio de Aguante. A nivel 60 no hacen nada, por eso casi no mueven el mapa de impacto.</div>
+</div>
+</div></details>
+
+<details open><summary><span data-l="en">Classes</span><span data-l="es">Clases</span></summary><div class="pn-body">
+<div data-l="en">
+<h4>Druid</h4>
+<h5>Feral (Bear)</h5>
+<ul>
+<li>Natural Reaction now grants 2/4/6/8/10% dodge (was 1/2/3/4/5%).</li>
+<li>Thick Hide now grants 1/2/3 armor per level (was 0.66/1.33/2).</li>
+<li>Lacerate now deals 20% weapon damage per stack (was 10%).</li>
+<li>Threat multipliers reduced: Maul 1.2 (was 1.75), Lacerate 1.5 direct and 2.3 periodic (was 3.33), Primal Bite 2.1 (was 3).</li>
+</ul>
+<div class="yours"><b>Maviand Swiftclaw:</b> Bear tanking is safer and Lacerate hits harder, but you hold less threat per GCD. Let DPS settle in on pulls before they open up.</div>
+
+<h4>Hunter</h4>
+<ul>
+<li>Arcane Shot damage reduced by about 30% at all ranks.</li>
+<li>Hunter's Mark now grants 90 Ranged Attack Power at max rank (was 143).</li>
+<li>Trueshot Aura now grants 90 Ranged Attack Power at max rank (was 100).</li>
+<li>Lone Wolf now increases damage by 15% (was 20%).</li>
+<li>Volley now has a 30 sec cooldown.</li>
+<li>Summon Hawk damage reduced by about 25%.</li>
+<li>Pet base health and health scaling increased by 25%. Mend Pet healing increased by 25%.</li>
+<li>Fixed a bug where pets dealt 20% more auto attack damage than intended.</li>
+<li>Pets now take their hit chance from the Hunter's Ranged Hit.</li>
+<li>Fixed a bug where Explosive Trap missed targets and did not trigger Entrapment. Explosive Trap and Frost Trap from several Hunters can now share one target.</li>
+</ul>
+<div class="yours"><b>Wildheart Stonestride:</b> The biggest loser of the fortnight. Beast Mastery leans harder on the pet now, and the pet is sturdier for it. Survival gets working traps and Entrapment back.</div>
+
+<h4>Mage</h4>
+<ul>
+<li>Winter's Chill's chance from Frostbolt now scales with Frostbolt's cast time, so 5 stacks take the same average time at any rank.</li>
+<li>Lower ranks of Ice Barrier, Mana Shield, Fire Ward and Frost Ward absorb 8–30% more.</li>
+</ul>
+<div class="yours"><b>Pyrolord Cinderspire:</b> Nothing for Fire or Arcane at 60. The cheaper shields help on the way up.</div>
+
+<h4>Paladin</h4>
+<h5>Protection</h5>
+<ul>
+<li>Righteous Fury now increases threat by 80% (was 33%).</li>
+<li>Seal of Fury, Judgement of Fury and Holy Shield damage reduced by about 18%. Seal of Fury now converts 100% of its damage into an absorb (was 50%).</li>
+<li>Improved Righteous Fury now reduces damage taken by 4/8/12% (was 3/6/9%).</li>
+</ul>
+<h5>Retribution</h5>
+<ul>
+<li>Fixed a bug where Eye for an Eye struck your current target instead of the attacker.</li>
+<li>Fixed a bug where Sanctified Judgements restored too much mana with Benediction.</li>
+</ul>
+<h5>Holy</h5>
+<ul>
+<li>Holy Shock base healing increased by 100%. Oath of Light now adds 600 healing to Holy Shock (was 345) and 350 to Flash of Light (was 175), and no longer costs mana.</li>
+<li>Infusion of Light no longer has charges. It now reduces Holy Light's cast time by 1 sec for its full 15 sec.</li>
+<li>Illumination now refunds 70% of base mana cost (was 50%). Light's Vigil costs 20% less mana.</li>
+</ul>
+<div class="yours"><b>Jeraziah Dawnhammer:</b> Protection trades damage for threat and mitigation, a good deal for a tank. Holy got the strongest buff of the whole period, worth a look if the guild needs a healer.</div>
+
+<h4>Priest</h4>
+<h5>Discipline</h5>
+<ul>
+<li>Penance base healing increased by 100%.</li>
+<li>Soul Warding now reduces Power Word: Shield's cost by 60% (was 15%).</li>
+<li>Power Infusion now always affects both you and your target, and now empowers Power Word: Shield.</li>
+</ul>
+<h5>Shadow</h5>
+<ul>
+<li>Shadow Weaving now increases Shadow damage by 3% per stack (was 2%).</li>
+<li>Improved Mind Flay now adds 18/25% damage per later tick (was 10/20%).</li>
+</ul>
+<div class="yours"><b>Seraphina Raytinker:</b> Discipline is now a real raid healer. Cheap shields plus a doubled Penance make her the alt most worth gearing next.</div>
+
+<h4>Rogue</h4>
+<ul>
+<li>Eviscerate damage increased by 11%. Deadly Poison by 35%. Instant Poison by 20%. Garrote and Rupture by 18%.</li>
+<li>Mutilate now deals 100% weapon damage (was 90%) and 50% more to poisoned targets (was 20%).</li>
+<li>Aggression now increases Eviscerate and Sinister Strike damage by 10/20/30% (was 5/10/15%).</li>
+<li>Hemorrhage now deals 145% weapon damage, or 210% with a dagger, and raises your Rupture and Garrote damage by 40% (was 15%).</li>
+<li>Fixed a bug where Relentless Strikes always behaved as if it had 5/5 points.</li>
+</ul>
+<div class="yours"><b>Vex Galewhisper:</b> Both of your specs gained. Combat's Aggression doubled, and Assassination's Mutilate now rewards keeping poisons up.</div>
+
+<h4>Shaman</h4>
+<h5>Elemental</h5>
+<ul>
+<li>Call of Thunder now also reduces the mana cost of Lightning Bolt and Chain Lightning by 50%.</li>
+<li>Lightning Mastery cooldown reduced from 3 min to 2 min.</li>
+</ul>
+<h5>Enhancement</h5>
+<ul>
+<li>Maelstrom Weapon now grants 1/3/5/7/9% spell hit and increases Lightning Bolt damage by 3/6/9/12/15% per stack.</li>
+</ul>
+<h5>Restoration</h5>
+<ul>
+<li>Riptide cooldown reduced from 12 sec to 8 sec. Each tick now gains 20% of spell power (was 10%), and the first tick lands on cast. Riptide's bonus to Chain Heal is now 50% (was 25%).</li>
+<li>Purification now reduces Healing Wave and Chain Heal cast time by 0.1–0.5 sec. Tidal Focus now reduces healing costs by 2–10% (was 1–5%). Mana Tide Totem restores 25% more.</li>
+</ul>
+<div class="yours"><b>Thorgrim Thunderhorn:</b> Enhancement finally has a reason to weave Lightning Bolt, so hit and spell power on gear matter more than they did.</div>
+
+<h4>Warlock</h4>
+<ul>
+<li>Demon base health and health scaling increased by 25%. Health Funnel healing increased by 25%.</li>
+<li>Fixed a bug where demons dealt 20% more auto attack damage than intended.</li>
+<li>Fixed a bug where Demonic Aegis removed Demon Skin and Demon Armor when entering or leaving an instance.</li>
+<li>Fixed a bug where you lost Demonic Sacrifice on login with a Demonic Pact pet out.</li>
+<li>Fixed a bug where Power Overwhelming could be used outside raids.</li>
+</ul>
+<div class="yours"><b>Malachai Hellbringer:</b> Demonology pets live longer in raids, which matters more than the small melee cut.</div>
+
+<h4>Warrior</h4>
+<h5>Fury</h5>
+<ul>
+<li>Enrage redesigned. Being hit has a 30% chance to grant 2/4/6/8/10% physical damage, and being critically struck always grants 5/10/15/20/25%, for 12 sec.</li>
+<li>Fixed a bug where Enrage granted the wrong bonus after a critical strike.</li>
+</ul>
+<h5>Protection</h5>
+<ul>
+<li>Iron Will is now a 3-point talent that reduces Fear and Stun duration by 5/10/15% (was 5 points for 3–15%).</li>
+</ul>
+<h5>Arms</h5>
+<ul>
+<li>Mortal Strike now deals 150% weapon damage (was 100%).</li>
+<li>Spearing Strike now generates 15 Rage instead of costing it, and its cooldown is reduced from 20 sec to 15 sec.</li>
+</ul>
+<div class="yours"><b>Cassian Ironvow:</b> Iron Will frees 2 talent points in a Protection build. Fury's Enrage now rewards tanking hits, which suits off-tanking.</div>
+</div>
+
+<div data-l="es">
+<h4>Druida</h4>
+<h5>Feral (oso)</h5>
+<ul>
+<li>Natural Reaction ahora da 2/4/6/8/10% de esquiva (antes 1/2/3/4/5%).</li>
+<li>Piel gruesa ahora da 1/2/3 de armadura por nivel (antes 0.66/1.33/2).</li>
+<li>Lacerate ahora hace 20% de daño de arma por acumulación (antes 10%).</li>
+<li>Bajan los multiplicadores de amenaza: Magullar 1.2 (antes 1.75), Lacerate 1.5 directo y 2.3 periódico (antes 3.33), Primal Bite 2.1 (antes 3).</li>
+</ul>
+<div class="yours"><b>Maviand Swiftclaw:</b> El oso aguanta más y Lacerate pega más, pero genera menos amenaza por GCD. Deja que el daño espere un poco al empezar.</div>
+
+<h4>Cazador</h4>
+<ul>
+<li>Disparo Arcano hace un 30% menos de daño aprox. en todos los rangos.</li>
+<li>Marca del cazador ahora da 90 de poder de ataque a distancia en el rango máximo (antes 143).</li>
+<li>Aura de disparo certero ahora da 90 en el rango máximo (antes 100).</li>
+<li>Lobo solitario ahora sube el daño un 15% (antes 20%).</li>
+<li>Descarga ahora tiene 30 s de reutilización.</li>
+<li>Invocar halcón hace un 25% menos de daño aprox.</li>
+<li>Salud base y escalado de salud de mascotas +25%. Aliviar mascota cura 25% más.</li>
+<li>Corregido: las mascotas hacían 20% más de daño de autoataque de lo previsto.</li>
+<li>Las mascotas ahora toman su probabilidad de golpe del golpe a distancia del cazador.</li>
+<li>Corregido: Trampa explosiva fallaba objetivos y no activaba Atrapamiento. Varias trampas explosivas y de escarcha ya pueden estar en un mismo objetivo.</li>
+</ul>
+<div class="yours"><b>Wildheart Stonestride:</b> El gran perdedor de la quincena. Bestias depende más de la mascota, que ahora aguanta más. Supervivencia recupera trampas que funcionan y Atrapamiento.</div>
+
+<h4>Mago</h4>
+<ul>
+<li>La probabilidad de Frío invernal con Descarga de escarcha ahora escala con su tiempo de lanzamiento: 5 acumulaciones tardan lo mismo con cualquier rango.</li>
+<li>Los rangos bajos de Barrera de hielo, Escudo de maná y Resguardos absorben 8–30% más.</li>
+</ul>
+<div class="yours"><b>Pyrolord Cinderspire:</b> Nada para Fuego ni Arcano a nivel 60. Los escudos más fuertes ayudan mientras subes.</div>
+
+<h4>Paladín</h4>
+<h5>Protección</h5>
+<ul>
+<li>Furia justa ahora sube la amenaza un 80% (antes 33%).</li>
+<li>Seal of Fury, Judgement of Fury y Escudo sagrado hacen 18% menos daño aprox. Seal of Fury ahora convierte el 100% de su daño en absorción (antes 50%).</li>
+<li>Furia justa mejorada ahora reduce el daño recibido 4/8/12% (antes 3/6/9%).</li>
+</ul>
+<h5>Reprensión</h5>
+<ul>
+<li>Corregido: Ojo por ojo golpeaba a tu objetivo actual en vez de a quien te atacó.</li>
+<li>Corregido: Sentencias santificadas devolvía demasiado maná con Bendición.</li>
+</ul>
+<h5>Sagrado</h5>
+<ul>
+<li>Choque sagrado +100% de sanación base. Oath of Light ahora suma 600 a Choque sagrado (antes 345) y 350 a Destello de Luz (antes 175), y ya no cuesta maná.</li>
+<li>Infusion of Light ya no tiene cargas: reduce 1 s el lanzamiento de Luz sagrada durante sus 15 s.</li>
+<li>Iluminación ahora devuelve el 70% del coste base (antes 50%). Light's Vigil cuesta 20% menos maná.</li>
+</ul>
+<div class="yours"><b>Jeraziah Dawnhammer:</b> Protección cambia daño por amenaza y mitigación, buen trato para un tanque. Sagrado recibió la mejora más fuerte del periodo, a tener en cuenta si el gremio necesita sanador.</div>
+
+<h4>Sacerdote</h4>
+<h5>Disciplina</h5>
+<ul>
+<li>Penitencia +100% de sanación base.</li>
+<li>Soul Warding ahora reduce un 60% el coste de Palabra de poder: escudo (antes 15%).</li>
+<li>Infusión de poder ahora siempre te afecta a ti y al objetivo, y potencia Palabra de poder: escudo.</li>
+</ul>
+<h5>Sombras</h5>
+<ul>
+<li>Tejido de las Sombras ahora sube el daño de Sombras un 3% por acumulación (antes 2%).</li>
+<li>Tortura mental mejorada ahora suma 18/25% por tick siguiente (antes 10/20%).</li>
+</ul>
+<div class="yours"><b>Seraphina Raytinker:</b> Disciplina ya es una sanadora de raid de verdad. Escudos baratos y Penitencia al doble la hacen el alt que más vale equipar ahora.</div>
+
+<h4>Pícaro</h4>
+<ul>
+<li>Eviscerar +11%. Veneno mortal +35%. Veneno instantáneo +20%. Garrote y Ruptura +18%.</li>
+<li>Mutilar ahora hace 100% de daño de arma (antes 90%) y 50% más a objetivos envenenados (antes 20%).</li>
+<li>Agresión ahora sube Eviscerar y Golpe siniestro 10/20/30% (antes 5/10/15%).</li>
+<li>Hemorragia ahora hace 145% de daño de arma, o 210% con daga, y sube tu Ruptura y Garrote un 40% (antes 15%).</li>
+<li>Corregido: Golpes implacables actuaba siempre como si tuviera 5/5 puntos.</li>
+</ul>
+<div class="yours"><b>Vex Galewhisper:</b> Tus dos especializaciones ganan. Agresión se duplicó en Combate, y Mutilar en Asesinato premia mantener los venenos.</div>
+
+<h4>Chamán</h4>
+<h5>Elemental</h5>
+<ul>
+<li>Llamada del trueno ahora también reduce 50% el maná de Descarga de relámpagos y Cadena de relámpagos.</li>
+<li>Lightning Mastery baja de 3 a 2 min de reutilización.</li>
+</ul>
+<h5>Mejora</h5>
+<ul>
+<li>Arma vorágine ahora da 1/3/5/7/9% de golpe con hechizos y sube Descarga de relámpagos 3/6/9/12/15% por acumulación.</li>
+</ul>
+<h5>Restauración</h5>
+<ul>
+<li>Riptide baja de 12 a 8 s. Cada tick gana 20% del poder con hechizos (antes 10%) y el primero llega al lanzar. Su bono a Sanación en cadena es 50% (antes 25%).</li>
+<li>Purificación reduce 0.1–0.5 s Ola de sanación y Sanación en cadena. Concentración de marea reduce 2–10% el coste de sanar (antes 1–5%). Tótem de marea de maná da 25% más.</li>
+</ul>
+<div class="yours"><b>Thorgrim Thunderhorn:</b> Mejora por fin tiene motivo para intercalar Descarga de relámpagos, así que el golpe y el poder con hechizos en el equipo valen más.</div>
+
+<h4>Brujo</h4>
+<ul>
+<li>Salud base y escalado de salud de los demonios +25%. Cauce de salud cura 25% más.</li>
+<li>Corregido: los demonios hacían 20% más de daño de autoataque de lo previsto.</li>
+<li>Corregido: Demonic Aegis quitaba Piel y Armadura demoníaca al entrar o salir de instancias.</li>
+<li>Corregido: se perdía Sacrificio demoníaco al entrar con una mascota de Demonic Pact.</li>
+<li>Corregido: Power Overwhelming se podía usar fuera de las raids.</li>
+</ul>
+<div class="yours"><b>Malachai Hellbringer:</b> Los demonios de Demonología viven más en raid, y eso pesa más que el pequeño recorte de daño.</div>
+
+<h4>Guerrero</h4>
+<h5>Furia</h5>
+<ul>
+<li>Enfurecer rediseñado: recibir un golpe tiene 30% de probabilidad de dar 2/4/6/8/10% de daño físico, y recibir un crítico siempre da 5/10/15/20/25%, durante 12 s.</li>
+<li>Corregido: Enfurecer daba un bono incorrecto tras recibir un crítico.</li>
+</ul>
+<h5>Protección</h5>
+<ul>
+<li>Voluntad de hierro ahora es un talento de 3 puntos que reduce Miedo y Aturdimiento 5/10/15% (antes 5 puntos para 3–15%).</li>
+</ul>
+<h5>Armas</h5>
+<ul>
+<li>Golpe mortal ahora hace 150% de daño de arma (antes 100%).</li>
+<li>Spearing Strike ahora genera 15 de Ira en vez de costarla, y baja de 20 a 15 s de reutilización.</li>
+</ul>
+<div class="yours"><b>Cassian Ironvow:</b> Voluntad de hierro libera 2 puntos en Protección. El Enfurecer de Furia ahora premia recibir golpes, ideal para tanque secundario.</div>
+</div>
+</div></details>
+
+<details><summary><span data-l="en">Dungeons and Raids</span><span data-l="es">Mazmorras y raids</span></summary><div class="pn-body">
+<div data-l="en">
+<ul>
+<li>All enemies in The Barrow Deeps and Hyjal Summit deal 25% less melee damage (Dec 10).</li>
+<li>Non-boss enemies in both raids have 15% less health (Dec 15), then a further 15% less health and 10% less melee damage (Dec 16).</li>
+<li>Nearly every boss in both raids lost 10–60% health and had its key abilities reduced across three passes. The Wild King lost 60% health and Dreamfall 60% damage. Ravus and Darlissa lost 40% health.</li>
+<li>Well of Sorrow's enrage timer is 60 sec longer.</li>
+<li>Onyxia's health reduced by 33%. Onyxian Lair Guards and Whelps have 30% less health.</li>
+<li>Most raid gear from The Barrow Deeps, Hyjal Summit and Onyxia's Lair received modest stat increases.</li>
+<li>Rend Blackhand, Pyroguard Emberseer and Lord Valthalak in Blackrock Spire are now Elite.</li>
+<li>Completing "The Wild King Must Die" now grants a reward. Players who finished it already can claim it from Rix Xizzix in Booty Bay.</li>
+</ul>
+<div class="dn-note"><b>Analyst's Note:</b> Blizzard said the first bosses hit too hard and asked too much of healers. After three rounds of cuts, a guild in mixed dungeon gear can now make real progress in week one, which is the window the alts need.</div>
+</div>
+<div data-l="es">
+<ul>
+<li>Todos los enemigos de The Barrow Deeps y Hyjal Summit hacen 25% menos daño cuerpo a cuerpo (10 dic).</li>
+<li>Los enemigos que no son jefes en ambas raids tienen 15% menos salud (15 dic), y luego otro 15% menos de salud y 10% menos daño cuerpo a cuerpo (16 dic).</li>
+<li>Casi todos los jefes de ambas raids perdieron entre 10 y 60% de salud y vieron reducidas sus habilidades clave en tres rondas. The Wild King perdió 60% de salud y Dreamfall 60% de daño. Ravus y Darlissa perdieron 40% de salud.</li>
+<li>El temporizador de enfurecer de Well of Sorrow dura 60 s más.</li>
+<li>Onyxia tiene 33% menos salud. Guardias y crías de la Guarida tienen 30% menos salud.</li>
+<li>La mayoría del equipo de The Barrow Deeps, Hyjal Summit y la Guarida de Onyxia mejoró un poco sus atributos.</li>
+<li>Rend Blackhand, Pyroguard Emberseer y Lord Valthalak en Cumbre de Roca Negra ahora son Élite.</li>
+<li>Completar "The Wild King Must Die" ahora da recompensa. Quien ya la hizo puede reclamarla con Rix Xizzix en Bahía del Botín.</li>
+</ul>
+<div class="dn-note"><b>Nota del analista:</b> Blizzard admitió que los primeros jefes pegaban demasiado y exigían mucho a los sanadores. Tras tres rondas de recortes, un gremio con equipo de mazmorra mezclado ya puede avanzar en la primera semana, justo lo que necesitan los alts.</div>
+</div>
+</div></details>
+
+<details><summary><span data-l="en">Professions</span><span data-l="es">Profesiones</span></summary><div class="pn-body">
+<div data-l="en">
+<h4>Alchemy and Herbalism</h4>
+<ul>
+<li>30-minute stat elixirs now last 1 hour. Firewater now lasts 30 min (was 20).</li>
+<li>Flasks now cost 20 of their main herb (was 30) and 6 of their secondary reagent (was 10).</li>
+<li>Most raid elixirs and Major Mana Potion now need 1 fewer herb, and several use Crystal Vials instead of Imbued Vials.</li>
+<li>Damaged Undermine Supply Crate now yields far more raid herbs, can contain Dark Rune and Death Lotus, and no longer contains fish, Devilsaur Leather or Huge Emerald.</li>
+</ul>
+<div class="yours"><b>Seraphina Raytinker:</b> Flask of Distilled Wisdom and Flask of Supreme Power now need 20 Dreamfoil each. Every Dreamfoil she gathers is worth a third more than it was.</div>
+<h4>Trade Authority writs</h4>
+<ul>
+<li>Craftsman's Writs are now one-time quests. Journeyman writs grant 175 reputation (was 75), Expert 225 (was 125) and Artisan 300 (was 200). Expert writs require level 20 and Artisan writs level 35.</li>
+<li>New one-time quests "You're Hired!" (3,000 reputation) and "Special Deliveries" (4,000 reputation) unlock after "Shipping Label". Writs finished since Dec 8 count toward them.</li>
+</ul>
+<h4>Other</h4>
+<ul>
+<li>Enchant Bracer - Lesser Deflection and Enchant Necklace - Deflection now grant +5 Defense (was +2).</li>
+<li>Disenchanting crafted raid items no longer yields Malleable Essence of Nature.</li>
+<li>Schematic: Gyrofreeze Ice Reflector, Pattern: Stormshroud Pants and Pattern: Cenarion Herb Bag are back on their vendors.</li>
+</ul>
+</div>
+<div data-l="es">
+<h4>Alquimia y herboristería</h4>
+<ul>
+<li>Los elixires de atributos de 30 min ahora duran 1 hora. Agua de fuego dura 30 min (antes 20).</li>
+<li>Los frascos ahora cuestan 20 de su hierba principal (antes 30) y 6 del reactivo secundario (antes 10).</li>
+<li>La mayoría de elixires de raid y la Poción de maná excelente piden 1 hierba menos, y varios usan Vial de cristal en vez de Vial imbuido.</li>
+<li>La Caja de suministros dañada de Undermine da muchas más hierbas de raid, puede traer Runa oscura y Loto de muerte, y ya no trae pescado, Cuero de demosaurio ni Esmeralda enorme.</li>
+</ul>
+<div class="yours"><b>Seraphina Raytinker:</b> Frasco de sabiduría destilada y Frasco de poder supremo ahora piden 20 Hojasueño cada uno. Cada Hojasueño que recoja rinde un tercio más que antes.</div>
+<h4>Órdenes de la Trade Authority</h4>
+<ul>
+<li>Las órdenes de artesano ahora son misiones de una sola vez. Oficial da 175 de reputación (antes 75), Experto 225 (antes 125) y Artesano 300 (antes 200). Experto pide nivel 20 y Artesano nivel 35.</li>
+<li>Nuevas misiones únicas "You're Hired!" (3.000 de reputación) y "Special Deliveries" (4.000) tras "Shipping Label". Las órdenes hechas desde el 8 dic cuentan.</li>
+</ul>
+<h4>Otros</h4>
+<ul>
+<li>Encantar brazal: desvío menor y Encantar collar: desvío ahora dan +5 de Defensa (antes +2).</li>
+<li>Desencantar objetos de raid fabricados ya no da Esencia maleable de la Naturaleza.</li>
+<li>Los diseños de Gyrofreeze Ice Reflector, Pantalones Mortaja de tormenta y Bolsa de hierbas Cenarion vuelven a sus vendedores.</li>
+</ul>
+</div>
+</div></details>
+
+<details><summary><span data-l="en">PvP</span><span data-l="es">JcJ</span></summary><div class="pn-body">
+<ul data-l="en"><li>Warsong Gulch flag captures now award 180 honor (was 80).</li></ul>
+<ul data-l="es"><li>Capturar la bandera en Garganta Grito de Guerra ahora da 180 de honor (antes 80).</li></ul>
+</div></details>
+
+<details><summary><span data-l="en">Coming Up</span><span data-l="es">Lo que viene</span></summary><div class="pn-body">
+<div data-l="en">
+<ul>
+<li>Taldramir, a legendary staff for healers, was confirmed on Blizzard's Dec 3 podcast. How to earn it has not been announced.</li>
+<li>More spell power gear for caster levels 15–40, larger bags and better equipment set handling are planned with no date.</li>
+<li>An Arms Warrior rework and a Survival Hunter Lacerating Strikes rework are under discussion, not confirmed.</li>
+<li>Client data lists 72 crafted Tier 1 pieces that use Malleable Essence of Nature. Blizzard has not announced when they arrive.</li>
+</ul>
+</div>
+<div data-l="es">
+<ul>
+<li>Taldramir, un bastón legendario para sanadores, se confirmó en el podcast de Blizzard del 3 dic. Aún no se sabe cómo se obtiene.</li>
+<li>Más equipo con poder con hechizos para lanzadores de nivel 15–40, bolsas más grandes y mejor manejo de conjuntos de equipo están planeados, sin fecha.</li>
+<li>Se habla de rehacer el Guerrero de Armas y los Lacerating Strikes del Cazador de Supervivencia, sin confirmar.</li>
+<li>Los datos del cliente muestran 72 piezas de Tier 1 fabricadas con Esencia maleable de la Naturaleza. Blizzard no ha dicho cuándo llegan.</li>
+</ul>
+</div>
+</div></details>
+
+<p class="src"><span data-l="en">Sources: <a href="https://news.blizzard.com/en-us/article/24315281" target="_blank" rel="noopener">Blizzard's WoW: Forever hotfix post</a> (Dec 3–16), <a href="https://massivelyop.com/2026/12/04/wow-forever-prepares-to-open-up-its-endgame-next-week-with-three-challenging-raids/" target="_blank" rel="noopener">Massively OP</a> on the raid opening, and community roadmap coverage for Coming Up. Read Dec 17, 2026. The "for your nine" lines and Analyst's Notes are this page's reading, not Blizzard's.</span><span data-l="es">Fuentes: <a href="https://news.blizzard.com/en-us/article/24315281" target="_blank" rel="noopener">publicación de hotfixes de WoW: Forever</a> (3–16 dic), <a href="https://massivelyop.com/2026/12/04/wow-forever-prepares-to-open-up-its-endgame-next-week-with-three-challenging-raids/" target="_blank" rel="noopener">Massively OP</a> sobre la apertura de raids, y cobertura de la hoja de ruta para Lo que viene. Leído el 17 dic 2026. Las líneas para tus nueve y las notas del analista son lectura de esta página, no de Blizzard.</span></p>
+</div>
+</section>

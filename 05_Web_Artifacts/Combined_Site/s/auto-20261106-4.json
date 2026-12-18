@@ -1,0 +1,17 @@
+{
+  "added": 1794401537470,
+  "auto": true,
+  "b": true,
+  "cls": "Warlock",
+  "conf": "off",
+  "date": "2026-11-06",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Voidwalker",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfixes Nov 6",
+  "src_es": "Hotfixes del 6 nov",
+  "text": "Voidwalker base Health raised by about 40 at every level.",
+  "text_es": "La vida base del Voidwalker sube como 40 puntos en todos los niveles."
+}

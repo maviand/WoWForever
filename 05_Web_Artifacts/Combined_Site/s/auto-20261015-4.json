@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Racial",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 0,
+  "kind": "buff",
+  "name": "Cultivation",
+  "row": null,
+  "spec": "Tauren",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Cooldown 60 min → 15 min.",
+  "text_es": "Cooldown 60 min → 15 min."
+}

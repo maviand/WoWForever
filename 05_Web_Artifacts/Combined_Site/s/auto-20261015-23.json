@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": true,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Faerie Fire",
+  "row": null,
+  "spec": "Feral",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Now generates threat in Bear and Dire Bear Form instead of pulling at 0 threat; only one Faerie Fire per target.",
+  "text_es": "Ahora genera amenaza en Bear y Dire Bear Form en vez de pullear con 0 amenaza; solo un Faerie Fire por objetivo."
+}

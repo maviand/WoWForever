@@ -1,0 +1,17 @@
+{
+  "added": 1795006222767,
+  "auto": true,
+  "b": false,
+  "cls": "All",
+  "conf": "off",
+  "date": "2026-11-17",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Whiteout Staff",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfixes Nov 17",
+  "src_es": "Hotfixes del 17 nov",
+  "text": "Whiteout Staff now matches Crackling Staff: 25 Stamina, 25 Intellect and 74 Spell Power.",
+  "text_es": "Whiteout Staff ahora iguala a Crackling Staff: 25 Aguante, 25 Intelecto y 74 Poder con hechizos."
+}

@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": true,
+  "cls": "Paladin",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 0,
+  "kind": "nerf",
+  "name": "Seal of Fury Rank 3",
+  "row": null,
+  "spec": "Protection",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Trainable at level 25 → 26.",
+  "text_es": "Se entrena a nivel 25 → 26."
+}

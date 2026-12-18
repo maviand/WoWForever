@@ -1,0 +1,17 @@
+{
+ "added": 1795622400000,
+ "auto": true,
+ "b": false,
+ "cls": "Druid",
+ "conf": "off",
+ "date": "2026-11-25",
+ "impact": 2,
+ "kind": "buff",
+ "name": "Moonkin Form",
+ "row": null,
+ "spec": "Balance",
+ "src": "Hotfixes Nov 25",
+ "src_es": "Hotfixes del 25 nov",
+ "text": "Moonkin Form now also raises Arcane and Nature damage by 10%.",
+ "text_es": "Forma de lechúcico lunar ahora también sube 10% el daño Arcano y de Naturaleza."
+}

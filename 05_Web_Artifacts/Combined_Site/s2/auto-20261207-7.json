@@ -1,0 +1,17 @@
+{
+ "added": 1796659200000,
+ "auto": true,
+ "b": false,
+ "cls": "Rogue",
+ "conf": "off",
+ "date": "2026-12-07",
+ "impact": 1,
+ "kind": "buff",
+ "name": "Aggression",
+ "row": null,
+ "spec": "Combat",
+ "src": "Hotfixes Dec 7",
+ "src_es": "Hotfixes del 7 dic",
+ "text": "Aggression now raises Eviscerate and Sinister Strike damage by 10/20/30% (was 5/10/15%).",
+ "text_es": "Agresión ahora sube el daño de Eviscerar y Golpe siniestro 10/20/30% (antes 5/10/15%)."
+}

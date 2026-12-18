@@ -1,0 +1,17 @@
+{
+  "added": 1791407603251,
+  "auto": true,
+  "b": true,
+  "cls": "Warlock",
+  "conf": "off",
+  "date": "2026-10-01",
+  "impact": -1,
+  "kind": "fix",
+  "name": "Drain Soul",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 1",
+  "src_es": "Notas de desarrollo 1 oct",
+  "text": "Now interrupted if you start casting another spell.",
+  "text_es": "Ahora se interrumpe si empiezas a lanzar otro hechizo."
+}

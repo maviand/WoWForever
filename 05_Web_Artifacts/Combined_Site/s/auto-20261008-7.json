@@ -1,0 +1,17 @@
+{
+  "added": 1791982375342,
+  "auto": true,
+  "b": true,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-10-08",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Thorns",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 8",
+  "src_es": "Notas de desarrollo 8 oct",
+  "text": "Base damage restored to Vanilla values; spell power ratio 13.3% → 6%.",
+  "text_es": "El daño base vuelve a los valores de Vanilla; proporción de poder con hechizos 13.3% → 6%."
+}

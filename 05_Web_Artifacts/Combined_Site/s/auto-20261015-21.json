@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": true,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 1,
+  "kind": "fix",
+  "name": "Rejuvenation",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "High ranks no longer block other Druids from putting their Rejuvenation on the same target.",
+  "text_es": "Los rangos altos ya no impiden que otros Druidas pongan su Rejuvenation en el mismo objetivo."
+}

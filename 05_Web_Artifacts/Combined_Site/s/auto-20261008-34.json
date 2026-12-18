@@ -1,0 +1,17 @@
+{
+  "added": 1791982375342,
+  "auto": true,
+  "b": true,
+  "cls": "Shaman",
+  "conf": "off",
+  "date": "2026-10-08",
+  "impact": 0,
+  "kind": "fix",
+  "name": "Flametongue Totem",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 8",
+  "src_es": "Notas de desarrollo 8 oct",
+  "text": "Now uses the target's attack speed when they are shapeshifted.",
+  "text_es": "Ahora usa la velocidad de ataque del objetivo cuando está en forma animal."
+}

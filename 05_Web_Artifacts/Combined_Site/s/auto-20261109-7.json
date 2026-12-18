@@ -1,0 +1,17 @@
+{
+  "added": 1794401537470,
+  "auto": true,
+  "b": true,
+  "cls": "Priest",
+  "conf": "off",
+  "date": "2026-11-09",
+  "impact": 1,
+  "kind": "fix",
+  "name": "Shadowform",
+  "row": null,
+  "spec": "Shadow",
+  "src": "Hotfixes Nov 9",
+  "src_es": "Hotfixes del 9 nov",
+  "text": "Casting Fear Ward no longer breaks Shadowform.",
+  "text_es": "Usar Fear Ward ya no te saca de Shadowform."
+}

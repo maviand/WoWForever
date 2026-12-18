@@ -1,0 +1,17 @@
+{
+  "added": 1791407603251,
+  "auto": true,
+  "b": true,
+  "cls": "Warrior",
+  "conf": "off",
+  "date": "2026-10-01",
+  "impact": 2,
+  "kind": "new",
+  "name": "Critical strike Rage",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 1",
+  "src_es": "Notas de desarrollo 1 oct",
+  "text": "Crits with basic attacks now generate extra Rage; the bonus is raised 75% → 100% increased Rage.",
+  "text_es": "Los críticos con ataques básicos ahora generan Ira extra; el bono sube de 75% → 100% más Ira."
+}

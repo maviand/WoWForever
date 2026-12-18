@@ -1,0 +1,17 @@
+{
+  "added": 1791407603251,
+  "auto": true,
+  "b": false,
+  "cls": "Warrior",
+  "conf": "off",
+  "date": "2026-10-01",
+  "impact": -1,
+  "kind": "removed",
+  "name": "Toughness",
+  "row": null,
+  "spec": "Protection",
+  "src": "Dev notes Oct 1",
+  "src_es": "Notas de desarrollo 1 oct",
+  "text": "Talent removed from the Protection tree.",
+  "text_es": "Talento eliminado del árbol de Protección."
+}

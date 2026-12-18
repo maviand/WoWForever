@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Paladin",
+  "conf": "one",
+  "date": "2026-10-30",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Redoubt",
+  "row": null,
+  "spec": "Protection",
+  "src": "Datamined Oct 30",
+  "src_es": "Datamineo 30 oct",
+  "text": "Datamined: max block chance 20% → 30%, undoing the Oct 1 nerf.",
+  "text_es": "Datamineado: probabilidad máx de bloqueo 20% → 30%, deshaciendo el nerf del 1 oct."
+}

@@ -1,0 +1,17 @@
+{
+  "added": 1794401537470,
+  "auto": true,
+  "b": true,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-11-09",
+  "impact": 0,
+  "kind": "fix",
+  "name": "Feral Charge (Cat)",
+  "row": null,
+  "spec": "Feral",
+  "src": "Hotfixes Nov 9",
+  "src_es": "Hotfixes del 9 nov",
+  "text": "Feral Charge in Cat Form now puts you in combat immediately.",
+  "text_es": "Feral Charge en Cat Form ahora te mete en combate de una vez."
+}

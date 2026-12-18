@@ -1,0 +1,17 @@
+{
+  "added": 1791407603251,
+  "auto": true,
+  "b": true,
+  "cls": "Racial",
+  "conf": "off",
+  "date": "2026-10-01",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Eureka",
+  "row": null,
+  "spec": "Gnome",
+  "src": "Dev notes Oct 1",
+  "src_es": "Notas de desarrollo 1 oct",
+  "text": "No longer benefits periodic effects at all; channeled spells still count.",
+  "text_es": "Ya no beneficia en nada a los efectos periódicos; los hechizos canalizados todavía cuentan."
+}

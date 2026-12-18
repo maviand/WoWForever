@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Rogue",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": -1,
+  "kind": "rework",
+  "name": "Relentless Strikes",
+  "row": 5,
+  "spec": "Assassination",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Moves from row 3 to row 5; 1 point → 5 points for 4–20% per combo point to restore 25 Energy.",
+  "text_es": "Pasa de la fila 3 a la 5; 1 punto → 5 puntos por 4–20% por punto de combo de devolver 25 de Energía."
+}

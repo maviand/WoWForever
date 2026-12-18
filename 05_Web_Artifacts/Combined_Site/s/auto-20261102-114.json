@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Rogue",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Combat row reshuffle",
+  "row": null,
+  "spec": "Combat",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Improved Sprint 3 → 2; Weapon Expertise and Aggression 6 → 4; Dual Wield Specialization 4 → 5.",
+  "text_es": "Improved Sprint 3 → 2; Weapon Expertise y Aggression 6 → 4; Dual Wield Specialization 4 → 5."
+}

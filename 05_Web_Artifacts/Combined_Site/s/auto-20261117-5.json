@@ -1,0 +1,17 @@
+{
+  "added": 1795006222767,
+  "auto": true,
+  "b": true,
+  "cls": "Racial",
+  "conf": "off",
+  "date": "2026-11-17",
+  "impact": 0,
+  "kind": "fix",
+  "name": "Cultivation",
+  "row": null,
+  "spec": "Tauren",
+  "src": "Hotfixes Nov 17",
+  "src_es": "Hotfixes del 17 nov",
+  "text": "Cultivation now works when gathering Mageroyal.",
+  "text_es": "Cultivation ahora funciona al recoger Mageroyal."
+}

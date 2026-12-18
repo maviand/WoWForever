@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": -1,
+  "kind": "fix",
+  "name": "Insect Swarm",
+  "row": null,
+  "spec": "Balance",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Multiple Insect Swarms on a target no longer stack the hit chance reduction.",
+  "text_es": "Varios Insect Swarm en un objetivo ya no apilan la reducción de hit."
+}

@@ -1,0 +1,17 @@
+{
+  "added": 1795006222767,
+  "auto": true,
+  "b": false,
+  "cls": "All",
+  "conf": "off",
+  "date": "2026-11-16",
+  "impact": 0,
+  "kind": "fix",
+  "name": "Formula: Enchant Boots - Speed",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfixes Nov 16",
+  "src_es": "Hotfixes del 16 nov",
+  "text": "Formula: Enchant Boots - Speed from reputation is now bind-on-pickup.",
+  "text_es": "Formula: Enchant Boots - Speed de reputación ahora se liga al recogerla."
+}

@@ -1,0 +1,17 @@
+{
+  "added": 1791407603251,
+  "auto": true,
+  "b": false,
+  "cls": "Warrior",
+  "conf": "off",
+  "date": "2026-10-01",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Protection row reshuffle",
+  "row": null,
+  "spec": "Protection",
+  "src": "Dev notes Oct 1",
+  "src_es": "Notas de desarrollo 1 oct",
+  "text": "Anticipation row 1 → 2; Improved Bloodrage 2 → 1; Improved Revenge 3 → 2; Improved Disarm 4 → 3; Improved Shield Bash 5 → 4.",
+  "text_es": "Anticipation fila 1 → 2; Improved Bloodrage 2 → 1; Improved Revenge 3 → 2; Improved Disarm 4 → 3; Improved Shield Bash 5 → 4."
+}

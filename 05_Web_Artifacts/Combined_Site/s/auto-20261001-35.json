@@ -1,0 +1,17 @@
+{
+  "added": 1791407603251,
+  "auto": true,
+  "b": false,
+  "cls": "Warrior",
+  "conf": "off",
+  "date": "2026-10-01",
+  "impact": -2,
+  "kind": "nerf",
+  "name": "Dual Wield Specialization",
+  "row": null,
+  "spec": "Fury",
+  "src": "Dev notes Oct 1",
+  "src_es": "Notas de desarrollo 1 oct",
+  "text": "Loses its 20–100% off-hand Rage bonus and off-hand hit; a bug giving its hit to both weapons is fixed.",
+  "text_es": "Pierde su bono de 20–100% de Ira de la mano izquierda y el golpe extra de esa mano; se corrige un error que daba golpe a ambas armas."
+}

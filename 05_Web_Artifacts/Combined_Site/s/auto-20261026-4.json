@@ -1,0 +1,17 @@
+{
+  "added": 1793192640667,
+  "auto": true,
+  "b": false,
+  "cls": "Racial",
+  "conf": "off",
+  "date": "2026-10-26",
+  "impact": 2,
+  "kind": "new",
+  "name": "Artisan's Precision",
+  "row": null,
+  "spec": "Dwarf",
+  "src": "Dev notes Oct 26",
+  "src_es": "Notas de desarrollo 26 oct",
+  "text": "New racial replacing Earth Fury: +1% hit chance with spells and attacks.",
+  "text_es": "Racial nueva que reemplaza Earth Fury: +1% de hit con hechizos y ataques."
+}

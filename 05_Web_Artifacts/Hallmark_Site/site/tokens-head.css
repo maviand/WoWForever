@@ -1,0 +1,57 @@
+/* Hallmark · shape: app screen · genre: atmospheric · theme: custom · idea: "a character window carved from stone: grey stone frames with gold inlay around dark leather panels" · vibe: "carved stone, gold inlay, dark leather" · redesign: full
+ * nav: site bar (wordmark to the hub, a Pages menu of both groups, the page's own section links) · signature: per page · states: synced, this device only
+ * paper: dark leather #15110C · frame: stone #5A5248 with gold inlay #A3864A · accent: title gold #F0C64E, action red #7A1010 · faces: Cinzel Decorative titles, Cinzel headings, Alegreya text
+ * axes: dark/roman-serif/chromatic-gold · posture: full-palette · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: S, frames are heavy so panels are few and large; rows inside them stay plain */
+/* Hallmark · note · chosen by the user from three sketched directions (stone and gold) on 2026-12-02; no Blizzard logo, font or asset is used */
+/* Hallmark · note · the nine class colours are tokens (--cls-*) and mark swatches only */
+
+/* ---------- tokens: dark leather in stone (default); parchment in stone is the light colourway ---------- */
+:root {
+  color-scheme: dark;
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px;
+  --text-xs: 0.8125rem; --text-sm: 0.9375rem; --text-md: 1.0625rem; --text-lg: 1.25rem; --text-xl: 1.5rem; --text-2xl: 1.8rem; --text-3xl: 2.16rem; --text-4xl: 2.6rem; --text-5xl: 3.1rem;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --container: 1200px; --gutter: 40px;
+  --color-paper: #15110C; --color-paper-2: #1F1812; --color-paper-3: #2A2119; --color-well: #0B0806;
+  --color-ink: #E4D8BC; --color-ink-2: #CDBF9F; --color-muted: #A39478;
+  --color-stone: #5A5248; --color-stone-dark: #2A251F; --color-stone-light: #8A7A5C;
+  --color-gold: #C9A64A; --color-gold-deep: #A3864A; --color-heading: #F0C64E;
+  --color-rule: rgb(163 134 74 / 0.28); --color-rule-2: rgb(163 134 74 / 0.5);
+  --color-accent: #7A1010; --color-accent-hi: #9A1A14; --color-accent-ink: #F0C64E; --color-focus: #F0C64E;
+  --color-progress: #2F7D1E; --color-progress-hi: #4FA032;
+  --color-ok: #6FCB4E; --color-warn: #E8A33A; --color-bad: #E0584A; --color-info: #6FA8E8;
+  --color-glow: #2A2119;
+  --heat-1: #1E3A12; --heat-2: #2F5A18; --heat-3: #2F7D1E; --heat-4: #4FA032; --heat-5: #F0C64E; --heat-6: #FFE9A8;
+  --scrim: #15110C;
+  --font-display: "Cinzel Decorative", "Cinzel", "Trajan Pro", Georgia, serif;
+  --font-head: "Cinzel", "Trajan Pro", Georgia, serif;
+  --font-body: "Alegreya", "Palatino Linotype", Palatino, Georgia, serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+  --radius-card: 3px; --radius-well: 2px; --radius-pill: 3px;
+  --shade-70: rgb(0 0 0 / 0.7); --shade-55: rgb(0 0 0 / 0.55); --shade-45: rgb(0 0 0 / 0.45); --shade-30: rgb(0 0 0 / 0.3); --lift-08: rgb(255 255 255 / 0.08); --lift-15: rgb(255 255 255 / 0.15);
+  --shadow-card: 0 18px 40px -18px var(--shade-70);
+  /* the parchment (light) colourway: parchment inside the same stone */
+  --parch-paper: #CBB98F; --parch-paper-2: #E7D3A6; --parch-paper-3: #DCC593; --parch-well: #F3E6C6;
+  --parch-ink: #2B1D0E; --parch-ink-2: #3A2410; --parch-muted: #5E4528;
+  --parch-gold-deep: #8A6534; --parch-heading: #6A1C0A;
+  --parch-rule: rgb(90 60 30 / 0.28); --parch-rule-2: rgb(90 60 30 / 0.5);
+  --parch-focus: #6A1C0A; --parch-ok: #2F6B1E; --parch-warn: #8A4E06; --parch-bad: #8E2318; --parch-info: #24508A; --parch-glow: #E7D3A6;
+  /* the nine class colours: the game's own identifiers, used only on swatches */
+  --cls-mage: #3FC7EB; --cls-druid: #FF7D0A; --cls-warrior: #C79C6E; --cls-hunter: #ABD473; --cls-shaman: #0070DE; --cls-paladin: #F58CBA; --cls-priest: #D9D9D9; --cls-rogue: #FFF569; --cls-warlock: #8788EE;
+  /* legacy names the page scripts still read */
+  --void: var(--color-paper); --deep: var(--color-well); --panel: var(--color-paper-2); --panel2: var(--color-paper-3);
+  --line: var(--color-rule); --line2: var(--color-rule-2); --text: var(--color-ink); --text2: var(--color-ink-2); --muted: var(--color-muted);
+  --gold: var(--color-heading); --goldfill: var(--color-gold); --azure: var(--color-info); --sky: var(--color-info);
+  --ok: var(--color-ok); --warn: var(--color-warn); --bad: var(--color-bad); --wash: rgb(163 134 74 / 0.08);
+  --sans: var(--font-body); --mono: var(--font-mono);
+}
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]):not([data-ff="dark"]) {
+    color-scheme: light; --color-paper: var(--parch-paper); --color-paper-2: var(--parch-paper-2); --color-paper-3: var(--parch-paper-3); --color-well: var(--parch-well); --color-ink: var(--parch-ink); --color-ink-2: var(--parch-ink-2); --color-muted: var(--parch-muted); --color-gold-deep: var(--parch-gold-deep); --color-heading: var(--parch-heading); --color-rule: var(--parch-rule); --color-rule-2: var(--parch-rule-2); --color-focus: var(--parch-focus); --color-ok: var(--parch-ok); --color-warn: var(--parch-warn); --color-bad: var(--parch-bad); --color-info: var(--parch-info); --color-glow: var(--parch-glow); --scrim: var(--parch-paper); --wash: var(--parch-rule);
+  }
+}
+:root[data-theme="light"], :root[data-ff="light"] {
+  color-scheme: light; --color-paper: var(--parch-paper); --color-paper-2: var(--parch-paper-2); --color-paper-3: var(--parch-paper-3); --color-well: var(--parch-well); --color-ink: var(--parch-ink); --color-ink-2: var(--parch-ink-2); --color-muted: var(--parch-muted); --color-gold-deep: var(--parch-gold-deep); --color-heading: var(--parch-heading); --color-rule: var(--parch-rule); --color-rule-2: var(--parch-rule-2); --color-focus: var(--parch-focus); --color-ok: var(--parch-ok); --color-warn: var(--parch-warn); --color-bad: var(--parch-bad); --color-info: var(--parch-info); --color-glow: var(--parch-glow); --scrim: var(--parch-paper); --wash: var(--parch-rule);
+}
+:root[data-theme="dark"], :root[data-ff="dark"] { color-scheme: dark; }

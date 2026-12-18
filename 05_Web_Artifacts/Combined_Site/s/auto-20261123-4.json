@@ -1,0 +1,17 @@
+{
+  "added": 1796064000000,
+  "auto": true,
+  "b": true,
+  "cls": "Priest",
+  "conf": "off",
+  "date": "2026-11-23",
+  "impact": 1,
+  "kind": "fix",
+  "name": "Chastise",
+  "row": null,
+  "spec": "Shadow",
+  "src": "Hotfixes Nov 23",
+  "src_es": "Hotfixes del 23 nov",
+  "text": "Chastise can now be used in Shadowform.",
+  "text_es": "Chastise ahora se puede usar en Shadowform."
+}

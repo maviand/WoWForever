@@ -1,0 +1,17 @@
+{
+  "added": 1791982375342,
+  "auto": true,
+  "b": false,
+  "cls": "Paladin",
+  "conf": "off",
+  "date": "2026-10-08",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Reckoning",
+  "row": null,
+  "spec": "Protection",
+  "src": "Dev notes Oct 8",
+  "src_es": "Notas de desarrollo 8 oct",
+  "text": "Reckoning now has a 1.5 sec cooldown on how often it can trigger.",
+  "text_es": "Reckoning ahora tiene un tiempo de reutilización interno de 1.5 seg."
+}

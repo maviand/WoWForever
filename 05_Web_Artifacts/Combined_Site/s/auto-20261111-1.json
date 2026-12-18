@@ -1,0 +1,17 @@
+{
+  "added": 1795006222767,
+  "auto": true,
+  "b": false,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-11-11",
+  "impact": 1,
+  "kind": "fix",
+  "name": "Rend and Tear",
+  "row": null,
+  "spec": "Feral",
+  "src": "Hotfixes Nov 11",
+  "src_es": "Hotfixes del 11 nov",
+  "text": "Rend and Tear now also works on the Pounce bleed.",
+  "text_es": "Rend and Tear ahora también funciona con el sangrado de Pounce."
+}

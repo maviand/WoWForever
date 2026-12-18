@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": true,
+  "cls": "Warlock",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 1,
+  "kind": "fix",
+  "name": "Bane of Agony",
+  "row": null,
+  "spec": "Affliction",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Its damage now updates dynamically while it ticks.",
+  "text_es": "Su daño ahora se actualiza en vivo mientras pega."
+}

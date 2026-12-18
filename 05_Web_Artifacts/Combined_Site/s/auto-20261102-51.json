@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Mage",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 2,
+  "kind": "buff",
+  "name": "Ice Barrier",
+  "row": null,
+  "spec": "Frost",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "On cast, Frost damage +3% → +15% for 1 min; extra bonus while the shield holds 3% → 5%.",
+  "text_es": "Al lanzarlo, daño de Frost +3% → +15% por 1 min; el bono extra mientras dura el escudo 3% → 5%."
+}

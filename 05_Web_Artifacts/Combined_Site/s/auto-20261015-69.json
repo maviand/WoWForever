@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Paladin",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 1,
+  "kind": "rework",
+  "name": "Reckoning",
+  "row": null,
+  "spec": "Protection",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Each trigger adds a charge (max 4); your next swing spends them all for one extra attack each.",
+  "text_es": "Cada activación suma una carga (máx 4); tu próximo golpe las gasta todas, un ataque extra por carga."
+}

@@ -1,0 +1,17 @@
+{
+ "added": 1796140800000,
+ "auto": true,
+ "b": false,
+ "cls": "Mage",
+ "conf": "off",
+ "date": "2026-12-01",
+ "impact": -1,
+ "kind": "nerf",
+ "name": "Frigid Power",
+ "row": null,
+ "spec": "Frost",
+ "src": "Hotfixes Dec 1",
+ "src_es": "Hotfixes del 1 dic",
+ "text": "Frigid Power is now a Magic effect and can be dispelled.",
+ "text_es": "Frigid Power ahora es un efecto Mágico y se puede disipar."
+}

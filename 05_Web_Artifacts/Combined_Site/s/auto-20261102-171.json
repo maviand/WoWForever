@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": true,
+  "cls": "All",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 0,
+  "kind": "fix",
+  "name": "Throw",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Windup is now a fixed 0.5 sec instead of the thrown weapon's attack speed.",
+  "text_es": "La preparación ahora es fija de 0.5 seg en vez de la velocidad del arma arrojadiza."
+}

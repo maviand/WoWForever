@@ -1,0 +1,17 @@
+{
+  "added": 1791407603251,
+  "auto": true,
+  "b": false,
+  "cls": "Warrior",
+  "conf": "off",
+  "date": "2026-10-01",
+  "impact": 1,
+  "kind": "rework",
+  "name": "Booming Voice",
+  "row": null,
+  "spec": "Fury",
+  "src": "Dev notes Oct 1",
+  "src_es": "Notas de desarrollo 1 oct",
+  "text": "Now +10/20/30/40/50% Shout area of effect and −5/10/15/20/25% Shout Rage cost.",
+  "text_es": "Ahora +10/20/30/40/50% de área de los gritos y −5/10/15/20/25% de costo de Ira de los gritos."
+}

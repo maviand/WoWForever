@@ -1,0 +1,17 @@
+{
+ "added": 1796659200000,
+ "auto": true,
+ "b": false,
+ "cls": "Rogue",
+ "conf": "off",
+ "date": "2026-12-07",
+ "impact": 2,
+ "kind": "buff",
+ "name": "Eviscerate · Poisons · Bleeds",
+ "row": null,
+ "spec": "All",
+ "src": "Hotfixes Dec 7",
+ "src_es": "Hotfixes del 7 dic",
+ "text": "Eviscerate +11%, Deadly Poison +35%, Instant Poison +20%, Garrote and Rupture +18%.",
+ "text_es": "Eviscerar +11%, Veneno mortal +35%, Veneno instantáneo +20%, Garrote y Ruptura +18%."
+}

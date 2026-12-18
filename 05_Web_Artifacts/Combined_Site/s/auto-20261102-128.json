@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Rogue",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Hemorrhage",
+  "row": null,
+  "spec": "Subtlety",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Now boosts Rupture and Garrote damage by 15% (was Rupture only).",
+  "text_es": "Ahora sube 15% el daño de Rupture y Garrote (antes solo Rupture)."
+}

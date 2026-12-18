@@ -1,0 +1,17 @@
+{
+  "added": 1794401537470,
+  "auto": true,
+  "b": false,
+  "cls": "Priest",
+  "conf": "off",
+  "date": "2026-11-10",
+  "impact": 0,
+  "kind": "fix",
+  "name": "Holy Nova",
+  "row": null,
+  "spec": "Holy",
+  "src": "Hotfixes Nov 10",
+  "src_es": "Hotfixes del 10 nov",
+  "text": "Holy Nova now unlearns correctly when you remove the talent.",
+  "text_es": "Holy Nova ahora se desaprende bien cuando quitas el talento."
+}

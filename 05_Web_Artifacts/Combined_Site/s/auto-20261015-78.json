@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Priest",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 1,
+  "kind": "rework",
+  "name": "Power in Light",
+  "row": null,
+  "spec": "Discipline",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Increases Smite and Penance against targets with Holy Fire or Shadow Word: Pain.",
+  "text_es": "Aumenta Smite y Penance contra objetivos con Holy Fire o Shadow Word: Pain."
+}

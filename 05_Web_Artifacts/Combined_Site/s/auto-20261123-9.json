@@ -1,0 +1,17 @@
+{
+  "added": 1796064000000,
+  "auto": true,
+  "b": true,
+  "cls": "All",
+  "conf": "off",
+  "date": "2026-11-23",
+  "impact": -1,
+  "kind": "fix",
+  "name": "Weapon procs",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfixes Nov 23",
+  "src_es": "Hotfixes del 23 nov",
+  "text": "Some abilities no longer cause more weapon procs than intended.",
+  "text_es": "Algunas habilidades ya no causan más procs de arma de lo previsto."
+}

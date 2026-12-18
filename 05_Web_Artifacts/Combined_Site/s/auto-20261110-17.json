@@ -1,0 +1,17 @@
+{
+  "added": 1794401537470,
+  "auto": true,
+  "b": false,
+  "cls": "Warlock",
+  "conf": "off",
+  "date": "2026-11-10",
+  "impact": -2,
+  "kind": "nerf",
+  "name": "Wrack",
+  "row": null,
+  "spec": "Affliction",
+  "src": "Hotfixes Nov 10",
+  "src_es": "Hotfixes del 10 nov",
+  "text": "Wrack damage reduced by 30% and it no longer increases periodic damage on the target.",
+  "text_es": "El daño de Wrack baja un 30% y ya no aumenta el daño periódico en el objetivo."
+}

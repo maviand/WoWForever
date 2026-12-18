@@ -1,0 +1,77 @@
+<title>WoW Forever Resources</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Marcellus&display=swap">
+<style>/*@SITE*/
+/* Hallmark · page: hub · shape: Index-First · hero: Stage, the nine portraits as the signature · nav: wordmark and two anchors · footer: a plain line */
+.hero { padding-block: var(--space-2xl) var(--space-xl); }
+.hero h1 { font-size: clamp(2.4rem, 1.2rem + 4.4vw, 4.2rem); max-width: 16ch; }
+.hero .lede { margin-top: var(--space-md); color: var(--color-ink-2); font-size: var(--text-lg); max-width: 46ch; }
+.hero .actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-lg); }
+.hero .btn { min-height: 48px; padding: 0 var(--space-lg); font-size: var(--text-md); }
+.party { list-style: none; margin: var(--space-xl) 0 0; padding: 0; display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); gap: var(--space-xs); align-items: end; }
+.party a { display: grid; gap: var(--space-xs); text-decoration: none; border-radius: var(--radius-well); padding-bottom: var(--space-xs); transition: background-color var(--dur-short) var(--ease-out); }
+.party a:hover { background: radial-gradient(closest-side, var(--color-paper-3), transparent); }
+.party img { filter: drop-shadow(0 12px 18px var(--shade-70)); width: 100%; aspect-ratio: 5 / 7; object-fit: contain; object-position: 50% 100%; transition: transform var(--dur-long) var(--ease-out); }
+.party a:hover img { transform: translateY(-4px); }
+.party .who { display: grid; justify-items: center; text-align: center; gap: 0; padding-inline: var(--space-3xs); }
+.party .who b { font-weight: 500; font-size: var(--text-sm); line-height: 1.25; }
+.party .who span { display: inline-flex; align-items: center; gap: var(--space-xs); font-size: var(--text-xs); color: var(--color-muted); }
+@media (max-width: 60rem) { .party { grid-template-columns: repeat(9, 132px); overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: var(--space-xs); } .party li { scroll-snap-align: start; } }
+.group { padding-block: var(--space-xl) 0; display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--space-xl); }
+.group h2 { font-size: var(--text-4xl); }
+.group .gl p { margin-top: var(--space-sm); color: var(--color-muted); max-width: 32ch; }
+@media (max-width: 52rem) { .group { grid-template-columns: minmax(0, 1fr); gap: var(--space-lg); } }
+.idx { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--color-gold-deep); }
+.idx a { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr) auto; gap: var(--space-lg); align-items: baseline; padding: 20px var(--space-xs); border-bottom: 1px solid var(--color-rule); text-decoration: none; transition: background-color var(--dur-short) var(--ease-out); }
+.idx a:hover { background: var(--color-paper-2); }
+.idx-name { font-family: var(--font-body); color: var(--color-heading); font-size: var(--text-xl); line-height: 1.2; }
+.idx-line { color: var(--color-ink-2); }
+.idx-go { font-size: var(--text-sm); color: var(--color-muted); }
+.idx a:hover .idx-go { color: var(--color-ink); text-decoration: underline; }
+@media (max-width: 40rem) { .idx a { grid-template-columns: minmax(0, 1fr) auto; } .idx-line { grid-column: 1 / -1; grid-row: 2; } }
+</style>
+
+<header class="site"><div class="site-in wrap">
+  <a class="mark" href="#top">WoW Forever</a>
+  <nav class="sec" aria-label="Sections"><a href="#tools">Roster and planning</a><a href="#fogata">La Fogata</a></nav>
+</div></header>
+
+<main class="wrap" id="top">
+  <section class="hero" aria-labelledby="h">
+    <h1 id="h">Nine characters, one guild, every page.</h1>
+    <p class="lede">The roster, the planners and La Fogata’s guild pages, in one place.</p>
+    <div class="actions">
+      <a class="btn primary" href="@URL:roster@" target="_blank" rel="noopener">Open the roster</a>
+      <a class="btn" href="#fogata">La Fogata pages</a>
+    </div>
+    <ul class="party" aria-label="The nine characters">
+      <li><a href="@URL:roster@" target="_blank" rel="noopener"><img src="img/mage.webp" width="480" height="672" alt="Gnome mage in violet robes holding a flame" loading="eager"><span class="who"><b>Pyrolord</b><span><i class="swatch" style="--c:var(--cls-mage)"></i>Mage</span></span></a></li>
+      <li><a href="@URL:roster@" target="_blank" rel="noopener"><img src="img/druid.webp" width="480" height="640" alt="Night elf druid" loading="eager"><span class="who"><b>Maviand</b><span><i class="swatch" style="--c:var(--cls-druid)"></i>Druid</span></span></a></li>
+      <li><a href="@URL:roster@" target="_blank" rel="noopener"><img src="img/warrior.webp" width="480" height="666" alt="Human warrior" loading="eager"><span class="who"><b>Legionaire</b><span><i class="swatch" style="--c:var(--cls-warrior)"></i>Warrior</span></span></a></li>
+      <li><a href="@URL:roster@" target="_blank" rel="noopener"><img src="img/hunter.webp" width="480" height="624" alt="Night elf hunter" loading="eager"><span class="who"><b>Wildheart</b><span><i class="swatch" style="--c:var(--cls-hunter)"></i>Hunter</span></span></a></li>
+      <li><a href="@URL:roster@" target="_blank" rel="noopener"><img src="img/shaman.webp" width="480" height="599" alt="Dwarf shaman" loading="eager"><span class="who"><b>Thorgrim</b><span><i class="swatch" style="--c:var(--cls-shaman)"></i>Shaman</span></span></a></li>
+      <li><a href="@URL:roster@" target="_blank" rel="noopener"><img src="img/paladin.webp" width="480" height="631" alt="Dwarf paladin" loading="eager"><span class="who"><b>Aldric</b><span><i class="swatch" style="--c:var(--cls-paladin)"></i>Paladin</span></span></a></li>
+      <li><a href="@URL:roster@" target="_blank" rel="noopener"><img src="img/priest.webp" width="480" height="606" alt="Night elf priest" loading="eager"><span class="who"><b>Seraphine</b><span><i class="swatch" style="--c:var(--cls-priest)"></i>Priest</span></span></a></li>
+      <li><a href="@URL:roster@" target="_blank" rel="noopener"><img src="img/rogue.webp" width="480" height="611" alt="Human rogue" loading="eager"><span class="who"><b>Vex</b><span><i class="swatch" style="--c:var(--cls-rogue)"></i>Rogue</span></span></a></li>
+      <li><a href="@URL:roster@" target="_blank" rel="noopener"><img src="img/warlock.webp" width="480" height="638" alt="Gnome warlock" loading="eager"><span class="who"><b>Malachai</b><span><i class="swatch" style="--c:var(--cls-warlock)"></i>Warlock</span></span></a></li>
+    </ul>
+  </section>
+
+  <div class="flourish" aria-hidden="true"></div>
+  <section class="group" id="tools" aria-labelledby="g1">
+    <div class="gl"><h2 id="g1">Roster and planning</h2><p>Trackers and planners for the nine, in English.</p></div>
+    <!--@LIST:tools-->
+  </section>
+
+  <div class="flourish" aria-hidden="true"></div>
+  <section class="group" id="fogata" aria-labelledby="g2" lang="es">
+    <div class="gl"><h2 id="g2">La Fogata</h2><p>Las páginas del gremio, en español.</p></div>
+    <!--@LIST:fogata-->
+  </section>
+</main>
+
+<footer class="foot wrap">
+  <div><p>Class portraits from the WoW Forever Resources artwork folder. Each page keeps its own saved data.</p><p>Fan-made planning pages for a WoW Forever guild. Not affiliated with or endorsed by Blizzard Entertainment.</p></div>
+  <p><a href="#top">Back to top</a></p>
+</footer>

@@ -1,0 +1,17 @@
+{
+ "added": 1796140800000,
+ "auto": true,
+ "b": false,
+ "cls": "Rogue",
+ "conf": "off",
+ "date": "2026-12-01",
+ "impact": 0,
+ "kind": "fix",
+ "name": "Sap",
+ "row": null,
+ "spec": "All",
+ "src": "Hotfixes Dec 1",
+ "src_es": "Hotfixes del 1 dic",
+ "text": "Sap no longer raises weapon skill, since it does not break Stealth in Forever.",
+ "text_es": "Aporrear ya no sube la habilidad con armas, porque en Forever no rompe el Sigilo."
+}

@@ -1,0 +1,17 @@
+{
+  "added": 1791407603251,
+  "auto": true,
+  "b": true,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-10-01",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Shapeshift forms",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 1",
+  "src_es": "Notas de desarrollo 1 oct",
+  "text": "All shapeshift forms are now immune to Disarm effects.",
+  "text_es": "Todas las formas de cambio ahora son inmunes a los efectos de desarme."
+}

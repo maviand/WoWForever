@@ -1,0 +1,17 @@
+{
+  "added": 1791982375342,
+  "auto": true,
+  "b": true,
+  "cls": "Paladin",
+  "conf": "off",
+  "date": "2026-10-08",
+  "impact": -2,
+  "kind": "nerf",
+  "name": "Retribution Aura",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 8",
+  "src_es": "Notas de desarrollo 8 oct",
+  "text": "Base damage cut ~33% to Vanilla values, spell power ratio 13.3% → 6%, and it now uses the caster's spell power.",
+  "text_es": "El daño base baja ~33% a valores de Vanilla, proporción de poder con hechizos 13.3% → 6%, y ahora usa el poder del Paladín que la lanza."
+}

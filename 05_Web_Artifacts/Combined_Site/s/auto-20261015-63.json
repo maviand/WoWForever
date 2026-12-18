@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": true,
+  "cls": "Paladin",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": -2,
+  "kind": "fix",
+  "name": "Seal of Righteousness",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Fixed it getting almost twice the intended Spell Damage benefit.",
+  "text_es": "Se arregló que recibía casi el doble del beneficio de Spell Damage previsto."
+}

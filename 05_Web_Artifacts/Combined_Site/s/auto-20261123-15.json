@@ -1,0 +1,18 @@
+{
+  "added": 1796064000000,
+  "auto": true,
+  "b": true,
+  "cls": "All",
+  "conf": "off",
+  "date": "2026-11-23",
+  "impact": 0,
+  "kind": "fix",
+  "name": "Engineering · Leatherworking recipes",
+  "rel": "prof",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfixes Nov 23",
+  "src_es": "Hotfixes del 23 nov",
+  "text": "The Mortar: Reloaded now unlocks with Goblin Mortar; Pattern: Centaur Hoofwarmers is learnable; two Renewal Gift items fixed.",
+  "text_es": "The Mortar: Reloaded ahora se desbloquea con Goblin Mortar; Pattern: Centaur Hoofwarmers se puede aprender; se arreglaron dos objetos Renewal Gift."
+}

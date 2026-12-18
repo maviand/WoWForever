@@ -1,0 +1,17 @@
+{
+ "added": 1796140800000,
+ "auto": true,
+ "b": false,
+ "cls": "Mage",
+ "conf": "off",
+ "date": "2026-12-01",
+ "impact": -1,
+ "kind": "nerf",
+ "name": "Pyroblast · Heating Up",
+ "row": null,
+ "spec": "Fire",
+ "src": "Hotfixes Dec 1",
+ "src_es": "Hotfixes del 1 dic",
+ "text": "Back-to-back Pyroblasts no longer both benefit from your Heating Up stacks.",
+ "text_es": "Dos Piroexplosiones seguidas ya no aprovechan las dos tus acumulaciones de Heating Up."
+}

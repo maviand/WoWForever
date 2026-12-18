@@ -1,0 +1,17 @@
+{
+  "added": 1795006222767,
+  "auto": true,
+  "b": false,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-11-16",
+  "impact": 1,
+  "kind": "fix",
+  "name": "Genesis",
+  "row": null,
+  "spec": "Balance",
+  "src": "Hotfixes Nov 16",
+  "src_es": "Hotfixes del 16 nov",
+  "text": "The Genesis talent now increases the damage of Pounce's bleed.",
+  "text_es": "El talento Genesis ahora aumenta el daño del sangrado de Pounce."
+}

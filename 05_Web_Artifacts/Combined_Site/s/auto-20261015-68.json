@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Paladin",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Shield Specialization",
+  "row": null,
+  "spec": "Protection",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Mana restored 6% → 4%; 3 sec internal cooldown unchanged.",
+  "text_es": "Mana restaurado 6% → 4%; cooldown interno de 3 seg igual."
+}

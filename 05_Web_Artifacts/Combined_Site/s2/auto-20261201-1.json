@@ -1,0 +1,17 @@
+{
+ "added": 1796140800000,
+ "auto": true,
+ "b": false,
+ "cls": "All",
+ "conf": "off",
+ "date": "2026-12-01",
+ "impact": 2,
+ "kind": "buff",
+ "name": "Stamina",
+ "row": null,
+ "spec": "All",
+ "src": "Hotfixes Dec 1",
+ "src_es": "Hotfixes del 1 dic",
+ "text": "Stamina now gives 15 health per point above 20 (was 10). Blizzard expects about 25% more health while leveling and about 35% at 60 in dungeon or Honor gear.",
+ "text_es": "El Aguante ahora da 15 de salud por punto por encima de 20 (antes 10). Blizzard calcula un 25% más de salud subiendo de nivel y un 35% a nivel 60 con equipo de mazmorra u Honor."
+}

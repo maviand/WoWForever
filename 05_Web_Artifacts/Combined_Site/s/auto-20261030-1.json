@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Paladin",
+  "conf": "one",
+  "date": "2026-10-30",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Holy Shield",
+  "row": null,
+  "spec": "Protection",
+  "src": "Datamined Oct 30",
+  "src_es": "Datamineo 30 oct",
+  "text": "Datamined: Mana cost 150 → 100 and damage per block 110 → 75.",
+  "text_es": "Datamineado: costo de Mana 150 → 100 y daño por bloqueo 110 → 75."
+}

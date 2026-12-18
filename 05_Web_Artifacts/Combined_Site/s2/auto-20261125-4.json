@@ -1,0 +1,17 @@
+{
+ "added": 1795622400000,
+ "auto": true,
+ "b": false,
+ "cls": "Druid",
+ "conf": "off",
+ "date": "2026-11-25",
+ "impact": 0,
+ "kind": "rework",
+ "name": "Improved Starfire",
+ "row": null,
+ "spec": "Balance",
+ "src": "Hotfixes Nov 25",
+ "src_es": "Hotfixes del 25 nov",
+ "text": "Cut from 5 to 2 points: 8/15% chance. Druids with 3 or more points had their talents reset.",
+ "text_es": "Pasa de 5 a 2 puntos: 8/15% de probabilidad. A quien tenía 3 o más puntos se le reiniciaron los talentos."
+}

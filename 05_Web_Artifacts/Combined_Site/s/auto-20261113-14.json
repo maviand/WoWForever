@@ -1,0 +1,17 @@
+{
+  "added": 1795006222767,
+  "auto": true,
+  "b": false,
+  "cls": "All",
+  "conf": "off",
+  "date": "2026-11-13",
+  "impact": 0,
+  "kind": "fix",
+  "name": "The Bad Hat",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfixes Nov 13",
+  "src_es": "Hotfixes del 13 nov",
+  "text": "The Bad Hat no longer provides an incorrect amount of spell power.",
+  "text_es": "The Bad Hat ya no da una cantidad incorrecta de poder con hechizos."
+}

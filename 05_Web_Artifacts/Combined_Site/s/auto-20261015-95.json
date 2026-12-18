@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": true,
+  "cls": "Shaman",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 2,
+  "kind": "buff",
+  "name": "Grace of Air Totem",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Now raid-wide and no longer exclusive with Windfury or Flametongue Totem.",
+  "text_es": "Ahora es para toda la raid y ya no choca con Windfury ni Flametongue Totem."
+}

@@ -1,0 +1,17 @@
+{
+  "added": 1795006222767,
+  "auto": true,
+  "b": false,
+  "cls": "Priest",
+  "conf": "off",
+  "date": "2026-11-13",
+  "impact": 1,
+  "kind": "fix",
+  "name": "The Quick and the Dead",
+  "row": null,
+  "spec": "Discipline",
+  "src": "Hotfixes Nov 13",
+  "src_es": "Hotfixes del 13 nov",
+  "text": "The Quick and the Dead legacy perk now correctly reduces the mana cost of Divine Spirit.",
+  "text_es": "El legado The Quick and the Dead ahora sí reduce el costo de maná de Divine Spirit."
+}

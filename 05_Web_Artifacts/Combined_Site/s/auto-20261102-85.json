@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Paladin",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Vindication",
+  "row": null,
+  "spec": "Retribution",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "No longer grants you Attack Power; the debuff on the target is unchanged.",
+  "text_es": "Ya no te da Attack Power; el debuff en el objetivo sigue igual."
+}

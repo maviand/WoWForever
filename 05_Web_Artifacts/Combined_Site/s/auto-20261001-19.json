@@ -1,0 +1,17 @@
+{
+  "added": 1791407603251,
+  "auto": true,
+  "b": false,
+  "cls": "Paladin",
+  "conf": "off",
+  "date": "2026-10-01",
+  "impact": -2,
+  "kind": "nerf",
+  "name": "Champion of the Light",
+  "row": null,
+  "spec": "Retribution",
+  "src": "Dev notes Oct 1",
+  "src_es": "Notas de desarrollo 1 oct",
+  "text": "Intellect to spell damage ratio 33/66/100% → 20/40/60%.",
+  "text_es": "Proporción de Intelecto a daño con hechizos 33/66/100% → 20/40/60%."
+}

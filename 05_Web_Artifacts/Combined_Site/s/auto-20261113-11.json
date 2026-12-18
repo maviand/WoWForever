@@ -1,0 +1,17 @@
+{
+  "added": 1795006222767,
+  "auto": true,
+  "b": false,
+  "cls": "All",
+  "conf": "off",
+  "date": "2026-11-13",
+  "impact": 0,
+  "kind": "fix",
+  "name": "Taran Icebreaker",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfixes Nov 13",
+  "src_es": "Hotfixes del 13 nov",
+  "text": "Taran Icebreaker now behaves as a two-handed Mace (was one-handed).",
+  "text_es": "Taran Icebreaker ahora funciona como Maza de dos manos (antes de una mano)."
+}

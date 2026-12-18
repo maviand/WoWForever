@@ -1,0 +1,17 @@
+{
+  "added": 1791982375342,
+  "auto": true,
+  "b": true,
+  "cls": "All",
+  "conf": "off",
+  "date": "2026-10-08",
+  "impact": 0,
+  "kind": "fix",
+  "name": "Revelation enchant",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 8",
+  "src_es": "Notas de desarrollo 8 oct",
+  "text": "The Revelation enchant's buff now persists through Ghost Wolf and Druid forms.",
+  "text_es": "El buff del encantamiento Revelation ahora se mantiene en Ghost Wolf y en las formas de Druida."
+}

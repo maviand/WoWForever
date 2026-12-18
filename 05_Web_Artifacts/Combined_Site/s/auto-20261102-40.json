@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Mage",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Missile Barrage",
+  "row": 2,
+  "spec": "Arcane",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Moves from row 1 to row 2 and is now consumed when Arcane Missiles starts, not when it ends.",
+  "text_es": "Pasa de la fila 1 a la 2 y ahora se gasta cuando empieza Arcane Missiles, no cuando termina."
+}

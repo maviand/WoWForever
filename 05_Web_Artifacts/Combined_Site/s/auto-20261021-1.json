@@ -1,0 +1,17 @@
+{
+  "added": 1793192640667,
+  "auto": true,
+  "b": true,
+  "cls": "Hunter",
+  "conf": "one",
+  "date": "2026-10-21",
+  "impact": 2,
+  "kind": "buff",
+  "name": "Hunter's Mark",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfix report Oct 21",
+  "src_es": "Reporte de hotfix 21 oct",
+  "text": "Rank 4 (level 58) ranged attack power bonus 71 → 143; ranks 1–3 unchanged.",
+  "text_es": "El Rank 4 (nivel 58) sube el bono de poder de ataque a distancia de 71 → 143; los rangos 1–3 no cambian."
+}

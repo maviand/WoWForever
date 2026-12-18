@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": true,
+  "cls": "Shaman",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 2,
+  "kind": "buff",
+  "name": "Lightning Bolt",
+  "row": null,
+  "spec": "Elemental",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Base damage raised on all ranks, most at high ranks; max rank +80%, about 78% of Classic with a faster cast.",
+  "text_es": "El daño base sube en todos los rangos, más en los altos; rango máx +80%, como 78% de Classic con casteo más rápido."
+}

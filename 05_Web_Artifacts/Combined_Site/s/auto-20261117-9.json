@@ -1,0 +1,17 @@
+{
+  "added": 1795006222767,
+  "auto": true,
+  "b": false,
+  "cls": "All",
+  "conf": "off",
+  "date": "2026-11-17",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Soulforge Armor",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfixes Nov 17",
+  "src_es": "Hotfixes del 17 nov",
+  "text": "Soulforge Armor now gives Spell Power instead of Strength.",
+  "text_es": "Soulforge Armor ahora da Poder con hechizos en vez de Fuerza."
+}

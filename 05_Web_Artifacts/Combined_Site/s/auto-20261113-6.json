@@ -1,0 +1,17 @@
+{
+  "added": 1795006222767,
+  "auto": true,
+  "b": true,
+  "cls": "Shaman",
+  "conf": "off",
+  "date": "2026-11-13",
+  "impact": 1,
+  "kind": "rework",
+  "name": "Windfury Totem",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfixes Nov 13",
+  "src_es": "Hotfixes del 13 nov",
+  "text": "Windfury Totem now procs from all melee abilities; offhand strikes (Whirlwind, Mutilate) can't proc it, but their main-hand hit can.",
+  "text_es": "Windfury Totem ahora proca con todas las habilidades cuerpo a cuerpo; los golpes de mano izquierda no, pero el de mano derecha sí."
+}

@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Warrior",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Improved Tactical Mastery",
+  "row": null,
+  "spec": "Arms",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "5 points for 3–15 Rage kept on stance change → 3 points for 5/10/15.",
+  "text_es": "5 puntos por 3–15 de Ira guardada al cambiar de postura → 3 puntos por 5/10/15."
+}

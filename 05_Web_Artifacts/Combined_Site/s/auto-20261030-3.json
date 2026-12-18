@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": true,
+  "cls": "Warrior",
+  "conf": "one",
+  "date": "2026-10-30",
+  "impact": 2,
+  "kind": "buff",
+  "name": "Revenge",
+  "row": null,
+  "spec": "Protection",
+  "src": "Datamined Oct 30",
+  "src_es": "Datamineo 30 oct",
+  "text": "Datamined: Rank 6 damage 138–168 → 138–168 plus 22.5% of Attack Power.",
+  "text_es": "Datamineado: daño del Rango 6 138–168 → 138–168 más 22.5% del Attack Power."
+}

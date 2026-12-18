@@ -1,0 +1,79 @@
+[
+ {
+  "slug": "roster",
+  "group": "tools",
+  "name": "Forever Roster",
+  "url": "https://claude.ai/artifact/7mZDam4SW3LcdWCSa27vpD",
+  "line": "Where every character stands."
+ },
+ {
+  "slug": "patch-notes",
+  "group": "tools",
+  "name": "Patch Notes Analyzer",
+  "url": "https://claude.ai/artifact/EkVNnZpYuZA9J2LNymU2jt",
+  "line": "What the patch notes change for your nine."
+ },
+ {
+  "slug": "profession-ledger",
+  "group": "tools",
+  "name": "Profession Ledger",
+  "url": "https://claude.ai/artifact/SssRBAhfJCbbGGb7UqzAmZ",
+  "line": "Who is levelling what, and who is waiting on whom."
+ },
+ {
+  "slug": "legacy-optimizer",
+  "group": "tools",
+  "name": "Legacy Optimizer",
+  "url": "https://claude.ai/artifact/Ufcvy135cAo1saqHZejGze",
+  "line": "Earn 65 points once; every character spends its own 16."
+ },
+ {
+  "slug": "addon-codex",
+  "group": "tools",
+  "name": "Forever Addon Codex",
+  "url": "https://claude.ai/artifact/6Cb4UVLp4BxiWQASaJnqtE",
+  "line": "Pick a character, then browse and preview its addons."
+ },
+ {
+  "slug": "class-card-vault",
+  "group": "tools",
+  "name": "Class Card Vault",
+  "url": "https://claude.ai/artifact/7azaiEeZqeC2MoCW2PiUKP",
+  "line": "Nine cards, ready to post."
+ },
+ {
+  "slug": "la-fogata",
+  "group": "fogata",
+  "name": "Guild guide",
+  "url": "https://claude.ai/artifact/68wdcvpN7k6oBmaYGkjYRx",
+  "line": "How Almost a Guild plays WoW Forever: ruleset, roles, professions, schedule."
+ },
+ {
+  "slug": "reclutamiento",
+  "group": "fogata",
+  "name": "Reclutamiento",
+  "url": "https://claude.ai/artifact/HrQV7sy5cjc5WLyS4hpHoF",
+  "line": "Un gremio se arma persona por persona."
+ },
+ {
+  "slug": "estatutos",
+  "group": "fogata",
+  "name": "Estatutos",
+  "url": "https://claude.ai/artifact/HXDa3c4yWAj2j3pLQgTdJN",
+  "line": "Reglas claras para que el gremio dure."
+ },
+ {
+  "slug": "fogata-discord",
+  "group": "fogata",
+  "name": "Discord",
+  "url": "https://claude.ai/artifact/BAZZDhvgpQ9igXG2qewoXX",
+  "line": "Canales, roles y mensajes del servidor del gremio."
+ },
+ {
+  "slug": "noches-de-raid",
+  "group": "fogata",
+  "name": "Noches de Raid",
+  "url": "https://claude.ai/artifact/4SduZTZhX4swVN2zEPkSt9",
+  "line": "¿Qué noche nos queda a todos? Las raids reinician los martes."
+ }
+]

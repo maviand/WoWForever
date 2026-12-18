@@ -1,0 +1,17 @@
+{
+  "added": 1791407603251,
+  "auto": true,
+  "b": false,
+  "cls": "Warrior",
+  "conf": "off",
+  "date": "2026-10-01",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Iron Will",
+  "row": 1,
+  "spec": "Protection",
+  "src": "Dev notes Oct 1",
+  "src_es": "Notas de desarrollo 1 oct",
+  "text": "Moves from Fury row 2 to Protection row 1.",
+  "text_es": "Pasa de la fila 2 de Furia a la fila 1 de Protección."
+}

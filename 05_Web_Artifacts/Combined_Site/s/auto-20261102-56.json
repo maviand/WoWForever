@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": true,
+  "cls": "Paladin",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 2,
+  "kind": "buff",
+  "name": "Righteous Fury",
+  "row": null,
+  "spec": "Protection",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Now +33% threat from everything plus +90% Holy threat (was Holy only); free with The Quick and the Dead.",
+  "text_es": "Ahora +33% de amenaza en todo más +90% de amenaza Holy (antes solo Holy); gratis con The Quick and the Dead."
+}

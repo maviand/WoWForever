@@ -1,0 +1,17 @@
+{
+  "added": 1795006222767,
+  "auto": true,
+  "b": false,
+  "cls": "All",
+  "conf": "off",
+  "date": "2026-11-13",
+  "impact": 0,
+  "kind": "fix",
+  "name": "Souvenir Sea Shell",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfixes Nov 13",
+  "src_es": "Hotfixes del 13 nov",
+  "text": "Souvenir Sea Shell now has corrected stats.",
+  "text_es": "Souvenir Sea Shell ahora tiene las estadísticas corregidas."
+}

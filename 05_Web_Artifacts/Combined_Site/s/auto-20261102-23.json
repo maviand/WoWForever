@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 2,
+  "kind": "new",
+  "name": "Bloom",
+  "row": 3,
+  "spec": "Restoration",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "New 1-point row 3 talent: Rejuvenation or Regrowth expiring heals for 100% of your Spirit (50% if dispelled).",
+  "text_es": "Talento nuevo de 1 punto en la fila 3: cuando se acaba Rejuvenation o Regrowth cura 100% de tu Spirit (50% si lo disipan)."
+}

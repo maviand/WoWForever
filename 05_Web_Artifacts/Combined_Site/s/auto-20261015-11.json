@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Racial",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 1,
+  "kind": "rework",
+  "name": "Ruthless",
+  "row": null,
+  "spec": "Human",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Replaces Sword Specialization: 2% increased critical strike chance.",
+  "text_es": "Reemplaza Sword Specialization: 2% más de chance de crítico."
+}

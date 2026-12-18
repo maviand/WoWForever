@@ -1,0 +1,17 @@
+{
+  "added": 1791407603251,
+  "auto": true,
+  "b": true,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-10-01",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Faerie Fire",
+  "row": null,
+  "spec": "Feral",
+  "src": "Dev notes Oct 1",
+  "src_es": "Notas de desarrollo 1 oct",
+  "text": "No longer resets your swing timer when used.",
+  "text_es": "Ya no reinicia tu temporizador de ataque al usarlo."
+}

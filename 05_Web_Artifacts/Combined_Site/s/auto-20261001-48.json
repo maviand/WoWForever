@@ -1,0 +1,17 @@
+{
+  "added": 1791407603251,
+  "auto": true,
+  "b": false,
+  "cls": "Warrior",
+  "conf": "off",
+  "date": "2026-10-01",
+  "impact": 2,
+  "kind": "buff",
+  "name": "Bloodthirst",
+  "row": null,
+  "spec": "Fury",
+  "src": "Dev notes Oct 1",
+  "src_es": "Notas de desarrollo 1 oct",
+  "text": "Attack Power ratio 35% → 45%.",
+  "text_es": "Proporción de poder de ataque 35% → 45%."
+}

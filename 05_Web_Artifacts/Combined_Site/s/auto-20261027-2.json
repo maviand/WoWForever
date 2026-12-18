@@ -1,0 +1,17 @@
+{
+  "added": 1793192640667,
+  "auto": true,
+  "b": false,
+  "cls": "Racial",
+  "conf": "off",
+  "date": "2026-10-27",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Touch of the Grave",
+  "row": null,
+  "spec": "Undead",
+  "src": "Dev notes Oct 27",
+  "src_es": "Notas de desarrollo 27 oct",
+  "text": "Internal cooldown 25 sec → 15 sec.",
+  "text_es": "El cooldown interno baja de 25 seg → 15 seg."
+}

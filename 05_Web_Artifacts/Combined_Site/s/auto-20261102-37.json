@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Hunter",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 0,
+  "kind": "fix",
+  "name": "Lacerating Strikes",
+  "row": null,
+  "spec": "Survival",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "A new application now always overwrites your existing one, even if weaker per second.",
+  "text_es": "Una aplicación nueva ahora siempre reemplaza la tuya, aunque pegue menos por segundo."
+}

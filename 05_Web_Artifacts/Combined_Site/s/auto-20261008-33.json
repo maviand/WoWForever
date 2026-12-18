@@ -1,0 +1,17 @@
+{
+  "added": 1791982375342,
+  "auto": true,
+  "b": true,
+  "cls": "Priest",
+  "conf": "off",
+  "date": "2026-10-08",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Lesser Heal · Heal",
+  "row": null,
+  "spec": "Holy",
+  "src": "Dev notes Oct 8",
+  "src_es": "Notas de desarrollo 8 oct",
+  "text": "Lesser Heal ranks 1–3 and Heal ranks 1–2 base values adjusted.",
+  "text_es": "Lesser Heal rangos 1–3 y Heal rangos 1–2 ajustaron sus valores base."
+}

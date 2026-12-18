@@ -1,0 +1,17 @@
+{
+  "added": 1791407603251,
+  "auto": true,
+  "b": true,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-10-01",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Bear Form · Dire Bear Form",
+  "row": null,
+  "spec": "Feral",
+  "src": "Dev notes Oct 1",
+  "src_es": "Notas de desarrollo 1 oct",
+  "text": "Critical strikes in Bear and Dire Bear Form now generate 75% more Rage.",
+  "text_es": "Los críticos en Bear Form y Dire Bear Form ahora generan 75% más de Ira."
+}

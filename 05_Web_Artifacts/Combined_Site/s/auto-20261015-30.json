@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": true,
+  "cls": "Hunter",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Auto Shot",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "You must stand still 0.5 sec before Auto Shot fires (it still fires while casting).",
+  "text_es": "Hay que quedarse quieto 0.5 seg antes de que dispare Auto Shot (sigue disparando mientras casteas)."
+}

@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Mage",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 1,
+  "kind": "rework",
+  "name": "Accelerant",
+  "row": null,
+  "spec": "Fire",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Improved Fireball is renamed Accelerant and also cuts Arcane Wrath cast time by up to 0.5 sec.",
+  "text_es": "Improved Fireball ahora se llama Accelerant y también baja hasta 0.5 seg el casteo de Arcane Wrath."
+}

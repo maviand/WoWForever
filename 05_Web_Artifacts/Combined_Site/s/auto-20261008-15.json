@@ -1,0 +1,17 @@
+{
+  "added": 1791982375342,
+  "auto": true,
+  "b": true,
+  "cls": "Hunter",
+  "conf": "off",
+  "date": "2026-10-08",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Disengage",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 8",
+  "src_es": "Notas de desarrollo 8 oct",
+  "text": "Disengage threat reduction doubled, as originally intended.",
+  "text_es": "La reducción de amenaza de Disengage se duplicó, como se quería desde el principio."
+}

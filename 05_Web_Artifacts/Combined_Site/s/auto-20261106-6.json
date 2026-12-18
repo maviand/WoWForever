@@ -1,0 +1,17 @@
+{
+  "added": 1794401537470,
+  "auto": true,
+  "b": false,
+  "cls": "All",
+  "conf": "off",
+  "date": "2026-11-06",
+  "impact": -1,
+  "kind": "fix",
+  "name": "Searing Dagger",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfixes Nov 6",
+  "src_es": "Hotfixes del 6 nov",
+  "text": "Searing Dagger's effect now triggers only from damaging spells, not heals or other spells.",
+  "text_es": "El efecto de Searing Dagger ahora solo salta con hechizos de daño, no con curas ni otros hechizos."
+}

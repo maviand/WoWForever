@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Warlock",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Destructive Reach",
+  "row": null,
+  "spec": "Destruction",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Now +10/20% range on Destruction spells.",
+  "text_es": "Ahora da +10/20% de alcance a hechizos de Destruction."
+}

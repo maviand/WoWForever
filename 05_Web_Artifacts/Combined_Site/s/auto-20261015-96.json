@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": true,
+  "cls": "Shaman",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 2,
+  "kind": "buff",
+  "name": "Strength of Earth · Windfury · Flametongue Totem",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "These totems are now raid-wide; Windfury and Flametongue Totem now affect players only.",
+  "text_es": "Estos totems ahora son para toda la raid; Windfury y Flametongue Totem ahora solo afectan jugadores."
+}

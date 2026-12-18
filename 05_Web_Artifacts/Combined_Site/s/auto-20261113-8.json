@@ -1,0 +1,17 @@
+{
+  "added": 1795006222767,
+  "auto": true,
+  "b": true,
+  "cls": "Warrior",
+  "conf": "off",
+  "date": "2026-11-13",
+  "impact": 1,
+  "kind": "fix",
+  "name": "Berserker Rage",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfixes Nov 13",
+  "src_es": "Hotfixes del 13 nov",
+  "text": "Berserker Rage now correctly removes Sap.",
+  "text_es": "Berserker Rage ahora quita Sap como debe."
+}

@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Mage",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Heating Up",
+  "row": null,
+  "spec": "Fire",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Not consumed by a Presence of Mind Pyroblast, and a Fire Blast crit now grants 2 charges.",
+  "text_es": "No se consume con un Pyroblast de Presence of Mind, y un crítico de Fire Blast ahora da 2 cargas."
+}

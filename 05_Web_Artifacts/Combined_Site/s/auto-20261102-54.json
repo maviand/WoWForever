@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": true,
+  "cls": "Mage",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Ice Lance",
+  "row": null,
+  "spec": "Frost",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Bonus vs. Frozen targets 200% → 300%, but it now has an 8 sec cooldown shared with Fire Blast.",
+  "text_es": "Bono contra objetivos congelados 200% → 300%, pero ahora tiene cooldown de 8 seg compartido con Fire Blast."
+}

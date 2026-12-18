@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": true,
+  "cls": "All",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Proc-based roots",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Roots from Frostbite, Entrapment, Improved Wing Clip, Counterattack and Improved Hamstring now have diminishing returns.",
+  "text_es": "Los roots de Frostbite, Entrapment, Improved Wing Clip, Counterattack e Improved Hamstring ahora tienen rendimientos decrecientes."
+}

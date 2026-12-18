@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Rogue",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 2,
+  "kind": "new",
+  "name": "Boot Knife",
+  "row": 6,
+  "spec": "Subtlety",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "New 5-point row 6 talent: Shank has a 20–100% chance to add 2 combo points.",
+  "text_es": "Talento nuevo de 5 puntos en la fila 6: Shank tiene 20–100% de chance de dar 2 puntos de combo."
+}

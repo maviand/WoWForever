@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Mage",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Critical Mass",
+  "row": null,
+  "spec": "Fire",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Can now take up to 5 points for 10% total critical strike chance.",
+  "text_es": "Ahora se le pueden poner hasta 5 puntos para 10% de crítico total."
+}

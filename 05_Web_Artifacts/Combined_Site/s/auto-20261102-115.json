@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Rogue",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 1,
+  "kind": "new",
+  "name": "Composure",
+  "row": 3,
+  "spec": "Combat",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "New 2-point row 3 talent: Poised cuts an extra 5/10 Energy.",
+  "text_es": "Talento nuevo de 2 puntos en la fila 3: Poised baja 5/10 de Energía extra."
+}

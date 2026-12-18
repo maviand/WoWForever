@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "All",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 0,
+  "kind": "fix",
+  "name": "Mystic Mushroom · Insight enchant",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Both now correctly increase Spirit.",
+  "text_es": "Ambos ahora suben el Spirit como deben."
+}

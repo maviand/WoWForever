@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": true,
+  "cls": "Rogue",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 3,
+  "kind": "new",
+  "name": "Shank",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "New level 24 ability: 5 Energy, 10 sec CD, off-hand hit for 50% damage that can't miss and gives 15 Energy (25 at Rank 2).",
+  "text_es": "Habilidad nueva de nivel 24: 5 de Energía, CD de 10 seg, golpe de mano izquierda al 50% que no falla y da 15 de Energía (25 en Rango 2)."
+}

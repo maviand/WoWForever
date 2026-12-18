@@ -1,0 +1,115 @@
+<title>Warcraft Forever</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@300..900&display=swap">
+<style>
+:root{color-scheme:light dark;
+--void:#EDF1F8;--deep:#F7F9FD;--panel:#FFFFFF;--panel2:#F0F3FA;--line:#D3DBEA;--line2:#B7C3DC;
+--gold:#8F6300;--goldfill:#F2C14E;--text:#101A33;--text2:#33415F;--muted:#586582;
+--wash:rgba(16,26,51,.045);--navbg:rgba(237,241,248,.92);--shadowc:rgba(16,26,51,.18);
+--hero-a:#14284f;--hero-b:#0b1630;--hero-c:#070B14;--hero-text:#ECE7D8;--hero-dim:#C5CEE3;--hero-gold:#F2C14E;--hero-g1:#FFE9A8;--hero-g3:#B98A2B;
+--sans:"Google Sans","Google Sans Flex",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--void:#070B14;--deep:#0C1220;--panel:#121B2E;--panel2:#182339;--line:#26324D;--line2:#33436A;--gold:#F2C14E;--text:#ECE7D8;--text2:#C5CEE3;--muted:#95A2BE;--wash:rgba(255,255,255,.035);--navbg:rgba(7,11,20,.9);--shadowc:rgba(0,0,0,.55);color-scheme:dark}}
+:root[data-theme="dark"]{--void:#070B14;--deep:#0C1220;--panel:#121B2E;--panel2:#182339;--line:#26324D;--line2:#33436A;--gold:#F2C14E;--text:#ECE7D8;--text2:#C5CEE3;--muted:#95A2BE;--wash:rgba(255,255,255,.035);--navbg:rgba(7,11,20,.9);--shadowc:rgba(0,0,0,.55);color-scheme:dark}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--void);color:var(--text);font-family:var(--sans);font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased;display:flex;flex-direction:column}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:6px}
+.bar{flex:none;position:relative;z-index:50;background:var(--navbg);border-bottom:1px solid var(--line);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.bar-in{display:flex;align-items:center;gap:10px;min-height:52px;max-width:1120px;margin-inline:auto}
+.brand{display:flex;align-items:center;gap:9px;font-weight:750;letter-spacing:.14em;text-transform:uppercase;font-size:12px;color:var(--gold);white-space:nowrap;text-decoration:none;padding:6px 4px;border-radius:8px}
+.brand svg{width:22px;height:22px;flex:none}
+.menu{position:relative}
+.menu>summary{list-style:none;display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:0 12px;border-radius:999px;border:1px solid var(--line2);background:var(--panel);font-size:13px;font-weight:600;cursor:pointer;user-select:none;white-space:nowrap}
+.menu>summary::-webkit-details-marker{display:none}
+.menu>summary:hover{border-color:var(--gold)}
+.menu>summary svg{width:14px;height:14px}
+.menu-panel{position:absolute;left:0;top:calc(100% + 8px);width:min(540px,calc(100vw - 32px));display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--panel);box-shadow:0 18px 40px var(--shadowc)}
+.menu-panel h2{margin:0 0 6px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.menu-panel ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.menu-panel a{display:block;padding:7px 10px;border-radius:10px;text-decoration:none;color:var(--text);font-size:14px}
+.menu-panel a:hover{background:var(--wash)}
+.menu-panel a[aria-current="page"]{background:var(--panel2);color:var(--gold);font-weight:650}
+.menu-panel .home{grid-column:1/-1;border-top:1px solid var(--line);padding-top:10px}
+@media(max-width:520px){.menu-panel{grid-template-columns:minmax(0,1fr);max-height:70dvh;overflow-y:auto}}
+.where{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--muted);font-size:13px}
+.where b{color:var(--text);font-weight:600}
+.stage{flex:1;min-height:0;position:relative}
+.stage iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:var(--void)}
+.loading{position:absolute;inset:0;display:grid;place-content:center;color:var(--muted);font-size:14px}
+.home-view{position:absolute;inset:0;overflow-y:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1120px;margin-inline:auto}
+.hero{margin-inline:calc(-1 * max(16px,env(safe-area-inset-left,0px)));padding-inline:max(16px,env(safe-area-inset-left,0px));background:radial-gradient(120% 120% at 50% 0%,var(--hero-a) 0%,var(--hero-b) 46%,var(--hero-c) 82%);color:var(--hero-text);border-bottom:1px solid var(--line)}
+.hero .wrap{padding-block:48px 40px}
+.eyebrow{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:650}
+.hero .eyebrow{color:var(--hero-gold)}
+.hero h1{margin:10px 0 0;font-size:clamp(30px,5.6vw,52px);line-height:1.04;font-weight:800;letter-spacing:-.02em;max-width:18ch;background:linear-gradient(180deg,var(--hero-g1),var(--hero-gold) 48%,var(--hero-g3));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:62ch;color:var(--hero-dim);font-size:15.5px;margin:12px 0 0}
+section.blk{padding-block:36px 4px}
+.sh h2{margin:4px 0 14px;font-size:clamp(22px,3.2vw,30px);font-weight:750;letter-spacing:-.015em}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media(max-width:860px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.cards{grid-template-columns:minmax(0,1fr)}}
+.card{display:grid;gap:6px;align-content:start;border:1px solid var(--line);border-radius:16px;background:var(--panel);padding:18px;text-decoration:none;color:var(--text);min-width:0}
+.card:hover{border-color:var(--gold)}
+.card b{font-size:16px;font-weight:700}
+.card span{color:var(--muted);font-size:14px}
+footer{margin-top:48px;padding-block:22px 48px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+
+<header class="bar"><div class="bar-in">
+  <a class="brand" href="#home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 20 6.5v8L12 22 4 14.5v-8Z"/><path d="M12 7v8M8.5 10.5h7"/></svg><span>Warcraft Forever</span></a>
+  <details class="menu" id="menu"><summary>Pages <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+    <div class="menu-panel" id="menuPanel"></div>
+  </details>
+  <span class="where" id="where"></span>
+</div></header>
+
+<main class="stage" id="stage">
+  <div class="home-view" id="homeView">
+    <div class="hero"><div class="wrap">
+      <div class="eyebrow">Future Divorced Committee · Almost a Guild</div>
+      <h1>Warcraft Forever</h1>
+      <p>The roster, the planners and Almost a Guild's pages, together in one place. Live since Nov 4; the first raids open Dec 9.</p>
+    </div></div>
+    <div class="wrap">
+      <section class="blk"><div class="sh"><div class="eyebrow">Roster and planning</div><h2>Tools for the nine</h2></div><div class="cards" id="cardsTools"></div></section>
+      <section class="blk" lang="es"><div class="sh"><div class="eyebrow">Almost a Guild</div><h2>Páginas del gremio</h2></div><div class="cards" id="cardsFogata"></div></section>
+      <footer>Warcraft Forever · each page keeps its own saved data, shared with everyone who can open this artifact.</footer>
+    </div>
+  </div>
+</main>
+
+<script>
+(function(){
+var PAGES=/*@PAGES*/[];
+var bySlug={};PAGES.forEach(function(p){bySlug[p.slug]=p});
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function list(g){return PAGES.filter(function(p){return p.group===g})}
+document.getElementById("cardsTools").innerHTML=list("tools").map(function(p){return'<a class="card" href="#'+p.slug+'"><b>'+esc(p.name)+'</b><span>'+esc(p.line)+'</span></a>'}).join("");
+document.getElementById("cardsFogata").innerHTML=list("fogata").map(function(p){return'<a class="card" href="#'+p.slug+'"><b>'+esc(p.name)+'</b><span>'+esc(p.line)+'</span></a>'}).join("");
+function renderMenu(cur){
+  function grp(g,t,lang){return'<div lang="'+lang+'"><h2>'+t+'</h2><ul>'+list(g).map(function(p){return'<li><a href="#'+p.slug+'"'+(p.slug===cur?' aria-current="page"':'')+'>'+esc(p.name)+'</a></li>'}).join("")+'</ul></div>'}
+  document.getElementById("menuPanel").innerHTML=grp("tools","Roster and planning","en")+grp("fogata","Almost a Guild","es")+'<div class="home"><a href="#home"'+(cur?'':' aria-current="page"')+'>All pages</a></div>';
+}
+var stage=document.getElementById("stage"),home=document.getElementById("homeView"),where=document.getElementById("where"),menu=document.getElementById("menu");
+var frames={};
+function mirrorTheme(f){try{var d=f.contentDocument&&f.contentDocument.documentElement;if(!d)return;var t=document.documentElement.getAttribute("data-theme");if(t)d.setAttribute("data-theme",t);else d.removeAttribute("data-theme")}catch(e){}}
+new MutationObserver(function(){Object.keys(frames).forEach(function(k){mirrorTheme(frames[k])})}).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});
+function show(){
+  var slug=(location.hash||"").replace(/^#/,"");var p=bySlug[slug];
+  menu.open=false;renderMenu(p?slug:"");
+  Object.keys(frames).forEach(function(k){frames[k].hidden=k!==slug});
+  if(!p){home.hidden=false;where.innerHTML="";document.title="Warcraft Forever";return}
+  home.hidden=true;where.innerHTML="<b>"+esc(p.name)+"</b>";document.title=p.name+" · Warcraft Forever";
+  if(!frames[slug]){var f=document.createElement("iframe");f.src="pages/"+slug+".html";f.title=p.name;f.addEventListener("load",function(){mirrorTheme(f)});stage.appendChild(f);frames[slug]=f}
+}
+window.addEventListener("hashchange",show);
+window.addEventListener("message",function(e){var d=e.data;if(!d||typeof d.wfNav!=="string"||!bySlug[d.wfNav])return;var ok=Object.keys(frames).some(function(k){return frames[k].contentWindow===e.source});if(ok)location.hash=d.wfNav});
+document.addEventListener("click",function(e){if(menu.open&&!menu.contains(e.target))menu.open=false});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&menu.open){menu.open=false;menu.querySelector("summary").focus()}});
+show();
+})();
+</script>

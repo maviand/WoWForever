@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Shaman",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 1,
+  "kind": "rework",
+  "name": "Lava Burst",
+  "row": 5,
+  "spec": "Elemental",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Moves from row 7 to row 5 as the 21-point talent, gains Rank 4 and needs no prerequisite.",
+  "text_es": "Pasa de la fila 7 a la 5 como talento de 21 puntos, gana rango 4 y ya no tiene requisito."
+}

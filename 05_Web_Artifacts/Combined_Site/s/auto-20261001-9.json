@@ -1,0 +1,17 @@
+{
+  "added": 1791407603251,
+  "auto": true,
+  "b": false,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-10-01",
+  "impact": 1,
+  "kind": "new",
+  "name": "Improved Shifting Power",
+  "row": 5,
+  "spec": "Feral",
+  "src": "Dev notes Oct 1",
+  "src_es": "Notas de desarrollo 1 oct",
+  "text": "New row 5 talent: Shifting Power cooldown reduced by 4 / 8 sec.",
+  "text_es": "Talento nuevo en la fila 5: la reutilización de Shifting Power baja 4 / 8 s."
+}

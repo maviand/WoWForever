@@ -1,0 +1,17 @@
+{
+ "added": 1797436800000,
+ "auto": true,
+ "b": false,
+ "cls": "Warrior",
+ "conf": "off",
+ "date": "2026-12-16",
+ "impact": 1,
+ "kind": "fix",
+ "name": "Enrage",
+ "row": null,
+ "spec": "Fury",
+ "src": "Hotfixes Dec 16",
+ "src_es": "Hotfixes del 16 dic",
+ "text": "Fixed a bug where Enrage granted the wrong damage bonus after being critically struck.",
+ "text_es": "Corregido: Enfurecer daba un bono de daño incorrecto tras recibir un crítico."
+}

@@ -1,0 +1,17 @@
+{
+  "added": 1791982375342,
+  "auto": true,
+  "b": true,
+  "cls": "Mage",
+  "conf": "off",
+  "date": "2026-10-08",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Arcane Missiles",
+  "row": null,
+  "spec": "Arcane",
+  "src": "Dev notes Oct 8",
+  "src_es": "Notas de desarrollo 8 oct",
+  "text": "Ranks 1–3 base and per-level values adjusted.",
+  "text_es": "Los rangos 1–3 ajustaron sus valores base y por nivel."
+}

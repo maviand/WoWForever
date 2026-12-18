@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": true,
+  "cls": "Paladin",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 2,
+  "kind": "rework",
+  "name": "Salvation · Mass Salvation",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Replace Blessing of Salvation and no longer conflict with your other Blessings.",
+  "text_es": "Reemplazan Blessing of Salvation y ya no chocan con tus otras Blessings."
+}

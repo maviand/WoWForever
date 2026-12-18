@@ -1,0 +1,17 @@
+{
+  "added": 1796064000000,
+  "auto": true,
+  "b": true,
+  "cls": "All",
+  "conf": "off",
+  "date": "2026-11-23",
+  "impact": 1,
+  "kind": "fix",
+  "name": "World Buffs",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfixes Nov 23",
+  "src_es": "Hotfixes del 23 nov",
+  "text": "World Buffs no longer fall off when changing areas; they still drop on entering raid instances.",
+  "text_es": "Los World Buffs ya no se caen al cambiar de zona; todavía se quitan al entrar a una banda."
+}

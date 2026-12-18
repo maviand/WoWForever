@@ -1,0 +1,17 @@
+{
+  "added": 1795006222767,
+  "auto": true,
+  "b": false,
+  "cls": "Rogue",
+  "conf": "off",
+  "date": "2026-11-16",
+  "impact": 1,
+  "kind": "fix",
+  "name": "Shank",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfixes Nov 16",
+  "src_es": "Hotfixes del 16 nov",
+  "text": "Shank no longer removes combo points from your other target when Boot Knife isn't talented.",
+  "text_es": "Shank ya no te quita los combo points de otro objetivo cuando no tienes Boot Knife."
+}

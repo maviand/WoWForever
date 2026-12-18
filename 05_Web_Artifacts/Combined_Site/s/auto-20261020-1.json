@@ -1,0 +1,17 @@
+{
+  "added": 1792587090466,
+  "auto": true,
+  "b": false,
+  "cls": "Mage",
+  "conf": "one",
+  "date": "2026-10-20",
+  "impact": 2,
+  "kind": "buff",
+  "name": "Elemental Precision",
+  "row": null,
+  "spec": "Frost",
+  "src": "Hotfix report Oct 20",
+  "src_es": "Reporte de hotfix 20 oct",
+  "text": "Now 3 ranks of 2% hit (max 6%), was 5 ranks of 1% (max 5%); mage talents were reset.",
+  "text_es": "Ahora son 3 rangos de 2% de golpe (máx. 6%), antes 5 rangos de 1% (máx. 5%); se resetearon los talentos de mago."
+}

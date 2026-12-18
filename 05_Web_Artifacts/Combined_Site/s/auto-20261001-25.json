@@ -1,0 +1,17 @@
+{
+  "added": 1791407603251,
+  "auto": true,
+  "b": false,
+  "cls": "Rogue",
+  "conf": "off",
+  "date": "2026-10-01",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Setup",
+  "row": null,
+  "spec": "Subtlety",
+  "src": "Dev notes Oct 1",
+  "src_es": "Notas de desarrollo 1 oct",
+  "text": "Only adds combo points to your current target if it is the one you dodged or resisted.",
+  "text_es": "Solo da puntos de combo a tu objetivo actual si es el que esquivaste o cuyo hechizo resististe."
+}

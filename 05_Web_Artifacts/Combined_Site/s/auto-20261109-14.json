@@ -1,0 +1,17 @@
+{
+  "added": 1794401537470,
+  "auto": true,
+  "b": true,
+  "cls": "Racial",
+  "conf": "off",
+  "date": "2026-11-09",
+  "impact": 0,
+  "kind": "fix",
+  "name": "Cultivation",
+  "row": null,
+  "spec": "Tauren",
+  "src": "Hotfixes Nov 9",
+  "src_es": "Hotfixes del 9 nov",
+  "text": "Cultivation's cooldown now starts only after the cast finishes.",
+  "text_es": "El cooldown de Cultivation ahora empieza cuando termina el cast."
+}

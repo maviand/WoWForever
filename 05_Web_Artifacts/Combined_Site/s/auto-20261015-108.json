@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Shaman",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 1,
+  "kind": "fix",
+  "name": "Stormstrike",
+  "row": null,
+  "spec": "Enhancement",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "The debuff isn't consumed by spells that miss, or by other players and pets.",
+  "text_es": "El debuff no lo consumen hechizos que fallan, ni otros jugadores o mascotas."
+}

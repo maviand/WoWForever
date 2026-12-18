@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Warrior",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 2,
+  "kind": "buff",
+  "name": "Flurry",
+  "row": null,
+  "spec": "Fury",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "5 points for 5–25% → 3 points for 10/20/30% attack speed; Death Wish no longer required.",
+  "text_es": "5 puntos por 5–25% → 3 puntos por 10/20/30% de velocidad de ataque; ya no pide Death Wish."
+}

@@ -1,0 +1,17 @@
+{
+ "added": 1795622400000,
+ "auto": true,
+ "b": false,
+ "cls": "Druid",
+ "conf": "off",
+ "date": "2026-11-25",
+ "impact": 1,
+ "kind": "rework",
+ "name": "Improved Wrath → Starlight Wrath",
+ "row": null,
+ "spec": "Balance",
+ "src": "Hotfixes Nov 25",
+ "src_es": "Hotfixes del 25 nov",
+ "text": "Improved Wrath is renamed Starlight Wrath and also cuts Starfire cast time by 0.1–0.5 sec.",
+ "text_es": "Improved Wrath pasa a llamarse Starlight Wrath y también reduce el lanzamiento de Fuego estelar de 0.1 a 0.5 s."
+}

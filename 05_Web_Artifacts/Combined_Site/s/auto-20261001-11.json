@@ -1,0 +1,17 @@
+{
+  "added": 1791407603251,
+  "auto": true,
+  "b": false,
+  "cls": "Hunter",
+  "conf": "off",
+  "date": "2026-10-01",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Deflection",
+  "row": null,
+  "spec": "Survival",
+  "src": "Dev notes Oct 1",
+  "src_es": "Notas de desarrollo 1 oct",
+  "text": "Parry bonus 2/4/6/8/10% → 1/2/3/4/5%.",
+  "text_es": "Bono de parada 2/4/6/8/10% → 1/2/3/4/5%."
+}

@@ -1,0 +1,17 @@
+{
+  "added": 1795006222767,
+  "auto": true,
+  "b": false,
+  "cls": "Warrior",
+  "conf": "off",
+  "date": "2026-11-16",
+  "impact": 1,
+  "kind": "fix",
+  "name": "Flurry",
+  "row": null,
+  "spec": "Fury",
+  "src": "Hotfixes Nov 16",
+  "src_es": "Hotfixes del 16 nov",
+  "text": "Flurry stacks are no longer consumed by Cleave or Heroic Strike.",
+  "text_es": "Los stacks de Flurry ya no se consumen con Cleave ni Heroic Strike."
+}

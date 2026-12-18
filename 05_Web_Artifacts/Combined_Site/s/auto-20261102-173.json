@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": true,
+  "cls": "Racial",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 1,
+  "kind": "fix",
+  "name": "Base stats",
+  "row": null,
+  "spec": "Tauren",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Base stats fixed: Tauren Warriors now start +2 → +5 Strength over Humans; High Order and Windshaper Skyborne also fixed.",
+  "text_es": "Se corrigieron stats base: Guerreros Tauren arrancan con +2 → +5 de Strength sobre Humanos; también High Order y Windshaper Skyborne."
+}

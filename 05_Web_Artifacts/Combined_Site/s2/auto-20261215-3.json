@@ -1,0 +1,17 @@
+{
+ "added": 1797350400000,
+ "auto": true,
+ "b": false,
+ "cls": "Shaman",
+ "conf": "off",
+ "date": "2026-12-15",
+ "impact": 2,
+ "kind": "buff",
+ "name": "Riptide · Purification · Mana Tide",
+ "row": null,
+ "spec": "Restoration",
+ "src": "Hotfixes Dec 15",
+ "src_es": "Hotfixes del 15 dic",
+ "text": "Riptide cooldown 8 sec (was 12), 20% spell power per tick (was 10%), ticks on cast, and boosts Chain Heal 50% (was 25%). Purification cuts Healing Wave and Chain Heal cast by up to 0.5 sec. Mana Tide Totem +25%.",
+ "text_es": "Riptide: 8 s de reutilización (antes 12), 20% de poder con hechizos por tick (antes 10%), primer tick al lanzar y potencia Sanación en cadena un 50% (antes 25%). Purificación reduce hasta 0.5 s Ola de sanación y Sanación en cadena. Tótem de marea de maná +25%."
+}

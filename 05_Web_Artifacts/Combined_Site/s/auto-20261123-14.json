@@ -1,0 +1,18 @@
+{
+  "added": 1796064000000,
+  "auto": true,
+  "b": true,
+  "cls": "All",
+  "conf": "off",
+  "date": "2026-11-23",
+  "impact": 0,
+  "kind": "fix",
+  "name": "Clam dishes · Murloc Fin Soup",
+  "rel": "prof",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfixes Nov 23",
+  "src_es": "Hotfixes del 23 nov",
+  "text": "Clam dishes give correct Well Fed bonuses and move to Stamina Food; Murloc Fin Soup moves up a food tier.",
+  "text_es": "Los platos de almejas dan el Well Fed correcto y pasan a comida de Aguante; Murloc Fin Soup sube un nivel de comida."
+}

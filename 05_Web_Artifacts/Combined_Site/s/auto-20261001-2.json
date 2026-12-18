@@ -1,0 +1,17 @@
+{
+  "added": 1791407603251,
+  "auto": true,
+  "b": true,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-10-01",
+  "impact": 1,
+  "kind": "fix",
+  "name": "Swipe",
+  "row": null,
+  "spec": "Feral",
+  "src": "Dev notes Oct 1",
+  "src_es": "Notas de desarrollo 1 oct",
+  "text": "Now scales with Attack Power as intended, gaining 3% of the Druid's Attack Power.",
+  "text_es": "Ahora escala con el poder de ataque como debía, ganando 3% del poder de ataque del druida."
+}

@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Mage",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": -1,
+  "kind": "fix",
+  "name": "Presence of Mind",
+  "row": null,
+  "spec": "Arcane",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Presence of Mind is now correctly consumed by spell casts.",
+  "text_es": "Presence of Mind ahora se consume bien al lanzar hechizos."
+}

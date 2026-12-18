@@ -1,0 +1,17 @@
+{
+  "added": 1794401537470,
+  "auto": true,
+  "b": true,
+  "cls": "Mage",
+  "conf": "off",
+  "date": "2026-11-06",
+  "impact": 1,
+  "kind": "fix",
+  "name": "Arcane Blast",
+  "row": null,
+  "spec": "Arcane",
+  "src": "Hotfixes Nov 6",
+  "src_es": "Hotfixes del 6 nov",
+  "text": "Arcane Blast stacks now actually last 18 sec, as announced in the Nov 2 notes.",
+  "text_es": "Los stacks de Arcane Blast ahora sí duran 18 seg, como se anunció en las notas del 2 nov."
+}

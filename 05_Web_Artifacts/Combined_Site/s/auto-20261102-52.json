@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Mage",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 0,
+  "kind": "buff",
+  "name": "Frost Warding",
+  "row": null,
+  "spec": "Frost",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Blizzard confirms the reflect is now a chance to fully negate a spell, and it no longer uses up Frost Ward.",
+  "text_es": "Blizzard confirma que el reflejo ahora es chance de anular un hechizo completo, y ya no gasta el Frost Ward."
+}

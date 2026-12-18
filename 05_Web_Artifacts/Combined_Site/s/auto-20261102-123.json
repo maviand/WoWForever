@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Rogue",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Camouflage",
+  "row": 2,
+  "spec": "Subtlety",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Moves to row 2; now 3 points: +5/10/15% Stealth speed and Stealth cooldown −2/4/6 sec.",
+  "text_es": "Pasa a la fila 2; ahora 3 puntos: +5/10/15% de velocidad en Stealth y −2/4/6 seg al cooldown de Stealth."
+}

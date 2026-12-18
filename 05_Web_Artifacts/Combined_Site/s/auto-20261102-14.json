@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 0,
+  "kind": "new",
+  "name": "Predatory Discipline",
+  "row": 4,
+  "spec": "Feral",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "New 1-point row 4 talent replacing Shifting Power; Ferocious Bite stops converting extra Energy but still gains damage from it.",
+  "text_es": "Talento nuevo de 1 punto en la fila 4 en lugar de Shifting Power; Ferocious Bite ya no convierte la Energía extra, pero sigue pegando más con ella."
+}

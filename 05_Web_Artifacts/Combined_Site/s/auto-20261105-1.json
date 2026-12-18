@@ -1,0 +1,17 @@
+{
+  "added": 1794401537470,
+  "auto": true,
+  "b": true,
+  "cls": "Racial",
+  "conf": "off",
+  "date": "2026-11-05",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Plainsrunning",
+  "row": null,
+  "spec": "Tauren",
+  "src": "Hotfixes Nov 5",
+  "src_es": "Hotfixes del 5 nov",
+  "text": "Stacks can no longer build during battleground preparation or while carrying a flag, and picking up a flag clears them.",
+  "text_es": "Los stacks ya no suben durante la preparación del battleground ni cargando la bandera, y se borran al agarrar una bandera."
+}

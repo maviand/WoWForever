@@ -1,0 +1,17 @@
+{
+  "added": 1792587090466,
+  "auto": true,
+  "b": false,
+  "cls": "Mage",
+  "conf": "one",
+  "date": "2026-10-16",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Missile Barrage",
+  "row": null,
+  "spec": "Arcane",
+  "src": "Hotfix report Oct 16",
+  "src_es": "Reporte de hotfix 16 oct",
+  "text": "Frost Blast can now trigger Missile Barrage.",
+  "text_es": "Ahora Frost Blast también puede activar Missile Barrage."
+}

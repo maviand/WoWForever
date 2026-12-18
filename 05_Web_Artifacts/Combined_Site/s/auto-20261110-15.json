@@ -1,0 +1,17 @@
+{
+  "added": 1794401537470,
+  "auto": true,
+  "b": true,
+  "cls": "Warlock",
+  "conf": "off",
+  "date": "2026-11-10",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Voidwalker · Succubus · Incubus",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfixes Nov 10",
+  "src_es": "Hotfixes del 10 nov",
+  "text": "Base Health of the Voidwalker, Succubus and Incubus raised by about 15%.",
+  "text_es": "La vida base del Voidwalker, la Succubus y el Incubus sube como un 15%."
+}

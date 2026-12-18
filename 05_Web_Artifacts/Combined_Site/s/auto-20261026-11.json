@@ -1,0 +1,17 @@
+{
+  "added": 1793192640667,
+  "auto": true,
+  "b": false,
+  "cls": "Racial",
+  "conf": "off",
+  "date": "2026-10-26",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Skysight",
+  "row": null,
+  "spec": "Skyborne",
+  "src": "Dev notes Oct 26",
+  "src_es": "Notas de desarrollo 26 oct",
+  "text": "Speed 10% → 15% for 15 sec; at an elemental convergence it grants Charged for 1 hr, raising it to 30%.",
+  "text_es": "Velocidad de 10% → 15% por 15 seg; en una convergencia elemental da Charged por 1 hora y sube a 30%."
+}

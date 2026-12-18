@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Paladin",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 1,
+  "kind": "new",
+  "name": "Boundless Light",
+  "row": 5,
+  "spec": "Holy",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "New row 5 talent: +15/30% Holy Shock crit chance on allies without your Oath of Light.",
+  "text_es": "Talento nuevo en la fila 5: +15/30% de crítico de Holy Shock en aliados sin tu Oath of Light."
+}

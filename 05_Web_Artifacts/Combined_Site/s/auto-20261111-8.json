@@ -1,0 +1,17 @@
+{
+  "added": 1795006222767,
+  "auto": true,
+  "b": false,
+  "cls": "All",
+  "conf": "off",
+  "date": "2026-11-11",
+  "impact": 0,
+  "kind": "fix",
+  "name": "Bloody Claws of Attack",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfixes Nov 11",
+  "src_es": "Hotfixes del 11 nov",
+  "text": "Bloody Claws of Attack now correctly grant +1 Fist/Unarmed weapon skill.",
+  "text_es": "Bloody Claws of Attack ahora dan +1 de habilidad con Puños/Desarmado como debe ser."
+}

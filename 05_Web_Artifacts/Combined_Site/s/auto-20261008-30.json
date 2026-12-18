@@ -1,0 +1,17 @@
+{
+  "added": 1791982375342,
+  "auto": true,
+  "b": false,
+  "cls": "Paladin",
+  "conf": "off",
+  "date": "2026-10-08",
+  "impact": -1,
+  "kind": "fix",
+  "name": "Improved Seal of Fury · Shield Specialization",
+  "row": null,
+  "spec": "Protection",
+  "src": "Dev notes Oct 8",
+  "src_es": "Notas de desarrollo 8 oct",
+  "text": "Their Mana returns no longer generate threat.",
+  "text_es": "Sus devoluciones de Maná ya no generan amenaza."
+}

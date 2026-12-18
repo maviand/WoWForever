@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": true,
+  "cls": "Hunter",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Trap limit",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "You can have 1 Fire Trap and 1 Ice Trap active (was 1 trap total).",
+  "text_es": "Puedes tener 1 Fire Trap y 1 Ice Trap activas (antes era 1 trampa en total)."
+}

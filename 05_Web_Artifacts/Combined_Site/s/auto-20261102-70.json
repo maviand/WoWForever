@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Paladin",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 1,
+  "kind": "fix",
+  "name": "Reckoning",
+  "row": null,
+  "spec": "Protection",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Extra attacks now scale correctly with stacks, and it no longer gains stacks while you sit.",
+  "text_es": "Los ataques extra ahora escalan bien con los stacks, y ya no gana stacks si estás sentado."
+}

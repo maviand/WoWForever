@@ -1,0 +1,17 @@
+{
+ "added": 1797350400000,
+ "auto": true,
+ "b": false,
+ "cls": "Warrior",
+ "conf": "off",
+ "date": "2026-12-15",
+ "impact": 2,
+ "kind": "rework",
+ "name": "Enrage",
+ "row": null,
+ "spec": "Fury",
+ "src": "Hotfixes Dec 15",
+ "src_es": "Hotfixes del 15 dic",
+ "text": "Enrage now has a 30% chance on being hit for 2–10% physical damage, and always triggers on being crit for 5–25%, for 12 sec.",
+ "text_es": "Enfurecer ahora tiene 30% de probabilidad al recibir un golpe de dar 2–10% de daño físico, y siempre se activa al recibir un crítico con 5–25%, durante 12 s."
+}

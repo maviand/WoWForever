@@ -1,0 +1,17 @@
+{
+  "added": 1795006222767,
+  "auto": true,
+  "b": false,
+  "cls": "Warlock",
+  "conf": "off",
+  "date": "2026-11-13",
+  "impact": 0,
+  "kind": "fix",
+  "name": "Siphon Life",
+  "row": null,
+  "spec": "Affliction",
+  "src": "Hotfixes Nov 13",
+  "src_es": "Hotfixes del 13 nov",
+  "text": "Siphon Life Rank 1 can no longer be cast while silenced.",
+  "text_es": "Siphon Life Rango 1 ya no se puede lanzar estando silenciado."
+}

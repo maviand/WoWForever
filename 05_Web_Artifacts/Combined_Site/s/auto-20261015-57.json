@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Mage",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 1,
+  "kind": "rework",
+  "name": "Winter's Chill",
+  "row": null,
+  "spec": "Frost",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "No longer adds crit chance; each stack makes your next Cone of Cold deal 40% more damage.",
+  "text_es": "Ya no da crítico; cada stack hace que tu próximo Cone of Cold pegue 40% más."
+}

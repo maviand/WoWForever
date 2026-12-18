@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Paladin",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": -1,
+  "kind": "removed",
+  "name": "Twist of Light",
+  "row": null,
+  "spec": "Retribution",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Twist of Light (20% cheaper Seals) is removed.",
+  "text_es": "Quitaron Twist of Light (Seals 20% más baratos)."
+}

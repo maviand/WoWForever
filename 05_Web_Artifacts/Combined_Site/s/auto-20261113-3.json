@@ -1,0 +1,17 @@
+{
+  "added": 1795006222767,
+  "auto": true,
+  "b": true,
+  "cls": "Mage",
+  "conf": "off",
+  "date": "2026-11-13",
+  "impact": -1,
+  "kind": "fix",
+  "name": "Frost Nova",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfixes Nov 13",
+  "src_es": "Hotfixes del 13 nov",
+  "text": "Frost Nova is now correctly broken by proc damage and by Blizzard damage.",
+  "text_es": "Frost Nova ahora se rompe como debe con daño de procs y de Blizzard."
+}

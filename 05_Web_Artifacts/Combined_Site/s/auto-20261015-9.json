@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Racial",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 0,
+  "kind": "buff",
+  "name": "Skysight · Read Leyline",
+  "row": null,
+  "spec": "Skyborne",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Both can be cast while moving; Read Leyline minimum duration 20 sec → 30 sec.",
+  "text_es": "Ambas se pueden lanzar en movimiento; duración mínima de Read Leyline 20 seg → 30 seg."
+}

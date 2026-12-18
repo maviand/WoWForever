@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Racial",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": -1,
+  "kind": "rework",
+  "name": "Touch of the Dead",
+  "row": null,
+  "spec": "Undead",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Proc chance 30% for casters, 20% for Paladins/Rogues/Warriors, 25 sec cooldown; no longer scales with Shadow bonuses.",
+  "text_es": "Chance de 30% para casters y 20% para Paladines/Pícaros/Guerreros, cooldown de 25 seg; ya no escala con bonos de Shadow."
+}

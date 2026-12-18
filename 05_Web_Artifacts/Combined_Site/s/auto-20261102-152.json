@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Warlock",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 3,
+  "kind": "buff",
+  "name": "Wrack",
+  "row": null,
+  "spec": "Affliction",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Spell damage coefficient doubled to 0.286/sec; level 60 base damage 36 → 86 per sec.",
+  "text_es": "Coeficiente de daño doblado a 0.286 por seg; daño base a nivel 60 de 36 → 86 por seg."
+}

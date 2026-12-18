@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Rogue",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Dual Wield Specialization",
+  "row": 5,
+  "spec": "Combat",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "5 points for 5–25% → 2 points for 25/50% off-hand damage.",
+  "text_es": "5 puntos por 5–25% → 2 puntos por 25/50% de daño de mano izquierda."
+}

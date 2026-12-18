@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Shaman",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Tidal Focus · Totemic Focus",
+  "row": null,
+  "spec": "Restoration",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Tidal Focus moves to row 1 and Totemic Focus to row 2.",
+  "text_es": "Tidal Focus pasa a la fila 1 y Totemic Focus a la 2."
+}

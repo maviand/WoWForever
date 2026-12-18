@@ -1,0 +1,17 @@
+{
+  "added": 1791407603251,
+  "auto": true,
+  "b": false,
+  "cls": "Warrior",
+  "conf": "off",
+  "date": "2026-10-01",
+  "impact": 1,
+  "kind": "new",
+  "name": "Lingering Rage",
+  "row": 2,
+  "spec": "Fury",
+  "src": "Dev notes Oct 1",
+  "src_es": "Notas de desarrollo 1 oct",
+  "text": "New row 2 talent: Rage starts decaying 2/4/6/8/10 sec later after leaving combat.",
+  "text_es": "Talento nuevo en la fila 2: la Ira empieza a bajar 2/4/6/8/10 s más tarde al salir de combate."
+}

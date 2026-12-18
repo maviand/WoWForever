@@ -1,0 +1,17 @@
+{
+  "added": 1794401537470,
+  "auto": true,
+  "b": false,
+  "cls": "Warlock",
+  "conf": "off",
+  "date": "2026-11-10",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Soul Siphon",
+  "row": null,
+  "spec": "Affliction",
+  "src": "Hotfixes Nov 10",
+  "src_es": "Hotfixes del 10 nov",
+  "text": "Now boosts only Drain Life, Drain Soul and Wrack by 4/8/12% per Corruption, Siphon Life or Bane of Agony on the target, max 36%.",
+  "text_es": "Ahora solo sube Drain Life, Drain Soul y Wrack 4/8/12% por cada Corruption, Siphon Life o Bane of Agony en el objetivo, máx. 36%."
+}

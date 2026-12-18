@@ -1,0 +1,17 @@
+{
+  "added": 1791982375342,
+  "auto": true,
+  "b": false,
+  "cls": "Hunter",
+  "conf": "off",
+  "date": "2026-10-08",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Expose Prey",
+  "row": null,
+  "spec": "Survival",
+  "src": "Dev notes Oct 8",
+  "src_es": "Notas de desarrollo 8 oct",
+  "text": "Duration 5 sec → 10 sec.",
+  "text_es": "Duración 5 seg → 10 seg."
+}

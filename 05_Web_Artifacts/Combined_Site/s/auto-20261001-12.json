@@ -1,0 +1,17 @@
+{
+  "added": 1791407603251,
+  "auto": true,
+  "b": true,
+  "cls": "Hunter",
+  "conf": "off",
+  "date": "2026-10-01",
+  "impact": 0,
+  "kind": "new",
+  "name": "Pet Aggressive Mode",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 1",
+  "src_es": "Notas de desarrollo 1 oct",
+  "text": "Aggressive Mode is back for pets, under the pet tab of the spellbook.",
+  "text_es": "El modo agresivo vuelve para las mascotas, en la pestaña de mascota del libro de hechizos."
+}

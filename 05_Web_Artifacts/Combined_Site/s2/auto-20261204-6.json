@@ -1,0 +1,17 @@
+{
+ "added": 1796400000000,
+ "auto": true,
+ "b": false,
+ "cls": "Hunter",
+ "conf": "off",
+ "date": "2026-12-04",
+ "impact": -1,
+ "kind": "nerf",
+ "name": "Summon Hawk",
+ "row": null,
+ "spec": "Beast Mastery",
+ "src": "Hotfixes Dec 4",
+ "src_es": "Hotfixes del 4 dic",
+ "text": "Summon Hawk damage reduced by about 25%.",
+ "text_es": "El daño de Invocar halcón baja un 25% aprox."
+}

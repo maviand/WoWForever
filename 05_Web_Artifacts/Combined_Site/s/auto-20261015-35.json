@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": true,
+  "cls": "Hunter",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": -1,
+  "kind": "nerf",
+  "name": "Dismember",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Crocolisk Dismember: healing reduction 50% → 25%, duration 10 → 6 sec, cooldown 6 → 15 sec.",
+  "text_es": "Dismember del Crocolisk: reducción de sanación 50% → 25%, duración 10 → 6 seg, cooldown 6 → 15 seg."
+}

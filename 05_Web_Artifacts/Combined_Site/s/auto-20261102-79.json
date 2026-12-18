@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Paladin",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 1,
+  "kind": "new",
+  "name": "Stoicism",
+  "row": 5,
+  "spec": "Protection",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "New row 5 talent: Stun and Charm durations on you −10/20%.",
+  "text_es": "Talento nuevo en la fila 5: los Stun y Charm en ti duran 10/20% menos."
+}

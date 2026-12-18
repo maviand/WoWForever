@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": true,
+  "cls": "Priest",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 1,
+  "kind": "fix",
+  "name": "Shadowform",
+  "row": null,
+  "spec": "Shadow",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Cure Disease and Abolish Disease no longer cancel Shadowform.",
+  "text_es": "Cure Disease y Abolish Disease ya no te sacan de Shadowform."
+}

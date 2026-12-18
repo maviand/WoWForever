@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Priest",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": -1,
+  "kind": "removed",
+  "name": "Improved Fade · Shadow Infinity",
+  "row": null,
+  "spec": "Shadow",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Improved Fade and Shadow Infinity are removed from the Shadow tree.",
+  "text_es": "Improved Fade y Shadow Infinity se quitaron del árbol de Shadow."
+}

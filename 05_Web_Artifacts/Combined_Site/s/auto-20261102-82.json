@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Paladin",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 3,
+  "kind": "new",
+  "name": "Shieldsworn",
+  "row": 7,
+  "spec": "Protection",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "New row 7 capstone: Holy Strike CD −4 sec, it fires block talents for free, and you can block spells for 6 sec.",
+  "text_es": "Talento final nuevo en la fila 7: Holy Strike −4 seg de CD, activa los talentos de bloqueo gratis y bloqueas hechizos por 6 seg."
+}

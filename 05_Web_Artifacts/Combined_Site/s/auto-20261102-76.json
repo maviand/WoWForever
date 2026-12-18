@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Paladin",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Toughness · Anticipation",
+  "row": null,
+  "spec": "Protection",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Row moves only: Toughness 1 → 3, Anticipation 2 → 4.",
+  "text_es": "Solo cambian de fila: Toughness 1 → 3, Anticipation 2 → 4."
+}

@@ -1,0 +1,17 @@
+{
+  "added": 1791982375342,
+  "auto": true,
+  "b": false,
+  "cls": "Warrior",
+  "conf": "off",
+  "date": "2026-10-08",
+  "impact": 1,
+  "kind": "fix",
+  "name": "Last Stand",
+  "row": null,
+  "spec": "Protection",
+  "src": "Dev notes Oct 8",
+  "src_es": "Notas de desarrollo 8 oct",
+  "text": "Last Stand now grants the correct amount of health when activated.",
+  "text_es": "Last Stand ahora da la cantidad correcta de salud al activarse."
+}

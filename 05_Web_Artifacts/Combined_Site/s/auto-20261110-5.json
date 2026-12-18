@@ -1,0 +1,17 @@
+{
+  "added": 1794401537470,
+  "auto": true,
+  "b": false,
+  "cls": "Hunter",
+  "conf": "off",
+  "date": "2026-11-10",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Summon Hawk",
+  "row": null,
+  "spec": "Beast Mastery",
+  "src": "Hotfixes Nov 10",
+  "src_es": "Hotfixes del 10 nov",
+  "text": "Mana cost is now 11% of base Mana, matching Arcane Shot.",
+  "text_es": "El costo de maná ahora es 11% del maná base, igual que Arcane Shot."
+}

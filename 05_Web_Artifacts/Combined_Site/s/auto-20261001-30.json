@@ -1,0 +1,17 @@
+{
+  "added": 1791407603251,
+  "auto": true,
+  "b": false,
+  "cls": "Warlock",
+  "conf": "off",
+  "date": "2026-10-01",
+  "impact": 1,
+  "kind": "fix",
+  "name": "Soul Harvest",
+  "row": null,
+  "spec": "Affliction",
+  "src": "Dev notes Oct 1",
+  "src_es": "Notas de desarrollo 1 oct",
+  "text": "Renamed from Soul Harvesting; now correctly grants its 50/100% Mana regeneration increase.",
+  "text_es": "Antes Soul Harvesting; ahora sí da su aumento de 50/100% a la regeneración de maná."
+}

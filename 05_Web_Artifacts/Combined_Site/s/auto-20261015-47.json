@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Mage",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 1,
+  "kind": "rework",
+  "name": "Missile Barrage",
+  "row": 1,
+  "spec": "Arcane",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Moves to row 1 as a 2-point talent, Arcane Missiles hits can trigger it, and it can't empower a second cast.",
+  "text_es": "Pasa a la fila 1 como talento de 2 puntos, los golpes de Arcane Missiles lo activan y ya no potencia un segundo casteo."
+}

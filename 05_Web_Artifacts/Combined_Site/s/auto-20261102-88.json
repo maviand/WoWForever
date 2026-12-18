@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Paladin",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 1,
+  "kind": "buff",
+  "name": "Champion of the Light",
+  "row": null,
+  "spec": "Retribution",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Now 5 points for 12/24/36/48/60% of Intellect as Spell Damage, and Hammer of Wrath cast −0.2–1.0 sec.",
+  "text_es": "Ahora son 5 puntos por 12/24/36/48/60% del Intellect como Spell Damage, y Hammer of Wrath −0.2–1.0 seg de casteo."
+}

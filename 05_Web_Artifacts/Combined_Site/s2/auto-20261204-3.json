@@ -1,0 +1,17 @@
+{
+ "added": 1796400000000,
+ "auto": true,
+ "b": false,
+ "cls": "Hunter",
+ "conf": "off",
+ "date": "2026-12-04",
+ "impact": -1,
+ "kind": "nerf",
+ "name": "Trueshot Aura",
+ "row": null,
+ "spec": "All",
+ "src": "Hotfixes Dec 4",
+ "src_es": "Hotfixes del 4 dic",
+ "text": "Trueshot Aura now grants 90 Ranged Attack Power at max rank (was 100).",
+ "text_es": "Aura de disparo certero ahora da 90 de poder de ataque a distancia en el rango máximo (antes 100)."
+}

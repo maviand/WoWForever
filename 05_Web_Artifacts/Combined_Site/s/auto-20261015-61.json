@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": true,
+  "cls": "Paladin",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 0,
+  "kind": "new",
+  "name": "Revoke",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "New spell learned with Salvation: removes Salvation or Mass Salvation from a party or raid member.",
+  "text_es": "Hechizo nuevo que viene con Salvation: le quita Salvation o Mass Salvation a un miembro del grupo o raid."
+}

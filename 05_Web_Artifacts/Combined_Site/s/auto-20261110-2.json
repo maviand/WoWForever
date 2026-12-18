@@ -1,0 +1,17 @@
+{
+  "added": 1794401537470,
+  "auto": true,
+  "b": false,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-11-10",
+  "impact": 2,
+  "kind": "buff",
+  "name": "Nature's Swiftness",
+  "row": null,
+  "spec": "Restoration",
+  "src": "Hotfixes Nov 10",
+  "src_es": "Hotfixes del 10 nov",
+  "text": "Nature's Swiftness now also makes Wild Growth instant.",
+  "text_es": "Nature's Swiftness ahora también hace instantáneo el Wild Growth."
+}

@@ -1,0 +1,17 @@
+{
+ "added": 1795622400000,
+ "auto": true,
+ "b": false,
+ "cls": "Paladin",
+ "conf": "off",
+ "date": "2026-11-25",
+ "impact": 1,
+ "kind": "buff",
+ "name": "Oath of Light",
+ "row": null,
+ "spec": "Holy",
+ "src": "Hotfixes Nov 25",
+ "src_es": "Hotfixes del 25 nov",
+ "text": "Oath of Light now lasts 60 min.",
+ "text_es": "Oath of Light ahora dura 60 min."
+}

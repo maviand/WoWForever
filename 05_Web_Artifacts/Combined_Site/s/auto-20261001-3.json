@@ -1,0 +1,17 @@
+{
+  "added": 1791407603251,
+  "auto": true,
+  "b": true,
+  "cls": "Druid",
+  "conf": "off",
+  "date": "2026-10-01",
+  "impact": -2,
+  "kind": "removed",
+  "name": "Tiger's Fury",
+  "row": null,
+  "spec": "Feral",
+  "src": "Dev notes Oct 1",
+  "src_es": "Notas de desarrollo 1 oct",
+  "text": "Tiger's Fury is removed from the game.",
+  "text_es": "Tiger's Fury fue eliminado del juego."
+}

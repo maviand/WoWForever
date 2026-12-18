@@ -1,0 +1,17 @@
+{
+  "added": 1793796873613,
+  "auto": true,
+  "b": false,
+  "cls": "Paladin",
+  "conf": "off",
+  "date": "2026-11-02",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Holy row reshuffle",
+  "row": null,
+  "spec": "Holy",
+  "src": "Dev notes Nov 2",
+  "src_es": "Notas de desarrollo 2 nov",
+  "text": "Purifying Power 3 → 2; Divine Favor and Illumination 4 → 3; Holy Conduit joins Holy row 3; Divine Intellect and Unyielding Faith leave Holy.",
+  "text_es": "Purifying Power 3 → 2; Divine Favor e Illumination 4 → 3; Holy Conduit entra a la fila 3 de Holy; Divine Intellect y Unyielding Faith salen de Holy."
+}

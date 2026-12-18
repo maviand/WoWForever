@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": true,
+  "cls": "Shaman",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": -2,
+  "kind": "nerf",
+  "name": "Fire Nova",
+  "row": null,
+  "spec": "All",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "Spell Power coefficient 0.214 → 0.143, with much lower base damage and Mana cost.",
+  "text_es": "Coeficiente de Spell Power 0.214 → 0.143, con daño base y costo de Mana mucho más bajos."
+}

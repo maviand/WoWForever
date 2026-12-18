@@ -1,0 +1,17 @@
+{
+  "added": 1795006222767,
+  "auto": true,
+  "b": true,
+  "cls": "All",
+  "conf": "off",
+  "date": "2026-11-13",
+  "impact": 0,
+  "kind": "fix",
+  "name": "Stun diminishing returns",
+  "row": null,
+  "spec": "All",
+  "src": "Hotfixes Nov 13",
+  "src_es": "Hotfixes del 13 nov",
+  "text": "Diminishing returns now apply both to creature stuns on players and to player stuns on creatures.",
+  "text_es": "Los rendimientos decrecientes ahora aplican a los stuns de criaturas contra jugadores y a los de jugadores contra criaturas."
+}

@@ -1,0 +1,17 @@
+{
+  "added": 1792499704423,
+  "auto": true,
+  "b": false,
+  "cls": "Shaman",
+  "conf": "off",
+  "date": "2026-10-15",
+  "impact": 0,
+  "kind": "rework",
+  "name": "Elemental Fury · Lightning Overload",
+  "row": null,
+  "spec": "Elemental",
+  "src": "Dev notes Oct 15",
+  "src_es": "Notas de desarrollo 15 oct",
+  "text": "New prerequisites: Elemental Fury needs Lightning Overload, which needs Elemental Alacrity.",
+  "text_es": "Nuevos requisitos: Elemental Fury pide Lightning Overload, que pide Elemental Alacrity."
+}
