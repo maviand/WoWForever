@@ -12,4 +12,4 @@ Mario's Warcraft Forever project: the combined guild/roster site, artwork, plann
 | `05_Web_Artifacts/` | Source for the web artifacts. `Combined_Site/` holds the 11-page site: edit `patches/<slug>.mjs`, then run `node build.mjs`; output lands in `out/` |
 | `06_Reference_Docs/` | Addon shortlist, sources archive, class expansion notes |
 
-Open `05_Web_Artifacts/Combined_Site/out/index.html` in a browser to view the built site locally.
+The site is served with GitHub Pages from the repository root: `index.html` forwards to `05_Web_Artifacts/Combined_Site/out/index.html` (also openable locally). `.nojekyll` keeps Pages from hiding files and folders that start with `_`.
