@@ -46,7 +46,7 @@ const D17 = path2.join(path2.dirname(f2u(import.meta.url)), 'armory-dec17');
 export const armoryDec17 = [
   [fs2.readFileSync(path2.join(D17, 'old.txt'), 'utf8'), fs2.readFileSync(path2.join(D17, 'new.txt'), 'utf8'), 'armory dec17'],
   ["ARMSNAP_D+':</b> not readable yet (the Armory returned an error). Use the Armory button to check.'", "ARMSNAP_D+':</b> no Armory page found under this name, so this character is probably not created yet. Use the Armory button to check again.'", 'armory missing'],
-  ['Level and skills come from the Armory when it can be read, otherwise from your own entries.', 'Level and skills come from the Armory (last read Dec 17, 2026), otherwise from your own entries.', 'board note'],
+  ['Level and skills come from the Armory when it can be read, otherwise from your own entries.', 'Level and skills come from the Armory (last read Dec 29, 2026), otherwise from your own entries.', 'board note'],
 ];
 
 export default [...base, ...armoryDec17];

@@ -77,3 +77,7 @@
 ## Dec 17, 2026: Patch Notes rewrite
 - Patch Notes page (combined site) opens with "Raid Week: Hotfixes Dec 3–16" in patch-note voice, EN/ES, with a line for each of the nine. 34 new class and system changes added to the change log and impact map. Raid tuning, professions (flask costs, writs), PvP and Coming Up covered.
 - Dec 17 (later): the standalone Forever Roster still showed the Gnome mage art; swapped in the Skyborne portrait and light/dark name cards (combined site already had them).
+
+## Dec 29, 2026: Armory refresh
+- Pyrolord 60 (Enchanting 228/300, new gear incl. Parallax). Maviand 45 (Feral 32/Resto 9, Leatherworking 280, Skinning 255), now in guild RiFF RaFF. Jeraziah 16 (Mining 68). Thorgrim 13 (Mining 87). Seraphina 10, unchanged. Cassian 1, Armory page still not loading. Wildheart, Vex, Malachai: still no Armory page.
+- Updated the standalone Forever Roster and the combined site's roster page.
